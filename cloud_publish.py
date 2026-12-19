@@ -55,6 +55,13 @@ def rotation_enabled() -> bool:
     return os.environ.get("FORMAT_ROTATION", "").strip().lower() in _TRUTHY
 
 
+# Format "rank" (classifiche, 2026-12-19) nello slot "data" delle 12 UTC: ha un
+# interruttore SUO (variabile di repo RANK_ENABLED), cosi' si accende solo dopo
+# l'OK ai sample, anche se FORMAT_ROTATION e' gia' accesa. Spento -> absurd.
+def rank_enabled() -> bool:
+    return os.environ.get("RANK_ENABLED", "").strip().lower() in _TRUTHY
+
+
 # Il cron di GitHub puo' partire con ORE di ritardo (a novembre 2026 ~8 h: il cron
 # delle 07 partiva verso le 15). Quindi il formato si decide dal cron che ha
 # avviato il run (github.event.schedule -> env CRON_SCHEDULE), non dall'ora reale.
@@ -77,21 +84,23 @@ def slot_format(hour_utc: int | None = None, cron: str | None = None) -> str:
     return "absurd"
 
 
-def publish_quiz(state: dict) -> int | None:
-    """Pubblica il prossimo quiz. None = niente da pubblicare (si ricade su absurd)."""
-    from formats import quiz
-    fmt_state = state.setdefault("formats", {}).setdefault("quiz", {"next": 1})
+def publish_format(state: dict, name: str) -> int | None:
+    """Pubblica il prossimo video del format `name` ("quiz" | "rank").
+    None = coda finita (si ricade su absurd)."""
+    import importlib
+    mod = importlib.import_module(f"formats.{name}")
+    fmt_state = state.setdefault("formats", {}).setdefault(name, {"next": 1})
     qn = int(fmt_state.get("next", 1))
-    item = next((i for i in quiz.load_queue() if i["id"] == qn), None)
+    item = next((i for i in mod.load_queue() if i["id"] == qn), None)
     if item is None:
-        print(f"ATTENZIONE: coda quiz finita (#{qn}): pubblico un absurd fact al suo posto.")
-        print("Rimedio: py pipeline/formats/quiz.py build con piu' video, poi commit.")
+        print(f"ATTENZIONE: coda {name} finita (#{qn}): pubblico un absurd fact al suo posto.")
+        print(f"Rimedio: py pipeline/formats/{name}.py build con piu' video, poi commit.")
         return None
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    video_p = OUTPUT_DIR / f"quiz_{qn}.mp4"
-    print(f"=== Pubblicazione QUIZ #{qn} ({item['kind']}) ===")
-    quiz.render(item, video_p)
+    video_p = OUTPUT_DIR / f"{name}_{qn}.mp4"
+    print(f"=== Pubblicazione {name.upper()} #{qn} ({item['kind']}) ===")
+    mod.render(item, video_p)
 
     from upload_youtube import upload_script_video
     video_id = upload_script_video(item, video_p, publish_at=None)
@@ -106,8 +115,12 @@ def publish_quiz(state: dict) -> int | None:
 
     fmt_state["next"] = qn + 1
     save_state(state)
-    print(f"Prossimo quiz: #{fmt_state['next']}")
+    print(f"Prossimo {name}: #{fmt_state['next']}")
     return 0
+
+
+def publish_quiz(state: dict) -> int | None:
+    return publish_format(state, "quiz")
 
 
 def load_state() -> dict:
@@ -157,8 +170,10 @@ def main() -> int:
     if rotation_enabled():
         fmt = slot_format()
         print(f"Rotazione format ACCESA: slot '{fmt}'")
-        if fmt == "quiz":
-            rc = publish_quiz(state)
+        if fmt == "data" and not rank_enabled():
+            print("Format rank non ancora acceso (RANK_ENABLED): pubblico un absurd fact.")
+        if fmt == "quiz" or (fmt == "data" and rank_enabled()):
+            rc = publish_format(state, "quiz" if fmt == "quiz" else "rank")
             if rc is not None:
                 return rc
 

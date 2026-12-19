@@ -70,6 +70,9 @@ jobs:
           # Rotazione nuovi format (quiz alle 07 UTC). Spenta se non e' "true":
           # in quel caso si pubblicano solo absurd facts, come prima.
           FORMAT_ROTATION: ${{ vars.FORMAT_ROTATION }}
+          # Classifiche "rank" alle 12 UTC: interruttore separato, spento finche'
+          # i sample non sono approvati (spento -> absurd in quello slot).
+          RANK_ENABLED: ${{ vars.RANK_ENABLED }}
           # Quale cron ha avviato il run: decide il formato anche se GitHub parte in ritardo.
           CRON_SCHEDULE: ${{ github.event.schedule }}
           # Instagram Reels (opzionali: senza questi secret l'upload IG viene saltato)

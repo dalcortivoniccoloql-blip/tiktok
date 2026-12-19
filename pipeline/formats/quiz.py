@@ -40,6 +40,9 @@ KINDS        = ["flag", "capital", "bigger"]
 COUNTDOWN_S  = 3.0
 NO_REPEAT_VIDEOS = 15                 # un paese non torna come risposta prima di 15 quiz
 SEED         = 20261113
+# I primi 120 quiz sono gia' in coda/pubblicati (build del 13/11): le regole aggiunte
+# dopo valgono solo da qui in poi, cosi' quei 120 restano identici bit per bit.
+FROZEN_PREFIX = 120
 
 # Capitali contese o con doppia capitale: niente domanda (un canale di trivia neutro
 # non deve "decidere" Gerusalemme, e Sucre/La Paz o Kotte/Colombo genera commenti "sbagliato").
@@ -212,7 +215,7 @@ def _q_capital(rng, cs, tier, used, i):
             "say_q": say_q, "say_a": f"{a['capital']}!"}, [a["cca2"]]
 
 
-def _q_bigger(rng, cs, tier, used, i):
+def _q_bigger(rng, cs, tier, used, i, avoid_pairs=frozenset()):
     # minimo 6%: sotto, la risposta dipende dalla fonte (acque interne, territori contesi)
     lo, hi = [(1.4, 3.0), (1.12, 1.4), (1.06, 1.2)][i]
     pool = [c for c in cs if c["tier"] <= max(tier, 1) and c["area_km2"] and c["cca2"] not in used]
@@ -222,6 +225,8 @@ def _q_bigger(rng, cs, tier, used, i):
         r = big["area_km2"] / small["area_km2"]
         if not lo <= r <= hi:
             continue
+        if frozenset((a["cca2"], b["cca2"])) in avoid_pairs:
+            continue                        # coppia gia' uscita in un quiz precedente
         # l'ultima e' "a sorpresa": il piu' grande e' il MENO popoloso dei due
         if i == 2 and big["population"] > small["population"]:
             continue
@@ -243,21 +248,25 @@ def _q_bigger(rng, cs, tier, used, i):
 _BUILDERS = {"flag": _q_flag, "capital": _q_capital, "bigger": _q_bigger}
 
 
-def build_queue(n_videos: int = 120) -> list[dict]:
+def build_queue(n_videos: int = 240) -> list[dict]:
     rng = random.Random(SEED)
     cs = load_countries()
     recent: list[list[str]] = []
     queue = []
     taken: set[str] = set()
+    seen_pairs: set[frozenset] = set()
     rng_t = random.Random(SEED + 1)   # generatore separato: i titoli non spostano le domande
     for k in range(n_videos):
         kind = KINDS[k % len(KINDS)]
         used = {c for v in recent[-NO_REPEAT_VIDEOS:] for c in v}
         qs, this = [], []
         for i, tier in enumerate((0, 1, 2)):
-            q, codes = _BUILDERS[kind](rng, cs, tier, used | set(this), i)
+            extra = {"avoid_pairs": frozenset(seen_pairs)} if kind == "bigger" and k >= FROZEN_PREFIX else {}
+            q, codes = _BUILDERS[kind](rng, cs, tier, used | set(this), i, **extra)
             qs.append(q)
             this += codes
+            if kind == "bigger":
+                seen_pairs.add(frozenset(codes))
         recent.append(this)
         item = {"format": "quiz", "kind": kind, "id": k + 1, "questions": qs}
         item["title"] = _make_title(rng_t, item, k, taken)

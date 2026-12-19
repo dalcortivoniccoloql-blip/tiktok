@@ -1,0 +1,11762 @@
+[
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 1,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "nl",
+     "se",
+     "fr",
+     "ch"
+    ],
+    "names": [
+     "Netherlands",
+     "Sweden",
+     "France",
+     "Switzerland"
+    ],
+    "values": [
+     18087633,
+     10596620,
+     68720337,
+     9092436
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "France, the Netherlands, Sweden, Switzerland!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kg",
+     "lk",
+     "uz",
+     "jp"
+    ],
+    "names": [
+     "Kyrgyzstan",
+     "Sri Lanka",
+     "Uzbekistan",
+     "Japan"
+    ],
+    "values": [
+     199951,
+     65610,
+     447400,
+     377930
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Uzbekistan, Japan, Kyrgyzstan, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "gm",
+     "mz",
+     "bi"
+    ],
+    "names": [
+     "Libya",
+     "Gambia",
+     "Mozambique",
+     "Burundi"
+    ],
+    "values": [
+     7458555,
+     2822093,
+     35631653,
+     14390003
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Mozambique, Burundi, Libya, the Gambia!"
+   }
+  ],
+  "title": "Rank the Netherlands, Sweden, France and Switzerland by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 2,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "bd",
+     "iq",
+     "sa"
+    ],
+    "names": [
+     "Myanmar",
+     "Bangladesh",
+     "Iraq",
+     "Saudi Arabia"
+    ],
+    "values": [
+     676578,
+     147570,
+     438317,
+     2149690
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Saudi Arabia, Myanmar, Iraq, Bangladesh!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "so",
+     "tn",
+     "dz"
+    ],
+    "names": [
+     "Rwanda",
+     "Somalia",
+     "Tunisia",
+     "Algeria"
+    ],
+    "values": [
+     14569341,
+     19654739,
+     12348573,
+     47435312
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Algeria, Somalia, Rwanda, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ht",
+     "uy",
+     "pa",
+     "do"
+    ],
+    "names": [
+     "Haiti",
+     "Uruguay",
+     "Panama",
+     "Dominican Republic"
+    ],
+    "values": [
+     27750,
+     181034,
+     75417,
+     48671
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Uruguay, Panama, the Dominican Republic, Haiti!"
+   }
+  ],
+  "title": "Can you rank these Asian countries by size?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 3,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mw",
+     "sn",
+     "gn",
+     "gh"
+    ],
+    "names": [
+     "Malawi",
+     "Senegal",
+     "Guinea",
+     "Ghana"
+    ],
+    "values": [
+     22216120,
+     18931966,
+     15099727,
+     35064272
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ghana, Malawi, Senegal, Guinea!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cl",
+     "cu",
+     "ar",
+     "py"
+    ],
+    "names": [
+     "Chile",
+     "Cuba",
+     "Argentina",
+     "Paraguay"
+    ],
+    "values": [
+     756102,
+     109884,
+     2780400,
+     406752
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Argentina, Chile, Paraguay, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "no",
+     "si",
+     "pt",
+     "at"
+    ],
+    "names": [
+     "Norway",
+     "Slovenia",
+     "Portugal",
+     "Austria"
+    ],
+    "values": [
+     5610870,
+     2130986,
+     10804871,
+     9208163
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Portugal, Austria, Norway, Slovenia!"
+   }
+  ],
+  "title": "Malawi or Guinea: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 4,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ec",
+     "bo",
+     "ve",
+     "pe"
+    ],
+    "names": [
+     "Ecuador",
+     "Bolivia",
+     "Venezuela",
+     "Peru"
+    ],
+    "values": [
+     276841,
+     1098581,
+     916445,
+     1285216
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Peru, Bolivia, Venezuela, Ecuador!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "gb",
+     "ru",
+     "ro",
+     "bg"
+    ],
+    "names": [
+     "United Kingdom",
+     "Russia",
+     "Romania",
+     "Bulgaria"
+    ],
+    "values": [
+     69487000,
+     143513328,
+     19020271,
+     6433302
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, the United Kingdom, Romania, Bulgaria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mn",
+     "kw",
+     "jo",
+     "ye"
+    ],
+    "names": [
+     "Mongolia",
+     "Kuwait",
+     "Jordan",
+     "Yemen"
+    ],
+    "values": [
+     1564110,
+     17818,
+     89342,
+     527968
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Yemen, Jordan, Kuwait!"
+   }
+  ],
+  "title": "Most people get this ranking wrong"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 5,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "rs",
+     "it",
+     "pl",
+     "be"
+    ],
+    "names": [
+     "Serbia",
+     "Italy",
+     "Poland",
+     "Belgium"
+    ],
+    "values": [
+     6549143,
+     58915656,
+     36435861,
+     11941781
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Italy, Poland, Belgium, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "id",
+     "np",
+     "la",
+     "tr"
+    ],
+    "names": [
+     "Indonesia",
+     "Nepal",
+     "Laos",
+     "Türkiye"
+    ],
+    "values": [
+     1904569,
+     147181,
+     236800,
+     783562
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Indonesia, Türkiye, Laos, Nepal!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sl",
+     "bf",
+     "cm",
+     "cf"
+    ],
+    "names": [
+     "Sierra Leone",
+     "Burkina Faso",
+     "Cameroon",
+     "Central African Republic"
+    ],
+    "values": [
+     8819794,
+     24074580,
+     29879337,
+     5513282
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Cameroon, Burkina Faso, Sierra Leone, the Central African Republic!"
+   }
+  ],
+  "title": "Put Serbia, Italy, Poland and Belgium in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 6,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kr",
+     "kh",
+     "az",
+     "kp"
+    ],
+    "names": [
+     "South Korea",
+     "Cambodia",
+     "Azerbaijan",
+     "North Korea"
+    ],
+    "values": [
+     100210,
+     181035,
+     86600,
+     120538
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Cambodia, North Korea, South Korea, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ke",
+     "cg",
+     "ne",
+     "zm"
+    ],
+    "names": [
+     "Kenya",
+     "Congo",
+     "Niger",
+     "Zambia"
+    ],
+    "values": [
+     57532493,
+     6484437,
+     27917831,
+     21913874
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Kenya, Niger, Zambia, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "lc",
+     "bb",
+     "dm",
+     "gd"
+    ],
+    "names": [
+     "Saint Lucia",
+     "Barbados",
+     "Dominica",
+     "Grenada"
+    ],
+    "values": [
+     616,
+     430,
+     751,
+     344
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Saint Lucia, Barbados, Grenada!"
+   }
+  ],
+  "title": "Rank South Korea, Cambodia, Azerbaijan and North Korea by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 7,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bj",
+     "td",
+     "ug",
+     "ss"
+    ],
+    "names": [
+     "Benin",
+     "Chad",
+     "Uganda",
+     "South Sudan"
+    ],
+    "values": [
+     14814460,
+     21003705,
+     51384894,
+     12188788
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Uganda, Chad, Benin, South Sudan!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "hu",
+     "ua",
+     "de",
+     "cz"
+    ],
+    "names": [
+     "Hungary",
+     "Ukraine",
+     "Germany",
+     "Czechia"
+    ],
+    "values": [
+     93028,
+     603500,
+     357114,
+     78865
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Ukraine, Germany, Hungary, Czechia!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ad",
+     "lv",
+     "is",
+     "mt"
+    ],
+    "names": [
+     "Andorra",
+     "Latvia",
+     "Iceland",
+     "Malta"
+    ],
+    "values": [
+     82904,
+     1847785,
+     392404,
+     579704
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Latvia, Malta, Iceland, Andorra!"
+   }
+  ],
+  "title": "Can you rank these African countries by population?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 8,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "br",
+     "mx",
+     "co",
+     "ca"
+    ],
+    "names": [
+     "Brazil",
+     "Mexico",
+     "Colombia",
+     "Canada"
+    ],
+    "values": [
+     8515767,
+     1964375,
+     1141748,
+     9984670
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Canada, Brazil, Mexico, Colombia!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "sy",
+     "tj",
+     "af",
+     "my"
+    ],
+    "names": [
+     "Syria",
+     "Tajikistan",
+     "Afghanistan",
+     "Malaysia"
+    ],
+    "values": [
+     25620427,
+     10786734,
+     43844111,
+     35977838
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Afghanistan, Malaysia, Syria, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "om",
+     "ae",
+     "tl",
+     "il"
+    ],
+    "names": [
+     "Oman",
+     "United Arab Emirates",
+     "Timor-Leste",
+     "Israel"
+    ],
+    "values": [
+     309500,
+     83600,
+     14874,
+     20770
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, the United Arab Emirates, Israel, Timor-Leste!"
+   }
+  ],
+  "title": "Syria or Tajikistan: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 9,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "ph",
+     "in",
+     "th",
+     "pk"
+    ],
+    "names": [
+     "Philippines",
+     "India",
+     "Thailand",
+     "Pakistan"
+    ],
+    "values": [
+     116786962,
+     1463865525,
+     71619863,
+     255219554
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "India, Pakistan, the Philippines, Thailand!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "cn",
+     "kz",
+     "tm",
+     "ir"
+    ],
+    "names": [
+     "China",
+     "Kazakhstan",
+     "Turkmenistan",
+     "Iran"
+    ],
+    "values": [
+     9706961,
+     2724900,
+     488100,
+     1648195
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "China, Kazakhstan, Iran, Turkmenistan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bw",
+     "tg",
+     "mr",
+     "ci"
+    ],
+    "names": [
+     "Botswana",
+     "Togo",
+     "Mauritania",
+     "Ivory Coast"
+    ],
+    "values": [
+     2562122,
+     8591626,
+     5315065,
+     32711547
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Ivory Coast, Togo, Mauritania, Botswana!"
+   }
+  ],
+  "title": "Put the Philippines, India, Thailand and Pakistan in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 10,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kg",
+     "lk",
+     "uz",
+     "jp"
+    ],
+    "names": [
+     "Kyrgyzstan",
+     "Sri Lanka",
+     "Uzbekistan",
+     "Japan"
+    ],
+    "values": [
+     199951,
+     65610,
+     447400,
+     377930
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Uzbekistan, Japan, Kyrgyzstan, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "et",
+     "mg",
+     "tz",
+     "ly"
+    ],
+    "names": [
+     "Ethiopia",
+     "Madagascar",
+     "Tanzania",
+     "Libya"
+    ],
+    "values": [
+     135472051,
+     32740678,
+     70545865,
+     7458555
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Ethiopia, Tanzania, Madagascar, Libya!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "gy",
+     "sv",
+     "hn",
+     "bs"
+    ],
+    "names": [
+     "Guyana",
+     "El Salvador",
+     "Honduras",
+     "Bahamas"
+    ],
+    "values": [
+     214969,
+     21041,
+     112492,
+     13943
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Honduras, El Salvador, the Bahamas!"
+   }
+  ],
+  "title": "Put Kyrgyzstan, Sri Lanka, Uzbekistan and Japan in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 11,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "eg",
+     "ng",
+     "so",
+     "za"
+    ],
+    "names": [
+     "Egypt",
+     "Nigeria",
+     "Somalia",
+     "South Africa"
+    ],
+    "values": [
+     118365995,
+     237527782,
+     19654739,
+     64747319
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Nigeria, Egypt, South Africa, Somalia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "gt",
+     "ht",
+     "ni",
+     "do"
+    ],
+    "names": [
+     "Guatemala",
+     "Haiti",
+     "Nicaragua",
+     "Dominican Republic"
+    ],
+    "values": [
+     108889,
+     27750,
+     130373,
+     48671
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Nicaragua, Guatemala, the Dominican Republic, Haiti!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ie",
+     "hr",
+     "ch",
+     "nl"
+    ],
+    "names": [
+     "Ireland",
+     "Croatia",
+     "Switzerland",
+     "Netherlands"
+    ],
+    "values": [
+     5484367,
+     3876200,
+     9092436,
+     18087633
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "The Netherlands, Switzerland, Ireland, Croatia!"
+   }
+  ],
+  "title": "Rank Egypt, Nigeria, Somalia and South Africa by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 12,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "py",
+     "cl",
+     "ar",
+     "cu"
+    ],
+    "names": [
+     "Paraguay",
+     "Chile",
+     "Argentina",
+     "Cuba"
+    ],
+    "values": [
+     406752,
+     756102,
+     2780400,
+     109884
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Argentina, Chile, Paraguay, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "es",
+     "fr",
+     "at",
+     "se"
+    ],
+    "names": [
+     "Spain",
+     "France",
+     "Austria",
+     "Sweden"
+    ],
+    "values": [
+     49355143,
+     68720337,
+     9208163,
+     10596620
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "France, Spain, Sweden, Austria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "bt",
+     "am",
+     "bd"
+    ],
+    "names": [
+     "Myanmar",
+     "Bhutan",
+     "Armenia",
+     "Bangladesh"
+    ],
+    "values": [
+     676578,
+     38394,
+     29743,
+     147570
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Myanmar, Bangladesh, Bhutan, Armenia!"
+   }
+  ],
+  "title": "Can you rank these countries in the Americas by size?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 13,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "gb",
+     "ru",
+     "by",
+     "ro"
+    ],
+    "names": [
+     "United Kingdom",
+     "Russia",
+     "Belarus",
+     "Romania"
+    ],
+    "values": [
+     69487000,
+     143513328,
+     9085991,
+     19020271
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Russia, the United Kingdom, Romania, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "sa",
+     "iq",
+     "ye",
+     "jo"
+    ],
+    "names": [
+     "Saudi Arabia",
+     "Iraq",
+     "Yemen",
+     "Jordan"
+    ],
+    "values": [
+     2149690,
+     438317,
+     527968,
+     89342
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Saudi Arabia, Yemen, Iraq, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tn",
+     "ga",
+     "gh",
+     "mw"
+    ],
+    "names": [
+     "Tunisia",
+     "Gabon",
+     "Ghana",
+     "Malawi"
+    ],
+    "values": [
+     12348573,
+     2593130,
+     35064272,
+     22216120
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Ghana, Malawi, Tunisia, Gabon!"
+   }
+  ],
+  "title": "Romania or Belarus: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 14,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "id",
+     "la",
+     "vn",
+     "np"
+    ],
+    "names": [
+     "Indonesia",
+     "Laos",
+     "Vietnam",
+     "Nepal"
+    ],
+    "values": [
+     1904569,
+     236800,
+     331212,
+     147181
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Indonesia, Vietnam, Laos, Nepal!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sl",
+     "bf",
+     "cd",
+     "sd"
+    ],
+    "names": [
+     "Sierra Leone",
+     "Burkina Faso",
+     "DR Congo",
+     "Sudan"
+    ],
+    "values": [
+     8819794,
+     24074580,
+     112832473,
+     51662147
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The DR Congo, Sudan, Burkina Faso, Sierra Leone!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "tt",
+     "sr",
+     "bz",
+     "pa"
+    ],
+    "names": [
+     "Trinidad and Tobago",
+     "Suriname",
+     "Belize",
+     "Panama"
+    ],
+    "values": [
+     5130,
+     163820,
+     22966,
+     75417
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Suriname, Panama, Belize, Trinidad and Tobago!"
+   }
+  ],
+  "title": "Put Indonesia, Laos, Vietnam and Nepal in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 15,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cg",
+     "ne",
+     "ma",
+     "zw"
+    ],
+    "names": [
+     "Congo",
+     "Niger",
+     "Morocco",
+     "Zimbabwe"
+    ],
+    "values": [
+     6484437,
+     27917831,
+     38430770,
+     16950795
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Morocco, Niger, Zimbabwe, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "bo",
+     "ec",
+     "pe",
+     "ve"
+    ],
+    "names": [
+     "Bolivia",
+     "Ecuador",
+     "Peru",
+     "Venezuela"
+    ],
+    "values": [
+     1098581,
+     276841,
+     1285216,
+     916445
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Peru, Bolivia, Venezuela, Ecuador!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "cy",
+     "pt",
+     "no",
+     "it"
+    ],
+    "names": [
+     "Cyprus",
+     "Portugal",
+     "Norway",
+     "Italy"
+    ],
+    "values": [
+     1370754,
+     10804871,
+     5610870,
+     58915656
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Italy, Portugal, Norway, Cyprus!"
+   }
+  ],
+  "title": "Put the Congo, Niger, Morocco and Zimbabwe in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 16,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "gr",
+     "bg",
+     "be",
+     "de"
+    ],
+    "names": [
+     "Greece",
+     "Bulgaria",
+     "Belgium",
+     "Germany"
+    ],
+    "values": [
+     131990,
+     110879,
+     30528,
+     357114
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Germany, Greece, Bulgaria, Belgium!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "kr",
+     "kh",
+     "kp",
+     "tr"
+    ],
+    "names": [
+     "South Korea",
+     "Cambodia",
+     "North Korea",
+     "Türkiye"
+    ],
+    "values": [
+     51684564,
+     17847982,
+     26571036,
+     85878556
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Türkiye, South Korea, North Korea, Cambodia!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "gn",
+     "cm",
+     "cf",
+     "lr"
+    ],
+    "names": [
+     "Guinea",
+     "Cameroon",
+     "Central African Republic",
+     "Liberia"
+    ],
+    "values": [
+     245857,
+     475442,
+     622984,
+     111369
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "The Central African Republic, Cameroon, Guinea, Liberia!"
+   }
+  ],
+  "title": "Rank Greece, Bulgaria, Belgium and Germany by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 17,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "az",
+     "af",
+     "my",
+     "sy"
+    ],
+    "names": [
+     "Azerbaijan",
+     "Afghanistan",
+     "Malaysia",
+     "Syria"
+    ],
+    "values": [
+     10246996,
+     43844111,
+     35977838,
+     25620427
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Afghanistan, Malaysia, Syria, Azerbaijan!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "zm",
+     "ao",
+     "ss",
+     "ug"
+    ],
+    "names": [
+     "Zambia",
+     "Angola",
+     "South Sudan",
+     "Uganda"
+    ],
+    "values": [
+     752612,
+     1246700,
+     619745,
+     241550
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Angola, Zambia, South Sudan, Uganda!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "ls",
+     "mu",
+     "er"
+    ],
+    "names": [
+     "Rwanda",
+     "Lesotho",
+     "Mauritius",
+     "Eritrea"
+    ],
+    "values": [
+     14569341,
+     2363325,
+     1243741,
+     3607003
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Rwanda, Eritrea, Lesotho, Mauritius!"
+   }
+  ],
+  "title": "Can you rank these Asian countries by population?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 18,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "in",
+     "kz",
+     "tj",
+     "th"
+    ],
+    "names": [
+     "India",
+     "Kazakhstan",
+     "Tajikistan",
+     "Thailand"
+    ],
+    "values": [
+     3287590,
+     2724900,
+     143100,
+     513120
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "India, Kazakhstan, Thailand, Tajikistan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tg",
+     "ke",
+     "dz",
+     "sn"
+    ],
+    "names": [
+     "Togo",
+     "Kenya",
+     "Algeria",
+     "Senegal"
+    ],
+    "values": [
+     8591626,
+     57532493,
+     47435312,
+     18931966
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Kenya, Algeria, Senegal, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "dm",
+     "gd",
+     "vc",
+     "ag"
+    ],
+    "names": [
+     "Dominica",
+     "Grenada",
+     "Saint Vincent and the Grenadines",
+     "Antigua and Barbuda"
+    ],
+    "values": [
+     751,
+     344,
+     389,
+     442
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Antigua and Barbuda, Saint Vincent and the Grenadines, Grenada!"
+   }
+  ],
+  "title": "Algeria or Togo: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 19,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ml",
+     "ci",
+     "bi",
+     "et"
+    ],
+    "names": [
+     "Mali",
+     "Ivory Coast",
+     "Burundi",
+     "Ethiopia"
+    ],
+    "values": [
+     25198821,
+     32711547,
+     14390003,
+     135472051
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ethiopia, Ivory Coast, Mali, Burundi!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "ua",
+     "rs",
+     "cz",
+     "pl"
+    ],
+    "names": [
+     "Ukraine",
+     "Serbia",
+     "Czechia",
+     "Poland"
+    ],
+    "values": [
+     603500,
+     88361,
+     78865,
+     312679
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Ukraine, Poland, Serbia, Czechia!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "me",
+     "mk",
+     "hu",
+     "is"
+    ],
+    "names": [
+     "Montenegro",
+     "North Macedonia",
+     "Hungary",
+     "Iceland"
+    ],
+    "values": [
+     623129,
+     1820909,
+     9514251,
+     392404
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Hungary, North Macedonia, Montenegro, Iceland!"
+   }
+  ],
+  "title": "Put Mali, Ivory Coast, Burundi and Ethiopia in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 20,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "co",
+     "ca",
+     "mx",
+     "br"
+    ],
+    "names": [
+     "Colombia",
+     "Canada",
+     "Mexico",
+     "Brazil"
+    ],
+    "values": [
+     1141748,
+     9984670,
+     1964375,
+     8515767
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Canada, Brazil, Mexico, Colombia!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "il",
+     "tm",
+     "ir",
+     "uz"
+    ],
+    "names": [
+     "Israel",
+     "Turkmenistan",
+     "Iran",
+     "Uzbekistan"
+    ],
+    "values": [
+     10122800,
+     7618847,
+     92417681,
+     37053428
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Iran, Uzbekistan, Israel, Turkmenistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "lk",
+     "pk",
+     "mn",
+     "ph"
+    ],
+    "names": [
+     "Sri Lanka",
+     "Pakistan",
+     "Mongolia",
+     "Philippines"
+    ],
+    "values": [
+     65610,
+     881912,
+     1564110,
+     342353
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Pakistan, the Philippines, Sri Lanka!"
+   }
+  ],
+  "title": "Put Colombia, Canada, Mexico and Brazil in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 21,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "fr",
+     "se",
+     "nl",
+     "at"
+    ],
+    "names": [
+     "France",
+     "Sweden",
+     "Netherlands",
+     "Austria"
+    ],
+    "values": [
+     68720337,
+     10596620,
+     18087633,
+     9208163
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "France, the Netherlands, Sweden, Austria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "bd",
+     "ae",
+     "mm",
+     "kg"
+    ],
+    "names": [
+     "Bangladesh",
+     "United Arab Emirates",
+     "Myanmar",
+     "Kyrgyzstan"
+    ],
+    "values": [
+     147570,
+     83600,
+     676578,
+     199951
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Myanmar, Kyrgyzstan, Bangladesh, the United Arab Emirates!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mr",
+     "ly",
+     "mg",
+     "gm"
+    ],
+    "names": [
+     "Mauritania",
+     "Libya",
+     "Madagascar",
+     "Gambia"
+    ],
+    "values": [
+     5315065,
+     7458555,
+     32740678,
+     2822093
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Madagascar, Libya, Mauritania, the Gambia!"
+   }
+  ],
+  "title": "Rank France, Sweden, the Netherlands and Austria by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 22,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "jo",
+     "ye",
+     "iq",
+     "jp"
+    ],
+    "names": [
+     "Jordan",
+     "Yemen",
+     "Iraq",
+     "Japan"
+    ],
+    "values": [
+     89342,
+     527968,
+     438317,
+     377930
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Yemen, Iraq, Japan, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mz",
+     "mw",
+     "bj",
+     "tz"
+    ],
+    "names": [
+     "Mozambique",
+     "Malawi",
+     "Benin",
+     "Tanzania"
+    ],
+    "values": [
+     35631653,
+     22216120,
+     14814460,
+     70545865
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Tanzania, Mozambique, Malawi, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "gy",
+     "do",
+     "ni",
+     "jm"
+    ],
+    "names": [
+     "Guyana",
+     "Dominican Republic",
+     "Nicaragua",
+     "Jamaica"
+    ],
+    "values": [
+     214969,
+     48671,
+     130373,
+     10991
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Nicaragua, the Dominican Republic, Jamaica!"
+   }
+  ],
+  "title": "Benin or Tanzania: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 23,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tn",
+     "ng",
+     "bf",
+     "eg"
+    ],
+    "names": [
+     "Tunisia",
+     "Nigeria",
+     "Burkina Faso",
+     "Egypt"
+    ],
+    "values": [
+     12348573,
+     237527782,
+     24074580,
+     118365995
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Nigeria, Egypt, Burkina Faso, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cl",
+     "gt",
+     "py",
+     "ht"
+    ],
+    "names": [
+     "Chile",
+     "Guatemala",
+     "Paraguay",
+     "Haiti"
+    ],
+    "values": [
+     756102,
+     108889,
+     406752,
+     27750
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Chile, Paraguay, Guatemala, Haiti!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "fi",
+     "lt",
+     "ro",
+     "by"
+    ],
+    "names": [
+     "Finland",
+     "Lithuania",
+     "Romania",
+     "Belarus"
+    ],
+    "values": [
+     5646436,
+     2888774,
+     19020271,
+     9085991
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Romania, Belarus, Finland, Lithuania!"
+   }
+  ],
+  "title": "Tunisia or Burkina Faso: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 24,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ve",
+     "ec",
+     "bo",
+     "cu"
+    ],
+    "names": [
+     "Venezuela",
+     "Ecuador",
+     "Bolivia",
+     "Cuba"
+    ],
+    "values": [
+     916445,
+     276841,
+     1098581,
+     109884
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Bolivia, Venezuela, Ecuador, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "pt",
+     "es",
+     "ch",
+     "ru"
+    ],
+    "names": [
+     "Portugal",
+     "Spain",
+     "Switzerland",
+     "Russia"
+    ],
+    "values": [
+     10804871,
+     49355143,
+     9092436,
+     143513328
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, Spain, Portugal, Switzerland!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "id",
+     "ge",
+     "sa",
+     "vn"
+    ],
+    "names": [
+     "Indonesia",
+     "Georgia",
+     "Saudi Arabia",
+     "Vietnam"
+    ],
+    "values": [
+     1904569,
+     69700,
+     2149690,
+     331212
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Saudi Arabia, Indonesia, Vietnam, Georgia!"
+   }
+  ],
+  "title": "Put Venezuela, Ecuador, Bolivia and Cuba in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 25,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "de",
+     "gb",
+     "be"
+    ],
+    "names": [
+     "Italy",
+     "Germany",
+     "United Kingdom",
+     "Belgium"
+    ],
+    "values": [
+     58915656,
+     83491249,
+     69487000,
+     11941781
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Germany, the United Kingdom, Italy, Belgium!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kr",
+     "np",
+     "kp",
+     "tr"
+    ],
+    "names": [
+     "South Korea",
+     "Nepal",
+     "North Korea",
+     "Türkiye"
+    ],
+    "values": [
+     100210,
+     147181,
+     120538,
+     783562
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Türkiye, Nepal, North Korea, South Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "na",
+     "ma",
+     "sl",
+     "dj"
+    ],
+    "names": [
+     "Namibia",
+     "Morocco",
+     "Sierra Leone",
+     "Djibouti"
+    ],
+    "values": [
+     3092816,
+     38430770,
+     8819794,
+     1184076
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Morocco, Sierra Leone, Namibia, Djibouti!"
+   }
+  ],
+  "title": "Put Italy, Germany, the United Kingdom and Belgium in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 26,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "my",
+     "la",
+     "sy",
+     "af"
+    ],
+    "names": [
+     "Malaysia",
+     "Laos",
+     "Syria",
+     "Afghanistan"
+    ],
+    "values": [
+     330803,
+     236800,
+     185180,
+     652230
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Afghanistan, Malaysia, Laos, Syria!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "so",
+     "cm",
+     "ss",
+     "zw"
+    ],
+    "names": [
+     "Somalia",
+     "Cameroon",
+     "South Sudan",
+     "Zimbabwe"
+    ],
+    "values": [
+     19654739,
+     29879337,
+     12188788,
+     16950795
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Cameroon, Somalia, Zimbabwe, South Sudan!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "pa",
+     "sr",
+     "tt",
+     "bs"
+    ],
+    "names": [
+     "Panama",
+     "Suriname",
+     "Trinidad and Tobago",
+     "Bahamas"
+    ],
+    "values": [
+     75417,
+     163820,
+     5130,
+     13943
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Suriname, Panama, the Bahamas, Trinidad and Tobago!"
+   }
+  ],
+  "title": "Rank Malaysia, Laos, Syria and Afghanistan by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 27,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cd",
+     "zm",
+     "rw",
+     "dz"
+    ],
+    "names": [
+     "DR Congo",
+     "Zambia",
+     "Rwanda",
+     "Algeria"
+    ],
+    "values": [
+     112832473,
+     21913874,
+     14569341,
+     47435312
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The DR Congo, Algeria, Zambia, Rwanda!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "az",
+     "kh",
+     "th",
+     "tj"
+    ],
+    "names": [
+     "Azerbaijan",
+     "Cambodia",
+     "Thailand",
+     "Tajikistan"
+    ],
+    "values": [
+     86600,
+     181035,
+     513120,
+     143100
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Thailand, Cambodia, Tajikistan, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "md",
+     "lu",
+     "lv",
+     "sk"
+    ],
+    "names": [
+     "Moldova",
+     "Luxembourg",
+     "Latvia",
+     "Slovakia"
+    ],
+    "values": [
+     2360527,
+     686970,
+     1847785,
+     5413813
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovakia, Moldova, Latvia, Luxembourg!"
+   }
+  ],
+  "title": "Can you rank these European countries by population?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 28,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "cz",
+     "rs",
+     "pl",
+     "bg"
+    ],
+    "names": [
+     "Czechia",
+     "Serbia",
+     "Poland",
+     "Bulgaria"
+    ],
+    "values": [
+     78865,
+     88361,
+     312679,
+     110879
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Poland, Bulgaria, Serbia, Czechia!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ci",
+     "za",
+     "ml",
+     "ao"
+    ],
+    "names": [
+     "Ivory Coast",
+     "South Africa",
+     "Mali",
+     "Angola"
+    ],
+    "values": [
+     32711547,
+     64747319,
+     25198821,
+     39040039
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "South Africa, Angola, Ivory Coast, Mali!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "bn",
+     "bt",
+     "am",
+     "tl"
+    ],
+    "names": [
+     "Brunei",
+     "Bhutan",
+     "Armenia",
+     "Timor-Leste"
+    ],
+    "values": [
+     5765,
+     38394,
+     29743,
+     14874
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bhutan, Armenia, Timor-Leste, Brunei!"
+   }
+  ],
+  "title": "South Africa or Mali: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 29,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "in",
+     "pk",
+     "lk",
+     "ph"
+    ],
+    "names": [
+     "India",
+     "Pakistan",
+     "Sri Lanka",
+     "Philippines"
+    ],
+    "values": [
+     1463865525,
+     255219554,
+     21756000,
+     116786962
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "India, Pakistan, the Philippines, Sri Lanka!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tm",
+     "kz",
+     "cn",
+     "ir"
+    ],
+    "names": [
+     "Turkmenistan",
+     "Kazakhstan",
+     "China",
+     "Iran"
+    ],
+    "values": [
+     488100,
+     2724900,
+     9706961,
+     1648195
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "China, Kazakhstan, Iran, Turkmenistan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tg",
+     "cg",
+     "gw",
+     "ug"
+    ],
+    "names": [
+     "Togo",
+     "Congo",
+     "Guinea-Bissau",
+     "Uganda"
+    ],
+    "values": [
+     8591626,
+     6484437,
+     2249515,
+     51384894
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Uganda, Togo, the Congo, Guinea-Bissau!"
+   }
+  ],
+  "title": "Put India, Pakistan, Sri Lanka and the Philippines in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 30,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kg",
+     "mm",
+     "ae",
+     "uz"
+    ],
+    "names": [
+     "Kyrgyzstan",
+     "Myanmar",
+     "United Arab Emirates",
+     "Uzbekistan"
+    ],
+    "values": [
+     199951,
+     676578,
+     83600,
+     447400
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Myanmar, Uzbekistan, Kyrgyzstan, the United Arab Emirates!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sd",
+     "gh",
+     "sn",
+     "et"
+    ],
+    "names": [
+     "Sudan",
+     "Ghana",
+     "Senegal",
+     "Ethiopia"
+    ],
+    "values": [
+     51662147,
+     35064272,
+     18931966,
+     135472051
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Ethiopia, Sudan, Ghana, Senegal!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "bz",
+     "hn",
+     "uy",
+     "cr"
+    ],
+    "names": [
+     "Belize",
+     "Honduras",
+     "Uruguay",
+     "Costa Rica"
+    ],
+    "values": [
+     22966,
+     112492,
+     181034,
+     51100
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Uruguay, Honduras, Costa Rica, Belize!"
+   }
+  ],
+  "title": "Put Kyrgyzstan, Myanmar, the United Arab Emirates and Uzbekistan in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 31,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ne",
+     "tz",
+     "mz",
+     "td"
+    ],
+    "names": [
+     "Niger",
+     "Tanzania",
+     "Mozambique",
+     "Chad"
+    ],
+    "values": [
+     27917831,
+     70545865,
+     35631653,
+     21003705
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Tanzania, Mozambique, Niger, Chad!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "se",
+     "nl",
+     "at",
+     "fr"
+    ],
+    "names": [
+     "Sweden",
+     "Netherlands",
+     "Austria",
+     "France"
+    ],
+    "values": [
+     450295,
+     41850,
+     83871,
+     551695
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "France, Sweden, Austria, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "cy",
+     "al",
+     "is",
+     "ie"
+    ],
+    "names": [
+     "Cyprus",
+     "Albania",
+     "Iceland",
+     "Ireland"
+    ],
+    "values": [
+     1370754,
+     2349580,
+     392404,
+     5484367
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Ireland, Albania, Cyprus, Iceland!"
+   }
+  ],
+  "title": "Rank Niger, Tanzania, Mozambique and Chad by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 32,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ni",
+     "mx",
+     "gt",
+     "py"
+    ],
+    "names": [
+     "Nicaragua",
+     "Mexico",
+     "Guatemala",
+     "Paraguay"
+    ],
+    "values": [
+     130373,
+     1964375,
+     108889,
+     406752
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Mexico, Paraguay, Nicaragua, Guatemala!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "il",
+     "bd",
+     "iq",
+     "jp"
+    ],
+    "names": [
+     "Israel",
+     "Bangladesh",
+     "Iraq",
+     "Japan"
+    ],
+    "values": [
+     10122800,
+     175686899,
+     47020774,
+     123366734
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Bangladesh, Japan, Iraq, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kw",
+     "lb",
+     "jo",
+     "om"
+    ],
+    "names": [
+     "Kuwait",
+     "Lebanon",
+     "Jordan",
+     "Oman"
+    ],
+    "values": [
+     17818,
+     10452,
+     89342,
+     309500
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, Jordan, Kuwait, Lebanon!"
+   }
+  ],
+  "title": "Israel or Iraq: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 33,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "pt",
+     "es",
+     "ro",
+     "ru"
+    ],
+    "names": [
+     "Portugal",
+     "Spain",
+     "Romania",
+     "Russia"
+    ],
+    "values": [
+     10804871,
+     49355143,
+     19020271,
+     143513328
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Russia, Spain, Romania, Portugal!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "tn",
+     "eg",
+     "ly",
+     "ke"
+    ],
+    "names": [
+     "Tunisia",
+     "Egypt",
+     "Libya",
+     "Kenya"
+    ],
+    "values": [
+     163610,
+     1002450,
+     1759540,
+     580367
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Libya, Egypt, Kenya, Tunisia!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bw",
+     "sz",
+     "mr",
+     "gn"
+    ],
+    "names": [
+     "Botswana",
+     "Eswatini",
+     "Mauritania",
+     "Guinea"
+    ],
+    "values": [
+     2562122,
+     1256174,
+     5315065,
+     15099727
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Guinea, Mauritania, Botswana, Eswatini!"
+   }
+  ],
+  "title": "Romania or Portugal: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 34,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "id",
+     "ye",
+     "sa",
+     "vn"
+    ],
+    "names": [
+     "Indonesia",
+     "Yemen",
+     "Saudi Arabia",
+     "Vietnam"
+    ],
+    "values": [
+     1904569,
+     527968,
+     2149690,
+     331212
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Saudi Arabia, Indonesia, Yemen, Vietnam!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mg",
+     "bj",
+     "bf",
+     "sl"
+    ],
+    "names": [
+     "Madagascar",
+     "Benin",
+     "Burkina Faso",
+     "Sierra Leone"
+    ],
+    "values": [
+     32740678,
+     14814460,
+     24074580,
+     8819794
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Madagascar, Burkina Faso, Benin, Sierra Leone!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "gy",
+     "bo",
+     "ve",
+     "do"
+    ],
+    "names": [
+     "Guyana",
+     "Bolivia",
+     "Venezuela",
+     "Dominican Republic"
+    ],
+    "values": [
+     214969,
+     1098581,
+     916445,
+     48671
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bolivia, Venezuela, Guyana, the Dominican Republic!"
+   }
+  ],
+  "title": "Put Indonesia, Yemen, Saudi Arabia and Vietnam in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 35,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bi",
+     "so",
+     "zw",
+     "cm"
+    ],
+    "names": [
+     "Burundi",
+     "Somalia",
+     "Zimbabwe",
+     "Cameroon"
+    ],
+    "values": [
+     14390003,
+     19654739,
+     16950795,
+     29879337
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Cameroon, Somalia, Zimbabwe, Burundi!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "co",
+     "pe",
+     "ec",
+     "cl"
+    ],
+    "names": [
+     "Colombia",
+     "Peru",
+     "Ecuador",
+     "Chile"
+    ],
+    "values": [
+     1141748,
+     1285216,
+     276841,
+     756102
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Peru, Colombia, Chile, Ecuador!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "by",
+     "dk",
+     "be",
+     "ba"
+    ],
+    "names": [
+     "Belarus",
+     "Denmark",
+     "Belgium",
+     "Bosnia and Herzegovina"
+    ],
+    "values": [
+     9085991,
+     6009169,
+     11941781,
+     3140095
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Belgium, Belarus, Denmark, Bosnia and Herzegovina!"
+   }
+  ],
+  "title": "Put Burundi, Somalia, Zimbabwe and Cameroon in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 36,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "hu",
+     "gb",
+     "ch",
+     "ua"
+    ],
+    "names": [
+     "Hungary",
+     "United Kingdom",
+     "Switzerland",
+     "Ukraine"
+    ],
+    "values": [
+     93028,
+     242900,
+     41284,
+     603500
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Ukraine, the United Kingdom, Hungary, Switzerland!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "tj",
+     "np",
+     "sy",
+     "tr"
+    ],
+    "names": [
+     "Tajikistan",
+     "Nepal",
+     "Syria",
+     "Türkiye"
+    ],
+    "values": [
+     10786734,
+     29618118,
+     25620427,
+     85878556
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Türkiye, Nepal, Syria, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mn",
+     "ge",
+     "th",
+     "my"
+    ],
+    "names": [
+     "Mongolia",
+     "Georgia",
+     "Thailand",
+     "Malaysia"
+    ],
+    "values": [
+     1564110,
+     69700,
+     513120,
+     330803
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Thailand, Malaysia, Georgia!"
+   }
+  ],
+  "title": "Rank Hungary, the United Kingdom, Switzerland and Ukraine by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 37,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "pl",
+     "cz",
+     "rs",
+     "de"
+    ],
+    "names": [
+     "Poland",
+     "Czechia",
+     "Serbia",
+     "Germany"
+    ],
+    "values": [
+     36435861,
+     10886878,
+     6549143,
+     83491249
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Germany, Poland, Czechia, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "la",
+     "kr",
+     "kh",
+     "af"
+    ],
+    "names": [
+     "Laos",
+     "South Korea",
+     "Cambodia",
+     "Afghanistan"
+    ],
+    "values": [
+     236800,
+     100210,
+     181035,
+     652230
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Afghanistan, Laos, Cambodia, South Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "dj",
+     "gq",
+     "lr"
+    ],
+    "names": [
+     "Rwanda",
+     "Djibouti",
+     "Equatorial Guinea",
+     "Liberia"
+    ],
+    "values": [
+     14569341,
+     1184076,
+     1938431,
+     5731206
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Rwanda, Liberia, Equatorial Guinea, Djibouti!"
+   }
+  ],
+  "title": "Czechia or Serbia: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 38,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "lk",
+     "ph",
+     "pk",
+     "tm"
+    ],
+    "names": [
+     "Sri Lanka",
+     "Philippines",
+     "Pakistan",
+     "Turkmenistan"
+    ],
+    "values": [
+     65610,
+     342353,
+     881912,
+     488100
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Pakistan, Turkmenistan, the Philippines, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "dz",
+     "tg",
+     "mw",
+     "ma"
+    ],
+    "names": [
+     "Algeria",
+     "Togo",
+     "Malawi",
+     "Morocco"
+    ],
+    "values": [
+     47435312,
+     8591626,
+     22216120,
+     38430770
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Algeria, Morocco, Malawi, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ag",
+     "dm",
+     "vc",
+     "lc"
+    ],
+    "names": [
+     "Antigua and Barbuda",
+     "Dominica",
+     "Saint Vincent and the Grenadines",
+     "Saint Lucia"
+    ],
+    "values": [
+     442,
+     751,
+     389,
+     616
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Saint Lucia, Antigua and Barbuda, Saint Vincent and the Grenadines!"
+   }
+  ],
+  "title": "Morocco or Malawi: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 39,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cd",
+     "sn",
+     "ng",
+     "ao"
+    ],
+    "names": [
+     "DR Congo",
+     "Senegal",
+     "Nigeria",
+     "Angola"
+    ],
+    "values": [
+     112832473,
+     18931966,
+     237527782,
+     39040039
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Nigeria, the DR Congo, Angola, Senegal!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "uz",
+     "in",
+     "kp",
+     "ir"
+    ],
+    "names": [
+     "Uzbekistan",
+     "India",
+     "North Korea",
+     "Iran"
+    ],
+    "values": [
+     447400,
+     3287590,
+     120538,
+     1648195
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "India, Iran, Uzbekistan, North Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "hr",
+     "fi",
+     "gr"
+    ],
+    "names": [
+     "Italy",
+     "Croatia",
+     "Finland",
+     "Greece"
+    ],
+    "values": [
+     58915656,
+     3876200,
+     5646436,
+     10413962
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Italy, Greece, Finland, Croatia!"
+   }
+  ],
+  "title": "Put the DR Congo, Senegal, Nigeria and Angola in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 40,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "se",
+     "nl",
+     "bg",
+     "at"
+    ],
+    "names": [
+     "Sweden",
+     "Netherlands",
+     "Bulgaria",
+     "Austria"
+    ],
+    "values": [
+     450295,
+     41850,
+     110879,
+     83871
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Sweden, Bulgaria, Austria, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "ae",
+     "kg",
+     "kz"
+    ],
+    "names": [
+     "Myanmar",
+     "United Arab Emirates",
+     "Kyrgyzstan",
+     "Kazakhstan"
+    ],
+    "values": [
+     54850648,
+     11513149,
+     7343064,
+     20843754
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Myanmar, Kazakhstan, the United Arab Emirates, Kyrgyzstan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tl",
+     "qa",
+     "bt",
+     "am"
+    ],
+    "names": [
+     "Timor-Leste",
+     "Qatar",
+     "Bhutan",
+     "Armenia"
+    ],
+    "values": [
+     14874,
+     11586,
+     38394,
+     29743
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bhutan, Armenia, Timor-Leste, Qatar!"
+   }
+  ],
+  "title": "Put Sweden, the Netherlands, Bulgaria and Austria in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 41,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "jp",
+     "bd",
+     "il",
+     "iq"
+    ],
+    "names": [
+     "Japan",
+     "Bangladesh",
+     "Israel",
+     "Iraq"
+    ],
+    "values": [
+     123366734,
+     175686899,
+     10122800,
+     47020774
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Bangladesh, Japan, Iraq, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "gh",
+     "tz",
+     "ci",
+     "ml"
+    ],
+    "names": [
+     "Ghana",
+     "Tanzania",
+     "Ivory Coast",
+     "Mali"
+    ],
+    "values": [
+     238533,
+     945087,
+     322463,
+     1240192
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Mali, Tanzania, Ivory Coast, Ghana!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "na",
+     "td",
+     "cg",
+     "ne"
+    ],
+    "names": [
+     "Namibia",
+     "Chad",
+     "Congo",
+     "Niger"
+    ],
+    "values": [
+     3092816,
+     21003705,
+     6484437,
+     27917831
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Niger, Chad, the Congo, Namibia!"
+   }
+  ],
+  "title": "Rank Japan, Bangladesh, Israel and Iraq by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 42,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "ug",
+     "zm",
+     "ss",
+     "tn"
+    ],
+    "names": [
+     "Uganda",
+     "Zambia",
+     "South Sudan",
+     "Tunisia"
+    ],
+    "values": [
+     241550,
+     752612,
+     619745,
+     163610
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Zambia, South Sudan, Uganda, Tunisia!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "za",
+     "et",
+     "gn",
+     "sd"
+    ],
+    "names": [
+     "South Africa",
+     "Ethiopia",
+     "Guinea",
+     "Sudan"
+    ],
+    "values": [
+     64747319,
+     135472051,
+     15099727,
+     51662147
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Ethiopia, South Africa, Sudan, Guinea!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cr",
+     "jm",
+     "sr",
+     "ht"
+    ],
+    "names": [
+     "Costa Rica",
+     "Jamaica",
+     "Suriname",
+     "Haiti"
+    ],
+    "values": [
+     51100,
+     10991,
+     163820,
+     27750
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Suriname, Costa Rica, Haiti, Jamaica!"
+   }
+  ],
+  "title": "Can you rank these African countries by size?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 43,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bj",
+     "mg",
+     "bf",
+     "eg"
+    ],
+    "names": [
+     "Benin",
+     "Madagascar",
+     "Burkina Faso",
+     "Egypt"
+    ],
+    "values": [
+     14814460,
+     32740678,
+     24074580,
+     118365995
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Egypt, Madagascar, Burkina Faso, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "py",
+     "bo",
+     "ve",
+     "gt"
+    ],
+    "names": [
+     "Paraguay",
+     "Bolivia",
+     "Venezuela",
+     "Guatemala"
+    ],
+    "values": [
+     406752,
+     1098581,
+     916445,
+     108889
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Bolivia, Venezuela, Paraguay, Guatemala!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "md",
+     "me",
+     "ee",
+     "mk"
+    ],
+    "names": [
+     "Moldova",
+     "Montenegro",
+     "Estonia",
+     "North Macedonia"
+    ],
+    "values": [
+     2360527,
+     623129,
+     1366475,
+     1820909
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Moldova, North Macedonia, Estonia, Montenegro!"
+   }
+  ],
+  "title": "Burkina Faso or Benin: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 44,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ec",
+     "pe",
+     "mx",
+     "cu"
+    ],
+    "names": [
+     "Ecuador",
+     "Peru",
+     "Mexico",
+     "Cuba"
+    ],
+    "values": [
+     276841,
+     1285216,
+     1964375,
+     109884
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Mexico, Peru, Ecuador, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "by",
+     "ru",
+     "fr",
+     "be"
+    ],
+    "names": [
+     "Belarus",
+     "Russia",
+     "France",
+     "Belgium"
+    ],
+    "values": [
+     9085991,
+     143513328,
+     68720337,
+     11941781
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, France, Belgium, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kw",
+     "jo",
+     "lb",
+     "om"
+    ],
+    "names": [
+     "Kuwait",
+     "Jordan",
+     "Lebanon",
+     "Oman"
+    ],
+    "values": [
+     17818,
+     89342,
+     10452,
+     309500
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, Jordan, Kuwait, Lebanon!"
+   }
+  ],
+  "title": "Put Ecuador, Peru, Mexico and Cuba in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 45,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "gb",
+     "pt",
+     "ua",
+     "ro"
+    ],
+    "names": [
+     "United Kingdom",
+     "Portugal",
+     "Ukraine",
+     "Romania"
+    ],
+    "values": [
+     69487000,
+     10804871,
+     38980376,
+     19020271
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The United Kingdom, Ukraine, Romania, Portugal!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "ye",
+     "my",
+     "tr",
+     "tj"
+    ],
+    "names": [
+     "Yemen",
+     "Malaysia",
+     "Türkiye",
+     "Tajikistan"
+    ],
+    "values": [
+     527968,
+     330803,
+     783562,
+     143100
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Türkiye, Yemen, Malaysia, Tajikistan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cf",
+     "sz",
+     "ga",
+     "sl"
+    ],
+    "names": [
+     "Central African Republic",
+     "Eswatini",
+     "Gabon",
+     "Sierra Leone"
+    ],
+    "values": [
+     5513282,
+     1256174,
+     2593130,
+     8819794
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Sierra Leone, the Central African Republic, Gabon, Eswatini!"
+   }
+  ],
+  "title": "Put the United Kingdom, Portugal, Ukraine and Romania in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 46,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "th",
+     "id",
+     "kr",
+     "np"
+    ],
+    "names": [
+     "Thailand",
+     "Indonesia",
+     "South Korea",
+     "Nepal"
+    ],
+    "values": [
+     513120,
+     1904569,
+     100210,
+     147181
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Indonesia, Thailand, Nepal, South Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "cm",
+     "mz",
+     "bi"
+    ],
+    "names": [
+     "Libya",
+     "Cameroon",
+     "Mozambique",
+     "Burundi"
+    ],
+    "values": [
+     7458555,
+     29879337,
+     35631653,
+     14390003
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Mozambique, Cameroon, Burundi, Libya!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "uy",
+     "sv",
+     "pa",
+     "hn"
+    ],
+    "names": [
+     "Uruguay",
+     "El Salvador",
+     "Panama",
+     "Honduras"
+    ],
+    "values": [
+     181034,
+     21041,
+     75417,
+     112492
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Uruguay, Honduras, Panama, El Salvador!"
+   }
+  ],
+  "title": "Rank Thailand, Indonesia, South Korea and Nepal by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 47,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tg",
+     "zw",
+     "ke",
+     "so"
+    ],
+    "names": [
+     "Togo",
+     "Zimbabwe",
+     "Kenya",
+     "Somalia"
+    ],
+    "values": [
+     8591626,
+     16950795,
+     57532493,
+     19654739
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Kenya, Somalia, Zimbabwe, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ni",
+     "co",
+     "cl",
+     "ar"
+    ],
+    "names": [
+     "Nicaragua",
+     "Colombia",
+     "Chile",
+     "Argentina"
+    ],
+    "values": [
+     130373,
+     1141748,
+     756102,
+     2780400
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Argentina, Colombia, Chile, Nicaragua!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ie",
+     "is",
+     "lv",
+     "rs"
+    ],
+    "names": [
+     "Ireland",
+     "Iceland",
+     "Latvia",
+     "Serbia"
+    ],
+    "values": [
+     5484367,
+     392404,
+     1847785,
+     6549143
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Serbia, Ireland, Latvia, Iceland!"
+   }
+  ],
+  "title": "Zimbabwe or Somalia: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 48,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "gr",
+     "hu",
+     "de",
+     "ch"
+    ],
+    "names": [
+     "Greece",
+     "Hungary",
+     "Germany",
+     "Switzerland"
+    ],
+    "values": [
+     131990,
+     93028,
+     357114,
+     41284
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Germany, Greece, Hungary, Switzerland!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "es",
+     "cz",
+     "it",
+     "pl"
+    ],
+    "names": [
+     "Spain",
+     "Czechia",
+     "Italy",
+     "Poland"
+    ],
+    "values": [
+     49355143,
+     10886878,
+     58915656,
+     36435861
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Italy, Spain, Poland, Czechia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mn",
+     "in",
+     "tm",
+     "cn"
+    ],
+    "names": [
+     "Mongolia",
+     "India",
+     "Turkmenistan",
+     "China"
+    ],
+    "values": [
+     1564110,
+     3287590,
+     488100,
+     9706961
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "China, India, Mongolia, Turkmenistan!"
+   }
+  ],
+  "title": "Spain or Poland: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 49,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "bg",
+     "nl",
+     "at",
+     "se"
+    ],
+    "names": [
+     "Bulgaria",
+     "Netherlands",
+     "Austria",
+     "Sweden"
+    ],
+    "values": [
+     6433302,
+     18087633,
+     9208163,
+     10596620
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The Netherlands, Sweden, Austria, Bulgaria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kh",
+     "vn",
+     "az",
+     "pk"
+    ],
+    "names": [
+     "Cambodia",
+     "Vietnam",
+     "Azerbaijan",
+     "Pakistan"
+    ],
+    "values": [
+     181035,
+     331212,
+     86600,
+     881912
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Pakistan, Vietnam, Cambodia, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "lr",
+     "dj",
+     "gw"
+    ],
+    "names": [
+     "Rwanda",
+     "Liberia",
+     "Djibouti",
+     "Guinea-Bissau"
+    ],
+    "values": [
+     14569341,
+     5731206,
+     1184076,
+     2249515
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Rwanda, Liberia, Guinea-Bissau, Djibouti!"
+   }
+  ],
+  "title": "Put Bulgaria, the Netherlands, Austria and Sweden in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 50,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "sa",
+     "bd",
+     "la"
+    ],
+    "names": [
+     "Myanmar",
+     "Saudi Arabia",
+     "Bangladesh",
+     "Laos"
+    ],
+    "values": [
+     676578,
+     2149690,
+     147570,
+     236800
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Saudi Arabia, Myanmar, Laos, Bangladesh!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ci",
+     "cg",
+     "sn",
+     "cd"
+    ],
+    "names": [
+     "Ivory Coast",
+     "Congo",
+     "Senegal",
+     "DR Congo"
+    ],
+    "values": [
+     32711547,
+     6484437,
+     18931966,
+     112832473
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The DR Congo, Ivory Coast, Senegal, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ag",
+     "gd",
+     "dm",
+     "vc"
+    ],
+    "names": [
+     "Antigua and Barbuda",
+     "Grenada",
+     "Dominica",
+     "Saint Vincent and the Grenadines"
+    ],
+    "values": [
+     442,
+     344,
+     751,
+     389
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Antigua and Barbuda, Saint Vincent and the Grenadines, Grenada!"
+   }
+  ],
+  "title": "Put Myanmar, Saudi Arabia, Bangladesh and Laos in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 51,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "za",
+     "et",
+     "sd",
+     "ne"
+    ],
+    "names": [
+     "South Africa",
+     "Ethiopia",
+     "Sudan",
+     "Niger"
+    ],
+    "values": [
+     64747319,
+     135472051,
+     51662147,
+     27917831
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ethiopia, South Africa, Sudan, Niger!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "lk",
+     "iq",
+     "ir",
+     "jp"
+    ],
+    "names": [
+     "Sri Lanka",
+     "Iraq",
+     "Iran",
+     "Japan"
+    ],
+    "values": [
+     65610,
+     438317,
+     1648195,
+     377930
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Iran, Iraq, Japan, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "hr",
+     "si",
+     "ba",
+     "sk"
+    ],
+    "names": [
+     "Croatia",
+     "Slovenia",
+     "Bosnia and Herzegovina",
+     "Slovakia"
+    ],
+    "values": [
+     3876200,
+     2130986,
+     3140095,
+     5413813
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovakia, Croatia, Bosnia and Herzegovina, Slovenia!"
+   }
+  ],
+  "title": "Rank South Africa, Ethiopia, Sudan and Niger by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 52,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "bo",
+     "py",
+     "do",
+     "gt"
+    ],
+    "names": [
+     "Bolivia",
+     "Paraguay",
+     "Dominican Republic",
+     "Guatemala"
+    ],
+    "values": [
+     1098581,
+     406752,
+     48671,
+     108889
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Bolivia, Paraguay, Guatemala, the Dominican Republic!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "sy",
+     "af",
+     "uz",
+     "il"
+    ],
+    "names": [
+     "Syria",
+     "Afghanistan",
+     "Uzbekistan",
+     "Israel"
+    ],
+    "values": [
+     25620427,
+     43844111,
+     37053428,
+     10122800
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Afghanistan, Uzbekistan, Syria, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kg",
+     "am",
+     "bt",
+     "kp"
+    ],
+    "names": [
+     "Kyrgyzstan",
+     "Armenia",
+     "Bhutan",
+     "North Korea"
+    ],
+    "values": [
+     199951,
+     29743,
+     38394,
+     120538
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Kyrgyzstan, North Korea, Bhutan, Armenia!"
+   }
+  ],
+  "title": "Syria or Uzbekistan: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 53,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ru",
+     "fr",
+     "by",
+     "be"
+    ],
+    "names": [
+     "Russia",
+     "France",
+     "Belarus",
+     "Belgium"
+    ],
+    "values": [
+     143513328,
+     68720337,
+     9085991,
+     11941781
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Russia, France, Belgium, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "dz",
+     "gn",
+     "ss",
+     "td"
+    ],
+    "names": [
+     "Algeria",
+     "Guinea",
+     "South Sudan",
+     "Chad"
+    ],
+    "values": [
+     2381741,
+     245857,
+     619745,
+     1284000
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Algeria, Chad, South Sudan, Guinea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "gh",
+     "ml",
+     "tz",
+     "mr"
+    ],
+    "names": [
+     "Ghana",
+     "Mali",
+     "Tanzania",
+     "Mauritania"
+    ],
+    "values": [
+     35064272,
+     25198821,
+     70545865,
+     5315065
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Tanzania, Ghana, Mali, Mauritania!"
+   }
+  ],
+  "title": "France or Russia: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 54,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tj",
+     "ph",
+     "ye",
+     "ae"
+    ],
+    "names": [
+     "Tajikistan",
+     "Philippines",
+     "Yemen",
+     "United Arab Emirates"
+    ],
+    "values": [
+     143100,
+     342353,
+     527968,
+     83600
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Yemen, the Philippines, Tajikistan, the United Arab Emirates!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ao",
+     "bj",
+     "zm",
+     "mg"
+    ],
+    "names": [
+     "Angola",
+     "Benin",
+     "Zambia",
+     "Madagascar"
+    ],
+    "values": [
+     39040039,
+     14814460,
+     21913874,
+     32740678
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Angola, Madagascar, Zambia, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "tt",
+     "cr",
+     "bz",
+     "ht"
+    ],
+    "names": [
+     "Trinidad and Tobago",
+     "Costa Rica",
+     "Belize",
+     "Haiti"
+    ],
+    "values": [
+     5130,
+     51100,
+     22966,
+     27750
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Costa Rica, Haiti, Belize, Trinidad and Tobago!"
+   }
+  ],
+  "title": "Put Tajikistan, the Philippines, Yemen and the United Arab Emirates in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 55,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cm",
+     "eg",
+     "mw",
+     "ma"
+    ],
+    "names": [
+     "Cameroon",
+     "Egypt",
+     "Malawi",
+     "Morocco"
+    ],
+    "values": [
+     29879337,
+     118365995,
+     22216120,
+     38430770
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Egypt, Morocco, Cameroon, Malawi!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "br",
+     "mx",
+     "ve",
+     "pe"
+    ],
+    "names": [
+     "Brazil",
+     "Mexico",
+     "Venezuela",
+     "Peru"
+    ],
+    "values": [
+     8515767,
+     1964375,
+     916445,
+     1285216
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Brazil, Mexico, Peru, Venezuela!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "pt",
+     "al",
+     "ee",
+     "no"
+    ],
+    "names": [
+     "Portugal",
+     "Albania",
+     "Estonia",
+     "Norway"
+    ],
+    "values": [
+     10804871,
+     2349580,
+     1366475,
+     5610870
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Portugal, Norway, Albania, Estonia!"
+   }
+  ],
+  "title": "Put Cameroon, Egypt, Malawi and Morocco in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 56,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cu",
+     "cl",
+     "co",
+     "ec"
+    ],
+    "names": [
+     "Cuba",
+     "Chile",
+     "Colombia",
+     "Ecuador"
+    ],
+    "values": [
+     109884,
+     756102,
+     1141748,
+     276841
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Colombia, Chile, Ecuador, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "gb",
+     "rs",
+     "ro",
+     "ua"
+    ],
+    "names": [
+     "United Kingdom",
+     "Serbia",
+     "Romania",
+     "Ukraine"
+    ],
+    "values": [
+     69487000,
+     6549143,
+     19020271,
+     38980376
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The United Kingdom, Ukraine, Romania, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "om",
+     "jo",
+     "lb",
+     "kw"
+    ],
+    "names": [
+     "Oman",
+     "Jordan",
+     "Lebanon",
+     "Kuwait"
+    ],
+    "values": [
+     309500,
+     89342,
+     10452,
+     17818
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, Jordan, Kuwait, Lebanon!"
+   }
+  ],
+  "title": "Rank Cuba, Chile, Colombia and Ecuador by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 57,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "de",
+     "it",
+     "gr",
+     "es"
+    ],
+    "names": [
+     "Germany",
+     "Italy",
+     "Greece",
+     "Spain"
+    ],
+    "values": [
+     83491249,
+     58915656,
+     10413962,
+     49355143
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Germany, Italy, Spain, Greece!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "my",
+     "kz",
+     "tm",
+     "tr"
+    ],
+    "names": [
+     "Malaysia",
+     "Kazakhstan",
+     "Turkmenistan",
+     "Türkiye"
+    ],
+    "values": [
+     330803,
+     2724900,
+     488100,
+     783562
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Kazakhstan, Türkiye, Turkmenistan, Malaysia!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "ug",
+     "bw",
+     "tg"
+    ],
+    "names": [
+     "Libya",
+     "Uganda",
+     "Botswana",
+     "Togo"
+    ],
+    "values": [
+     7458555,
+     51384894,
+     2562122,
+     8591626
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Uganda, Togo, Libya, Botswana!"
+   }
+  ],
+  "title": "Italy or Germany: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 58,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "th",
+     "pk",
+     "vn",
+     "az"
+    ],
+    "names": [
+     "Thailand",
+     "Pakistan",
+     "Vietnam",
+     "Azerbaijan"
+    ],
+    "values": [
+     513120,
+     881912,
+     331212,
+     86600
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Pakistan, Thailand, Vietnam, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mz",
+     "tn",
+     "so",
+     "zw"
+    ],
+    "names": [
+     "Mozambique",
+     "Tunisia",
+     "Somalia",
+     "Zimbabwe"
+    ],
+    "values": [
+     35631653,
+     12348573,
+     19654739,
+     16950795
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Mozambique, Somalia, Zimbabwe, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ni",
+     "hn",
+     "gy",
+     "sr"
+    ],
+    "names": [
+     "Nicaragua",
+     "Honduras",
+     "Guyana",
+     "Suriname"
+    ],
+    "values": [
+     130373,
+     112492,
+     214969,
+     163820
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Suriname, Nicaragua, Honduras!"
+   }
+  ],
+  "title": "Mozambique or Tunisia: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 59,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sn",
+     "cg",
+     "ci",
+     "rw"
+    ],
+    "names": [
+     "Senegal",
+     "Congo",
+     "Ivory Coast",
+     "Rwanda"
+    ],
+    "values": [
+     18931966,
+     6484437,
+     32711547,
+     14569341
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ivory Coast, Senegal, Rwanda, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "pl",
+     "cz",
+     "hu",
+     "bg"
+    ],
+    "names": [
+     "Poland",
+     "Czechia",
+     "Hungary",
+     "Bulgaria"
+    ],
+    "values": [
+     312679,
+     78865,
+     93028,
+     110879
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Poland, Bulgaria, Hungary, Czechia!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "dk",
+     "md",
+     "ch",
+     "nl"
+    ],
+    "names": [
+     "Denmark",
+     "Moldova",
+     "Switzerland",
+     "Netherlands"
+    ],
+    "values": [
+     6009169,
+     2360527,
+     9092436,
+     18087633
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "The Netherlands, Switzerland, Denmark, Moldova!"
+   }
+  ],
+  "title": "Put Senegal, the Congo, Ivory Coast and Rwanda in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 60,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "cn",
+     "id",
+     "jp",
+     "in"
+    ],
+    "names": [
+     "China",
+     "Indonesia",
+     "Japan",
+     "India"
+    ],
+    "values": [
+     9706961,
+     1904569,
+     377930,
+     3287590
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "China, India, Indonesia, Japan!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "kh",
+     "la",
+     "bd",
+     "sa"
+    ],
+    "names": [
+     "Cambodia",
+     "Laos",
+     "Bangladesh",
+     "Saudi Arabia"
+    ],
+    "values": [
+     17847982,
+     7873046,
+     175686899,
+     36973555
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Bangladesh, Saudi Arabia, Cambodia, Laos!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "iq",
+     "mm",
+     "mn",
+     "np"
+    ],
+    "names": [
+     "Iraq",
+     "Myanmar",
+     "Mongolia",
+     "Nepal"
+    ],
+    "values": [
+     438317,
+     676578,
+     1564110,
+     147181
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Myanmar, Iraq, Nepal!"
+   }
+  ],
+  "title": "Put China, Indonesia, Japan and India in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 61,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "uz",
+     "sy",
+     "af",
+     "il"
+    ],
+    "names": [
+     "Uzbekistan",
+     "Syria",
+     "Afghanistan",
+     "Israel"
+    ],
+    "values": [
+     37053428,
+     25620427,
+     43844111,
+     10122800
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Afghanistan, Uzbekistan, Syria, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kr",
+     "kg",
+     "kp",
+     "lk"
+    ],
+    "names": [
+     "South Korea",
+     "Kyrgyzstan",
+     "North Korea",
+     "Sri Lanka"
+    ],
+    "values": [
+     100210,
+     199951,
+     120538,
+     65610
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Kyrgyzstan, North Korea, South Korea, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "er",
+     "ne",
+     "et",
+     "sl"
+    ],
+    "names": [
+     "Eritrea",
+     "Niger",
+     "Ethiopia",
+     "Sierra Leone"
+    ],
+    "values": [
+     3607003,
+     27917831,
+     135472051,
+     8819794
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Ethiopia, Niger, Sierra Leone, Eritrea!"
+   }
+  ],
+  "title": "Rank Uzbekistan, Syria, Afghanistan and Israel by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 62,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "gn",
+     "td",
+     "ng",
+     "ss"
+    ],
+    "names": [
+     "Guinea",
+     "Chad",
+     "Nigeria",
+     "South Sudan"
+    ],
+    "values": [
+     245857,
+     1284000,
+     923768,
+     619745
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Chad, Nigeria, South Sudan, Guinea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ke",
+     "bf",
+     "tz",
+     "bi"
+    ],
+    "names": [
+     "Kenya",
+     "Burkina Faso",
+     "Tanzania",
+     "Burundi"
+    ],
+    "values": [
+     57532493,
+     24074580,
+     70545865,
+     14390003
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Tanzania, Kenya, Burkina Faso, Burundi!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "py",
+     "pa",
+     "gt",
+     "sv"
+    ],
+    "names": [
+     "Paraguay",
+     "Panama",
+     "Guatemala",
+     "El Salvador"
+    ],
+    "values": [
+     406752,
+     75417,
+     108889,
+     21041
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Paraguay, Guatemala, Panama, El Salvador!"
+   }
+  ],
+  "title": "Burundi or Kenya: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 63,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "dz",
+     "ml",
+     "bj",
+     "gh"
+    ],
+    "names": [
+     "Algeria",
+     "Mali",
+     "Benin",
+     "Ghana"
+    ],
+    "values": [
+     47435312,
+     25198821,
+     14814460,
+     35064272
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Algeria, Ghana, Mali, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "fr",
+     "be",
+     "se",
+     "at"
+    ],
+    "names": [
+     "France",
+     "Belgium",
+     "Sweden",
+     "Austria"
+    ],
+    "values": [
+     551695,
+     30528,
+     450295,
+     83871
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "France, Sweden, Austria, Belgium!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "cy",
+     "mt",
+     "is",
+     "sk"
+    ],
+    "names": [
+     "Cyprus",
+     "Malta",
+     "Iceland",
+     "Slovakia"
+    ],
+    "values": [
+     1370754,
+     579704,
+     392404,
+     5413813
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovakia, Cyprus, Malta, Iceland!"
+   }
+  ],
+  "title": "Mali or Algeria: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 64,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "mx",
+     "us",
+     "ar",
+     "pe"
+    ],
+    "names": [
+     "Mexico",
+     "United States",
+     "Argentina",
+     "Peru"
+    ],
+    "values": [
+     1964375,
+     9372610,
+     2780400,
+     1285216
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "The United States, Argentina, Mexico, Peru!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "ir",
+     "tj",
+     "ph",
+     "ye"
+    ],
+    "names": [
+     "Iran",
+     "Tajikistan",
+     "Philippines",
+     "Yemen"
+    ],
+    "values": [
+     92417681,
+     10786734,
+     116786962,
+     41773878
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The Philippines, Iran, Yemen, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tl",
+     "bn",
+     "bt",
+     "am"
+    ],
+    "names": [
+     "Timor-Leste",
+     "Brunei",
+     "Bhutan",
+     "Armenia"
+    ],
+    "values": [
+     14874,
+     5765,
+     38394,
+     29743
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bhutan, Armenia, Timor-Leste, Brunei!"
+   }
+  ],
+  "title": "Put Mexico, the United States, Argentina and Peru in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 65,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ua",
+     "by",
+     "ro",
+     "ru"
+    ],
+    "names": [
+     "Ukraine",
+     "Belarus",
+     "Romania",
+     "Russia"
+    ],
+    "values": [
+     38980376,
+     9085991,
+     19020271,
+     143513328
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Russia, Ukraine, Romania, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "cd",
+     "zm",
+     "cm",
+     "ao"
+    ],
+    "names": [
+     "DR Congo",
+     "Zambia",
+     "Cameroon",
+     "Angola"
+    ],
+    "values": [
+     2344858,
+     752612,
+     475442,
+     1246700
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "The DR Congo, Angola, Zambia, Cameroon!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "lr",
+     "na",
+     "cv",
+     "mu"
+    ],
+    "names": [
+     "Liberia",
+     "Namibia",
+     "Cape Verde",
+     "Mauritius"
+    ],
+    "values": [
+     5731206,
+     3092816,
+     527326,
+     1243741
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Liberia, Namibia, Mauritius, Cape Verde!"
+   }
+  ],
+  "title": "Put Ukraine, Belarus, Romania and Russia in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 66,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kz",
+     "my",
+     "jo",
+     "tr"
+    ],
+    "names": [
+     "Kazakhstan",
+     "Malaysia",
+     "Jordan",
+     "Türkiye"
+    ],
+    "values": [
+     2724900,
+     330803,
+     89342,
+     783562
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Kazakhstan, Türkiye, Malaysia, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "sd",
+     "tg",
+     "mg"
+    ],
+    "names": [
+     "Libya",
+     "Sudan",
+     "Togo",
+     "Madagascar"
+    ],
+    "values": [
+     7458555,
+     51662147,
+     8591626,
+     32740678
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Sudan, Madagascar, Togo, Libya!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "do",
+     "ve",
+     "bo",
+     "uy"
+    ],
+    "names": [
+     "Dominican Republic",
+     "Venezuela",
+     "Bolivia",
+     "Uruguay"
+    ],
+    "values": [
+     48671,
+     916445,
+     1098581,
+     181034
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bolivia, Venezuela, Uruguay, the Dominican Republic!"
+   }
+  ],
+  "title": "Rank Kazakhstan, Malaysia, Jordan and Türkiye by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 67,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ug",
+     "tn",
+     "eg",
+     "za"
+    ],
+    "names": [
+     "Uganda",
+     "Tunisia",
+     "Egypt",
+     "South Africa"
+    ],
+    "values": [
+     51384894,
+     12348573,
+     118365995,
+     64747319
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Egypt, South Africa, Uganda, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cl",
+     "ht",
+     "ec",
+     "cu"
+    ],
+    "names": [
+     "Chile",
+     "Haiti",
+     "Ecuador",
+     "Cuba"
+    ],
+    "values": [
+     756102,
+     27750,
+     276841,
+     109884
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Chile, Ecuador, Cuba, Haiti!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "lv",
+     "ee",
+     "ba",
+     "al"
+    ],
+    "names": [
+     "Latvia",
+     "Estonia",
+     "Bosnia and Herzegovina",
+     "Albania"
+    ],
+    "values": [
+     1847785,
+     1366475,
+     3140095,
+     2349580
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Bosnia and Herzegovina, Albania, Latvia, Estonia!"
+   }
+  ],
+  "title": "Tunisia or South Africa: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 68,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "cz",
+     "nl",
+     "gr",
+     "pl"
+    ],
+    "names": [
+     "Czechia",
+     "Netherlands",
+     "Greece",
+     "Poland"
+    ],
+    "values": [
+     78865,
+     41850,
+     131990,
+     312679
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Poland, Greece, Czechia, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "pt",
+     "gb",
+     "de"
+    ],
+    "names": [
+     "Italy",
+     "Portugal",
+     "United Kingdom",
+     "Germany"
+    ],
+    "values": [
+     58915656,
+     10804871,
+     69487000,
+     83491249
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Germany, the United Kingdom, Italy, Portugal!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "ge",
+     "ae",
+     "om",
+     "kw"
+    ],
+    "names": [
+     "Georgia",
+     "United Arab Emirates",
+     "Oman",
+     "Kuwait"
+    ],
+    "values": [
+     69700,
+     83600,
+     309500,
+     17818
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, the United Arab Emirates, Georgia, Kuwait!"
+   }
+  ],
+  "title": "Italy or Portugal: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 69,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "iq",
+     "bd",
+     "jp",
+     "pk"
+    ],
+    "names": [
+     "Iraq",
+     "Bangladesh",
+     "Japan",
+     "Pakistan"
+    ],
+    "values": [
+     47020774,
+     175686899,
+     123366734,
+     255219554
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Pakistan, Bangladesh, Japan, Iraq!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "la",
+     "az",
+     "tm",
+     "mm"
+    ],
+    "names": [
+     "Laos",
+     "Azerbaijan",
+     "Turkmenistan",
+     "Myanmar"
+    ],
+    "values": [
+     236800,
+     86600,
+     488100,
+     676578
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Myanmar, Turkmenistan, Laos, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mw",
+     "cf",
+     "gw",
+     "gm"
+    ],
+    "names": [
+     "Malawi",
+     "Central African Republic",
+     "Guinea-Bissau",
+     "Gambia"
+    ],
+    "values": [
+     22216120,
+     5513282,
+     2249515,
+     2822093
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Malawi, the Central African Republic, the Gambia, Guinea-Bissau!"
+   }
+  ],
+  "title": "Put Iraq, Bangladesh, Japan and Pakistan in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 70,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "il",
+     "vn",
+     "lk",
+     "th"
+    ],
+    "names": [
+     "Israel",
+     "Vietnam",
+     "Sri Lanka",
+     "Thailand"
+    ],
+    "values": [
+     20770,
+     331212,
+     65610,
+     513120
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Thailand, Vietnam, Sri Lanka, Israel!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "et",
+     "ma",
+     "cg",
+     "rw"
+    ],
+    "names": [
+     "Ethiopia",
+     "Morocco",
+     "Congo",
+     "Rwanda"
+    ],
+    "values": [
+     135472051,
+     38430770,
+     6484437,
+     14569341
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Ethiopia, Morocco, Rwanda, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "bz",
+     "gy",
+     "cr",
+     "jm"
+    ],
+    "names": [
+     "Belize",
+     "Guyana",
+     "Costa Rica",
+     "Jamaica"
+    ],
+    "values": [
+     22966,
+     214969,
+     51100,
+     10991
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Costa Rica, Belize, Jamaica!"
+   }
+  ],
+  "title": "Put Israel, Vietnam, Sri Lanka and Thailand in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 71,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sn",
+     "mz",
+     "ss",
+     "ne"
+    ],
+    "names": [
+     "Senegal",
+     "Mozambique",
+     "South Sudan",
+     "Niger"
+    ],
+    "values": [
+     18931966,
+     35631653,
+     12188788,
+     27917831
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Mozambique, Niger, Senegal, South Sudan!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "co",
+     "ni",
+     "py",
+     "gt"
+    ],
+    "names": [
+     "Colombia",
+     "Nicaragua",
+     "Paraguay",
+     "Guatemala"
+    ],
+    "values": [
+     1141748,
+     130373,
+     406752,
+     108889
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Colombia, Paraguay, Nicaragua, Guatemala!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "md",
+     "hu",
+     "fi",
+     "rs"
+    ],
+    "names": [
+     "Moldova",
+     "Hungary",
+     "Finland",
+     "Serbia"
+    ],
+    "values": [
+     2360527,
+     9514251,
+     5646436,
+     6549143
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Hungary, Serbia, Finland, Moldova!"
+   }
+  ],
+  "title": "Rank Senegal, Mozambique, South Sudan and Niger by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 72,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "bg",
+     "se",
+     "be",
+     "ch"
+    ],
+    "names": [
+     "Bulgaria",
+     "Sweden",
+     "Belgium",
+     "Switzerland"
+    ],
+    "values": [
+     110879,
+     450295,
+     30528,
+     41284
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Sweden, Bulgaria, Switzerland, Belgium!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "kp",
+     "kr",
+     "kg",
+     "sa"
+    ],
+    "names": [
+     "North Korea",
+     "South Korea",
+     "Kyrgyzstan",
+     "Saudi Arabia"
+    ],
+    "values": [
+     26571036,
+     51684564,
+     7343064,
+     36973555
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "South Korea, Saudi Arabia, North Korea, Kyrgyzstan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "sy",
+     "np",
+     "uz",
+     "mn"
+    ],
+    "names": [
+     "Syria",
+     "Nepal",
+     "Uzbekistan",
+     "Mongolia"
+    ],
+    "values": [
+     185180,
+     147181,
+     447400,
+     1564110
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Uzbekistan, Syria, Nepal!"
+   }
+  ],
+  "title": "Can you rank these European countries by size?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 73,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "ir",
+     "kh",
+     "tj",
+     "id"
+    ],
+    "names": [
+     "Iran",
+     "Cambodia",
+     "Tajikistan",
+     "Indonesia"
+    ],
+    "values": [
+     92417681,
+     17847982,
+     10786734,
+     285721236
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Indonesia, Iran, Cambodia, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "sl",
+     "ke",
+     "zw",
+     "ml"
+    ],
+    "names": [
+     "Sierra Leone",
+     "Kenya",
+     "Zimbabwe",
+     "Mali"
+    ],
+    "values": [
+     71740,
+     580367,
+     390757,
+     1240192
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Mali, Kenya, Zimbabwe, Sierra Leone!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "km",
+     "gq",
+     "bi",
+     "ga"
+    ],
+    "names": [
+     "Comoros",
+     "Equatorial Guinea",
+     "Burundi",
+     "Gabon"
+    ],
+    "values": [
+     882847,
+     1938431,
+     14390003,
+     2593130
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Burundi, Gabon, Equatorial Guinea, the Comoros!"
+   }
+  ],
+  "title": "Tajikistan or Iran: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 74,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "af",
+     "ye",
+     "cn",
+     "in"
+    ],
+    "names": [
+     "Afghanistan",
+     "Yemen",
+     "China",
+     "India"
+    ],
+    "values": [
+     652230,
+     527968,
+     9706961,
+     3287590
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "China, India, Afghanistan, Yemen!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ao",
+     "bj",
+     "zm",
+     "ci"
+    ],
+    "names": [
+     "Angola",
+     "Benin",
+     "Zambia",
+     "Ivory Coast"
+    ],
+    "values": [
+     39040039,
+     14814460,
+     21913874,
+     32711547
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Angola, Ivory Coast, Zambia, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "tt",
+     "sv",
+     "bs",
+     "pa"
+    ],
+    "names": [
+     "Trinidad and Tobago",
+     "El Salvador",
+     "Bahamas",
+     "Panama"
+    ],
+    "values": [
+     5130,
+     21041,
+     13943,
+     75417
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Panama, El Salvador, the Bahamas, Trinidad and Tobago!"
+   }
+  ],
+  "title": "Put Afghanistan, Yemen, China and India in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 75,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "tz",
+     "so",
+     "ng",
+     "ly"
+    ],
+    "names": [
+     "Tanzania",
+     "Somalia",
+     "Nigeria",
+     "Libya"
+    ],
+    "values": [
+     70545865,
+     19654739,
+     237527782,
+     7458555
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Nigeria, Tanzania, Somalia, Libya!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ar",
+     "bo",
+     "br",
+     "ve"
+    ],
+    "names": [
+     "Argentina",
+     "Bolivia",
+     "Brazil",
+     "Venezuela"
+    ],
+    "values": [
+     2780400,
+     1098581,
+     8515767,
+     916445
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Brazil, Argentina, Bolivia, Venezuela!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "mt",
+     "is",
+     "si",
+     "lt"
+    ],
+    "names": [
+     "Malta",
+     "Iceland",
+     "Slovenia",
+     "Lithuania"
+    ],
+    "values": [
+     579704,
+     392404,
+     2130986,
+     2888774
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Lithuania, Slovenia, Malta, Iceland!"
+   }
+  ],
+  "title": "Put Tanzania, Somalia, Nigeria and Libya in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 76,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ht",
+     "cl",
+     "ec",
+     "hn"
+    ],
+    "names": [
+     "Haiti",
+     "Chile",
+     "Ecuador",
+     "Honduras"
+    ],
+    "values": [
+     27750,
+     756102,
+     276841,
+     112492
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Chile, Ecuador, Honduras, Haiti!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "by",
+     "fr",
+     "ro",
+     "ru"
+    ],
+    "names": [
+     "Belarus",
+     "France",
+     "Romania",
+     "Russia"
+    ],
+    "values": [
+     9085991,
+     68720337,
+     19020271,
+     143513328
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, France, Romania, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "bt",
+     "bn",
+     "qa",
+     "am"
+    ],
+    "names": [
+     "Bhutan",
+     "Brunei",
+     "Qatar",
+     "Armenia"
+    ],
+    "values": [
+     38394,
+     5765,
+     11586,
+     29743
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bhutan, Armenia, Qatar, Brunei!"
+   }
+  ],
+  "title": "Rank Haiti, Chile, Ecuador and Honduras by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 77,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "at",
+     "ua",
+     "cz",
+     "gb"
+    ],
+    "names": [
+     "Austria",
+     "Ukraine",
+     "Czechia",
+     "United Kingdom"
+    ],
+    "values": [
+     9208163,
+     38980376,
+     10886878,
+     69487000
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The United Kingdom, Ukraine, Czechia, Austria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tr",
+     "ph",
+     "jo",
+     "kz"
+    ],
+    "names": [
+     "Türkiye",
+     "Philippines",
+     "Jordan",
+     "Kazakhstan"
+    ],
+    "values": [
+     783562,
+     342353,
+     89342,
+     2724900
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Kazakhstan, Türkiye, the Philippines, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "dj",
+     "tg",
+     "gh",
+     "na"
+    ],
+    "names": [
+     "Djibouti",
+     "Togo",
+     "Ghana",
+     "Namibia"
+    ],
+    "values": [
+     1184076,
+     8591626,
+     35064272,
+     3092816
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Ghana, Togo, Namibia, Djibouti!"
+   }
+  ],
+  "title": "Czechia or Austria: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 78,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "ae",
+     "pk",
+     "jp",
+     "mm"
+    ],
+    "names": [
+     "United Arab Emirates",
+     "Pakistan",
+     "Japan",
+     "Myanmar"
+    ],
+    "values": [
+     83600,
+     881912,
+     377930,
+     676578
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Pakistan, Myanmar, Japan, the United Arab Emirates!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "dz",
+     "za",
+     "cm",
+     "gn"
+    ],
+    "names": [
+     "Algeria",
+     "South Africa",
+     "Cameroon",
+     "Guinea"
+    ],
+    "values": [
+     47435312,
+     64747319,
+     29879337,
+     15099727
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "South Africa, Algeria, Cameroon, Guinea!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "vc",
+     "kn",
+     "lc",
+     "dm"
+    ],
+    "names": [
+     "Saint Vincent and the Grenadines",
+     "Saint Kitts and Nevis",
+     "Saint Lucia",
+     "Dominica"
+    ],
+    "values": [
+     389,
+     261,
+     616,
+     751
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Saint Lucia, Saint Vincent and the Grenadines, Saint Kitts and Nevis!"
+   }
+  ],
+  "title": "Guinea or Algeria: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 79,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "et",
+     "ma",
+     "cg",
+     "sd"
+    ],
+    "names": [
+     "Ethiopia",
+     "Morocco",
+     "Congo",
+     "Sudan"
+    ],
+    "values": [
+     135472051,
+     38430770,
+     6484437,
+     51662147
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ethiopia, Sudan, Morocco, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "de",
+     "pt",
+     "es",
+     "nl"
+    ],
+    "names": [
+     "Germany",
+     "Portugal",
+     "Spain",
+     "Netherlands"
+    ],
+    "values": [
+     357114,
+     92090,
+     505992,
+     41850
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Spain, Germany, Portugal, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "mk",
+     "ee",
+     "dk",
+     "lu"
+    ],
+    "names": [
+     "North Macedonia",
+     "Estonia",
+     "Denmark",
+     "Luxembourg"
+    ],
+    "values": [
+     1820909,
+     1366475,
+     6009169,
+     686970
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Denmark, North Macedonia, Estonia, Luxembourg!"
+   }
+  ],
+  "title": "Put Ethiopia, Morocco, the Congo and Sudan in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 80,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "py",
+     "cu",
+     "do",
+     "co"
+    ],
+    "names": [
+     "Paraguay",
+     "Cuba",
+     "Dominican Republic",
+     "Colombia"
+    ],
+    "values": [
+     406752,
+     109884,
+     48671,
+     1141748
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Colombia, Paraguay, Cuba, the Dominican Republic!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "rs",
+     "gr",
+     "pl"
+    ],
+    "names": [
+     "Italy",
+     "Serbia",
+     "Greece",
+     "Poland"
+    ],
+    "values": [
+     58915656,
+     6549143,
+     10413962,
+     36435861
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Italy, Poland, Greece, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "lk",
+     "om",
+     "tl",
+     "bd"
+    ],
+    "names": [
+     "Sri Lanka",
+     "Oman",
+     "Timor-Leste",
+     "Bangladesh"
+    ],
+    "values": [
+     65610,
+     309500,
+     14874,
+     147570
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, Bangladesh, Sri Lanka, Timor-Leste!"
+   }
+  ],
+  "title": "Put Paraguay, Cuba, the Dominican Republic and Colombia in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 81,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "np",
+     "my",
+     "az",
+     "vn"
+    ],
+    "names": [
+     "Nepal",
+     "Malaysia",
+     "Azerbaijan",
+     "Vietnam"
+    ],
+    "values": [
+     29618118,
+     35977838,
+     10246996,
+     101598527
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Vietnam, Malaysia, Nepal, Azerbaijan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "sy",
+     "kr",
+     "kp",
+     "tm"
+    ],
+    "names": [
+     "Syria",
+     "South Korea",
+     "North Korea",
+     "Turkmenistan"
+    ],
+    "values": [
+     185180,
+     100210,
+     120538,
+     488100
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Turkmenistan, Syria, North Korea, South Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ls",
+     "bf",
+     "cf",
+     "mg"
+    ],
+    "names": [
+     "Lesotho",
+     "Burkina Faso",
+     "Central African Republic",
+     "Madagascar"
+    ],
+    "values": [
+     2363325,
+     24074580,
+     5513282,
+     32740678
+    ],
+    "ranking": [
+     3,
+     1,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Madagascar, Burkina Faso, the Central African Republic, Lesotho!"
+   }
+  ],
+  "title": "Rank Nepal, Malaysia, Azerbaijan and Vietnam by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 82,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "la",
+     "th",
+     "kg",
+     "ir"
+    ],
+    "names": [
+     "Laos",
+     "Thailand",
+     "Kyrgyzstan",
+     "Iran"
+    ],
+    "values": [
+     236800,
+     513120,
+     199951,
+     1648195
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Iran, Thailand, Laos, Kyrgyzstan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ug",
+     "mw",
+     "eg",
+     "sl"
+    ],
+    "names": [
+     "Uganda",
+     "Malawi",
+     "Egypt",
+     "Sierra Leone"
+    ],
+    "values": [
+     51384894,
+     22216120,
+     118365995,
+     8819794
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Egypt, Uganda, Malawi, Sierra Leone!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "sr",
+     "gy",
+     "gt",
+     "cr"
+    ],
+    "names": [
+     "Suriname",
+     "Guyana",
+     "Guatemala",
+     "Costa Rica"
+    ],
+    "values": [
+     163820,
+     214969,
+     108889,
+     51100
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Suriname, Guatemala, Costa Rica!"
+   }
+  ],
+  "title": "Sierra Leone or Egypt: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 83,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sn",
+     "bi",
+     "zm",
+     "ci"
+    ],
+    "names": [
+     "Senegal",
+     "Burundi",
+     "Zambia",
+     "Ivory Coast"
+    ],
+    "values": [
+     18931966,
+     14390003,
+     21913874,
+     32711547
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ivory Coast, Zambia, Senegal, Burundi!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "se",
+     "hu",
+     "be",
+     "bg"
+    ],
+    "names": [
+     "Sweden",
+     "Hungary",
+     "Belgium",
+     "Bulgaria"
+    ],
+    "values": [
+     450295,
+     93028,
+     30528,
+     110879
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Sweden, Bulgaria, Hungary, Belgium!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ba",
+     "ch",
+     "cy",
+     "no"
+    ],
+    "names": [
+     "Bosnia and Herzegovina",
+     "Switzerland",
+     "Cyprus",
+     "Norway"
+    ],
+    "values": [
+     3140095,
+     9092436,
+     1370754,
+     5610870
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Switzerland, Norway, Bosnia and Herzegovina, Cyprus!"
+   }
+  ],
+  "title": "Burundi or Ivory Coast: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 84,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ca",
+     "br",
+     "bo",
+     "ar"
+    ],
+    "names": [
+     "Canada",
+     "Brazil",
+     "Bolivia",
+     "Argentina"
+    ],
+    "values": [
+     9984670,
+     8515767,
+     1098581,
+     2780400
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Canada, Brazil, Argentina, Bolivia!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "kh",
+     "af",
+     "sa",
+     "tj"
+    ],
+    "names": [
+     "Cambodia",
+     "Afghanistan",
+     "Saudi Arabia",
+     "Tajikistan"
+    ],
+    "values": [
+     17847982,
+     43844111,
+     36973555,
+     10786734
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Afghanistan, Saudi Arabia, Cambodia, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kw",
+     "ge",
+     "il",
+     "lb"
+    ],
+    "names": [
+     "Kuwait",
+     "Georgia",
+     "Israel",
+     "Lebanon"
+    ],
+    "values": [
+     17818,
+     69700,
+     20770,
+     10452
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Georgia, Israel, Kuwait, Lebanon!"
+   }
+  ],
+  "title": "Put Canada, Brazil, Bolivia and Argentina in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 85,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ru",
+     "ro",
+     "fr",
+     "by"
+    ],
+    "names": [
+     "Russia",
+     "Romania",
+     "France",
+     "Belarus"
+    ],
+    "values": [
+     143513328,
+     19020271,
+     68720337,
+     9085991
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Russia, France, Romania, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "zw",
+     "mz",
+     "ao",
+     "bj"
+    ],
+    "names": [
+     "Zimbabwe",
+     "Mozambique",
+     "Angola",
+     "Benin"
+    ],
+    "values": [
+     390757,
+     801590,
+     1246700,
+     112622
+    ],
+    "ranking": [
+     2,
+     1,
+     0,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Angola, Mozambique, Zimbabwe, Benin!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "gw",
+     "rw",
+     "mu",
+     "ly"
+    ],
+    "names": [
+     "Guinea-Bissau",
+     "Rwanda",
+     "Mauritius",
+     "Libya"
+    ],
+    "values": [
+     2249515,
+     14569341,
+     1243741,
+     7458555
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Rwanda, Libya, Guinea-Bissau, Mauritius!"
+   }
+  ],
+  "title": "Put Russia, Romania, France and Belarus in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 86,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "iq",
+     "tr",
+     "ye",
+     "ph"
+    ],
+    "names": [
+     "Iraq",
+     "Türkiye",
+     "Yemen",
+     "Philippines"
+    ],
+    "values": [
+     438317,
+     783562,
+     527968,
+     342353
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Türkiye, Yemen, Iraq, the Philippines!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "td",
+     "cd",
+     "ne",
+     "gh"
+    ],
+    "names": [
+     "Chad",
+     "DR Congo",
+     "Niger",
+     "Ghana"
+    ],
+    "values": [
+     21003705,
+     112832473,
+     27917831,
+     35064272
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The DR Congo, Ghana, Niger, Chad!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ht",
+     "jm",
+     "ni",
+     "bs"
+    ],
+    "names": [
+     "Haiti",
+     "Jamaica",
+     "Nicaragua",
+     "Bahamas"
+    ],
+    "values": [
+     27750,
+     10991,
+     130373,
+     13943
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Nicaragua, Haiti, the Bahamas, Jamaica!"
+   }
+  ],
+  "title": "Rank Iraq, Türkiye, Yemen and the Philippines by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 87,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ml",
+     "za",
+     "gn",
+     "so"
+    ],
+    "names": [
+     "Mali",
+     "South Africa",
+     "Guinea",
+     "Somalia"
+    ],
+    "values": [
+     25198821,
+     64747319,
+     15099727,
+     19654739
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "South Africa, Mali, Somalia, Guinea!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ve",
+     "ec",
+     "mx",
+     "pe"
+    ],
+    "names": [
+     "Venezuela",
+     "Ecuador",
+     "Mexico",
+     "Peru"
+    ],
+    "values": [
+     916445,
+     276841,
+     1964375,
+     1285216
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Mexico, Peru, Venezuela, Ecuador!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "hr",
+     "lv",
+     "al",
+     "mt"
+    ],
+    "names": [
+     "Croatia",
+     "Latvia",
+     "Albania",
+     "Malta"
+    ],
+    "values": [
+     3876200,
+     1847785,
+     2349580,
+     579704
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Croatia, Albania, Latvia, Malta!"
+   }
+  ],
+  "title": "Mali or Somalia: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 88,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "es",
+     "nl",
+     "ua",
+     "gb"
+    ],
+    "names": [
+     "Spain",
+     "Netherlands",
+     "Ukraine",
+     "United Kingdom"
+    ],
+    "values": [
+     505992,
+     41850,
+     603500,
+     242900
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Ukraine, Spain, the United Kingdom, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "jo",
+     "mm",
+     "id",
+     "kz"
+    ],
+    "names": [
+     "Jordan",
+     "Myanmar",
+     "Indonesia",
+     "Kazakhstan"
+    ],
+    "values": [
+     11520684,
+     54850648,
+     285721236,
+     20843754
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Indonesia, Myanmar, Kazakhstan, Jordan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "bt",
+     "mn",
+     "ae",
+     "uz"
+    ],
+    "names": [
+     "Bhutan",
+     "Mongolia",
+     "United Arab Emirates",
+     "Uzbekistan"
+    ],
+    "values": [
+     38394,
+     1564110,
+     83600,
+     447400
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Uzbekistan, the United Arab Emirates, Bhutan!"
+   }
+  ],
+  "title": "Indonesia or Jordan: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 89,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "rs",
+     "pt",
+     "pl"
+    ],
+    "names": [
+     "Italy",
+     "Serbia",
+     "Portugal",
+     "Poland"
+    ],
+    "values": [
+     58915656,
+     6549143,
+     10804871,
+     36435861
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Italy, Poland, Portugal, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "jp",
+     "bd",
+     "lk",
+     "pk"
+    ],
+    "names": [
+     "Japan",
+     "Bangladesh",
+     "Sri Lanka",
+     "Pakistan"
+    ],
+    "values": [
+     377930,
+     147570,
+     65610,
+     881912
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Pakistan, Japan, Bangladesh, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "mr",
+     "cg",
+     "er",
+     "ga"
+    ],
+    "names": [
+     "Mauritania",
+     "Congo",
+     "Eritrea",
+     "Gabon"
+    ],
+    "values": [
+     5315065,
+     6484437,
+     3607003,
+     2593130
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "The Congo, Mauritania, Eritrea, Gabon!"
+   }
+  ],
+  "title": "Put Italy, Serbia, Portugal and Poland in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 90,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "az",
+     "tm",
+     "sy",
+     "kr"
+    ],
+    "names": [
+     "Azerbaijan",
+     "Turkmenistan",
+     "Syria",
+     "South Korea"
+    ],
+    "values": [
+     86600,
+     488100,
+     185180,
+     100210
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Turkmenistan, Syria, South Korea, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ng",
+     "ke",
+     "tn",
+     "bf"
+    ],
+    "names": [
+     "Nigeria",
+     "Kenya",
+     "Tunisia",
+     "Burkina Faso"
+    ],
+    "values": [
+     237527782,
+     57532493,
+     12348573,
+     24074580
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Nigeria, Kenya, Burkina Faso, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "sv",
+     "py",
+     "pa",
+     "do"
+    ],
+    "names": [
+     "El Salvador",
+     "Paraguay",
+     "Panama",
+     "Dominican Republic"
+    ],
+    "values": [
+     21041,
+     406752,
+     75417,
+     48671
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Paraguay, Panama, the Dominican Republic, El Salvador!"
+   }
+  ],
+  "title": "Put Azerbaijan, Turkmenistan, Syria and South Korea in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 91,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ug",
+     "tg",
+     "tz",
+     "ma"
+    ],
+    "names": [
+     "Uganda",
+     "Togo",
+     "Tanzania",
+     "Morocco"
+    ],
+    "values": [
+     51384894,
+     8591626,
+     70545865,
+     38430770
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Tanzania, Uganda, Morocco, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "cn",
+     "np",
+     "my",
+     "ir"
+    ],
+    "names": [
+     "China",
+     "Nepal",
+     "Malaysia",
+     "Iran"
+    ],
+    "values": [
+     9706961,
+     147181,
+     330803,
+     1648195
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "China, Iran, Malaysia, Nepal!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "mk",
+     "is",
+     "sk",
+     "ad"
+    ],
+    "names": [
+     "North Macedonia",
+     "Iceland",
+     "Slovakia",
+     "Andorra"
+    ],
+    "values": [
+     1820909,
+     392404,
+     5413813,
+     82904
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovakia, North Macedonia, Iceland, Andorra!"
+   }
+  ],
+  "title": "Rank Uganda, Togo, Tanzania and Morocco by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 92,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "se",
+     "be",
+     "ch",
+     "hu"
+    ],
+    "names": [
+     "Sweden",
+     "Belgium",
+     "Switzerland",
+     "Hungary"
+    ],
+    "values": [
+     450295,
+     30528,
+     41284,
+     93028
+    ],
+    "ranking": [
+     0,
+     3,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Sweden, Hungary, Switzerland, Belgium!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "vn",
+     "kg",
+     "th",
+     "kp"
+    ],
+    "names": [
+     "Vietnam",
+     "Kyrgyzstan",
+     "Thailand",
+     "North Korea"
+    ],
+    "values": [
+     101598527,
+     7343064,
+     71619863,
+     26571036
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Vietnam, Thailand, North Korea, Kyrgyzstan!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "bw",
+     "ci",
+     "sl",
+     "mw"
+    ],
+    "names": [
+     "Botswana",
+     "Ivory Coast",
+     "Sierra Leone",
+     "Malawi"
+    ],
+    "values": [
+     582000,
+     322463,
+     71740,
+     118484
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Botswana, Ivory Coast, Malawi, Sierra Leone!"
+   }
+  ],
+  "title": "Kyrgyzstan or North Korea: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 93,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "kh",
+     "af",
+     "tj",
+     "sa"
+    ],
+    "names": [
+     "Cambodia",
+     "Afghanistan",
+     "Tajikistan",
+     "Saudi Arabia"
+    ],
+    "values": [
+     17847982,
+     43844111,
+     10786734,
+     36973555
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Afghanistan, Saudi Arabia, Cambodia, Tajikistan!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "zm",
+     "sd",
+     "cm",
+     "et"
+    ],
+    "names": [
+     "Zambia",
+     "Sudan",
+     "Cameroon",
+     "Ethiopia"
+    ],
+    "values": [
+     752612,
+     1886068,
+     475442,
+     1104300
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Sudan, Ethiopia, Zambia, Cameroon!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bi",
+     "na",
+     "mg",
+     "ss"
+    ],
+    "names": [
+     "Burundi",
+     "Namibia",
+     "Madagascar",
+     "South Sudan"
+    ],
+    "values": [
+     14390003,
+     3092816,
+     32740678,
+     12188788
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Madagascar, Burundi, South Sudan, Namibia!"
+   }
+  ],
+  "title": "Tajikistan or Afghanistan: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 94,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "dz",
+     "zw",
+     "bj",
+     "ao"
+    ],
+    "names": [
+     "Algeria",
+     "Zimbabwe",
+     "Benin",
+     "Angola"
+    ],
+    "values": [
+     2381741,
+     390757,
+     112622,
+     1246700
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Algeria, Angola, Zimbabwe, Benin!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "eg",
+     "mz",
+     "ly"
+    ],
+    "names": [
+     "Rwanda",
+     "Egypt",
+     "Mozambique",
+     "Libya"
+    ],
+    "values": [
+     14569341,
+     118365995,
+     35631653,
+     7458555
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Egypt, Mozambique, Rwanda, Libya!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "gy",
+     "cu",
+     "cl",
+     "bo"
+    ],
+    "names": [
+     "Guyana",
+     "Cuba",
+     "Chile",
+     "Bolivia"
+    ],
+    "values": [
+     214969,
+     109884,
+     756102,
+     1098581
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Bolivia, Chile, Guyana, Cuba!"
+   }
+  ],
+  "title": "Put Algeria, Zimbabwe, Benin and Angola in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 95,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ne",
+     "sn",
+     "cd",
+     "gh"
+    ],
+    "names": [
+     "Niger",
+     "Senegal",
+     "DR Congo",
+     "Ghana"
+    ],
+    "values": [
+     27917831,
+     18931966,
+     112832473,
+     35064272
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The DR Congo, Ghana, Niger, Senegal!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "ro",
+     "gr",
+     "at",
+     "fr"
+    ],
+    "names": [
+     "Romania",
+     "Greece",
+     "Austria",
+     "France"
+    ],
+    "values": [
+     238391,
+     131990,
+     83871,
+     551695
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "France, Romania, Greece, Austria!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "fi",
+     "cy",
+     "me",
+     "cz"
+    ],
+    "names": [
+     "Finland",
+     "Cyprus",
+     "Montenegro",
+     "Czechia"
+    ],
+    "values": [
+     5646436,
+     1370754,
+     623129,
+     10886878
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Czechia, Finland, Cyprus, Montenegro!"
+   }
+  ],
+  "title": "Put Niger, Senegal, the DR Congo and Ghana in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 96,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ve",
+     "br",
+     "mx",
+     "co"
+    ],
+    "names": [
+     "Venezuela",
+     "Brazil",
+     "Mexico",
+     "Colombia"
+    ],
+    "values": [
+     916445,
+     8515767,
+     1964375,
+     1141748
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Brazil, Mexico, Colombia, Venezuela!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "ye",
+     "ph",
+     "tr",
+     "il"
+    ],
+    "names": [
+     "Yemen",
+     "Philippines",
+     "Türkiye",
+     "Israel"
+    ],
+    "values": [
+     41773878,
+     116786962,
+     85878556,
+     10122800
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The Philippines, Türkiye, Yemen, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "am",
+     "ge",
+     "kw",
+     "bn"
+    ],
+    "names": [
+     "Armenia",
+     "Georgia",
+     "Kuwait",
+     "Brunei"
+    ],
+    "values": [
+     29743,
+     69700,
+     17818,
+     5765
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Georgia, Armenia, Kuwait, Brunei!"
+   }
+  ],
+  "title": "Rank Venezuela, Brazil, Mexico and Colombia by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 97,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "by",
+     "de",
+     "bg",
+     "ua"
+    ],
+    "names": [
+     "Belarus",
+     "Germany",
+     "Bulgaria",
+     "Ukraine"
+    ],
+    "values": [
+     9085991,
+     83491249,
+     6433302,
+     38980376
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Germany, Ukraine, Belarus, Bulgaria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "in",
+     "uz",
+     "jo"
+    ],
+    "names": [
+     "Myanmar",
+     "India",
+     "Uzbekistan",
+     "Jordan"
+    ],
+    "values": [
+     676578,
+     3287590,
+     447400,
+     89342
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "India, Myanmar, Uzbekistan, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "km",
+     "sc",
+     "cv",
+     "mu"
+    ],
+    "names": [
+     "Comoros",
+     "Seychelles",
+     "Cape Verde",
+     "Mauritius"
+    ],
+    "values": [
+     882847,
+     122730,
+     527326,
+     1243741
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Mauritius, the Comoros, Cape Verde, the Seychelles!"
+   }
+  ],
+  "title": "Ukraine or Belarus: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 98,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "la",
+     "iq",
+     "ae",
+     "lk"
+    ],
+    "names": [
+     "Laos",
+     "Iraq",
+     "United Arab Emirates",
+     "Sri Lanka"
+    ],
+    "values": [
+     236800,
+     438317,
+     83600,
+     65610
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Iraq, Laos, the United Arab Emirates, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "gn",
+     "ml",
+     "cg",
+     "so"
+    ],
+    "names": [
+     "Guinea",
+     "Mali",
+     "Congo",
+     "Somalia"
+    ],
+    "values": [
+     15099727,
+     25198821,
+     6484437,
+     19654739
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Mali, Somalia, Guinea, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cr",
+     "uy",
+     "hn",
+     "bs"
+    ],
+    "names": [
+     "Costa Rica",
+     "Uruguay",
+     "Honduras",
+     "Bahamas"
+    ],
+    "values": [
+     51100,
+     181034,
+     112492,
+     13943
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Uruguay, Honduras, Costa Rica, the Bahamas!"
+   }
+  ],
+  "title": "Put Laos, Iraq, the United Arab Emirates and Sri Lanka in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 99,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ke",
+     "tn",
+     "ng",
+     "td"
+    ],
+    "names": [
+     "Kenya",
+     "Tunisia",
+     "Nigeria",
+     "Chad"
+    ],
+    "values": [
+     57532493,
+     12348573,
+     237527782,
+     21003705
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Nigeria, Kenya, Chad, Tunisia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ni",
+     "ec",
+     "do",
+     "py"
+    ],
+    "names": [
+     "Nicaragua",
+     "Ecuador",
+     "Dominican Republic",
+     "Paraguay"
+    ],
+    "values": [
+     130373,
+     276841,
+     48671,
+     406752
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Paraguay, Ecuador, Nicaragua, the Dominican Republic!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "lu",
+     "ee",
+     "si",
+     "lv"
+    ],
+    "names": [
+     "Luxembourg",
+     "Estonia",
+     "Slovenia",
+     "Latvia"
+    ],
+    "values": [
+     686970,
+     1366475,
+     2130986,
+     1847785
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovenia, Latvia, Estonia, Luxembourg!"
+   }
+  ],
+  "title": "Put Kenya, Tunisia, Nigeria and Chad in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 100,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "gb",
+     "es",
+     "rs",
+     "nl"
+    ],
+    "names": [
+     "United Kingdom",
+     "Spain",
+     "Serbia",
+     "Netherlands"
+    ],
+    "values": [
+     242900,
+     505992,
+     88361,
+     41850
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Spain, the United Kingdom, Serbia, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ru",
+     "pt",
+     "it",
+     "pl"
+    ],
+    "names": [
+     "Russia",
+     "Portugal",
+     "Italy",
+     "Poland"
+    ],
+    "values": [
+     143513328,
+     10804871,
+     58915656,
+     36435861
+    ],
+    "ranking": [
+     0,
+     2,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, Italy, Poland, Portugal!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "kz",
+     "tm",
+     "kr",
+     "om"
+    ],
+    "names": [
+     "Kazakhstan",
+     "Turkmenistan",
+     "South Korea",
+     "Oman"
+    ],
+    "values": [
+     2724900,
+     488100,
+     100210,
+     309500
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Kazakhstan, Turkmenistan, Oman, South Korea!"
+   }
+  ],
+  "title": "Put the United Kingdom, Spain, Serbia and the Netherlands in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 101,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "pk",
+     "kp",
+     "kg",
+     "th"
+    ],
+    "names": [
+     "Pakistan",
+     "North Korea",
+     "Kyrgyzstan",
+     "Thailand"
+    ],
+    "values": [
+     255219554,
+     26571036,
+     7343064,
+     71619863
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Pakistan, Thailand, North Korea, Kyrgyzstan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "ir",
+     "sy",
+     "jp",
+     "bd"
+    ],
+    "names": [
+     "Iran",
+     "Syria",
+     "Japan",
+     "Bangladesh"
+    ],
+    "values": [
+     1648195,
+     185180,
+     377930,
+     147570
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Iran, Japan, Syria, Bangladesh!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ga",
+     "lr",
+     "mw",
+     "tg"
+    ],
+    "names": [
+     "Gabon",
+     "Liberia",
+     "Malawi",
+     "Togo"
+    ],
+    "values": [
+     2593130,
+     5731206,
+     22216120,
+     8591626
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Malawi, Togo, Liberia, Gabon!"
+   }
+  ],
+  "title": "Rank Pakistan, North Korea, Kyrgyzstan and Thailand by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 102,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tj",
+     "kh",
+     "az",
+     "vn"
+    ],
+    "names": [
+     "Tajikistan",
+     "Cambodia",
+     "Azerbaijan",
+     "Vietnam"
+    ],
+    "values": [
+     143100,
+     181035,
+     86600,
+     331212
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Vietnam, Cambodia, Tajikistan, Azerbaijan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "sd",
+     "bf",
+     "za",
+     "et"
+    ],
+    "names": [
+     "Sudan",
+     "Burkina Faso",
+     "South Africa",
+     "Ethiopia"
+    ],
+    "values": [
+     51662147,
+     24074580,
+     64747319,
+     135472051
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Ethiopia, South Africa, Sudan, Burkina Faso!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "jm",
+     "sr",
+     "bz",
+     "gt"
+    ],
+    "names": [
+     "Jamaica",
+     "Suriname",
+     "Belize",
+     "Guatemala"
+    ],
+    "values": [
+     10991,
+     163820,
+     22966,
+     108889
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Suriname, Guatemala, Belize, Jamaica!"
+   }
+  ],
+  "title": "Burkina Faso or South Africa: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 103,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "zm",
+     "ma",
+     "dz",
+     "mg"
+    ],
+    "names": [
+     "Zambia",
+     "Morocco",
+     "Algeria",
+     "Madagascar"
+    ],
+    "values": [
+     21913874,
+     38430770,
+     47435312,
+     32740678
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Algeria, Morocco, Madagascar, Zambia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ar",
+     "pe",
+     "ca",
+     "bo"
+    ],
+    "names": [
+     "Argentina",
+     "Peru",
+     "Canada",
+     "Bolivia"
+    ],
+    "values": [
+     2780400,
+     1285216,
+     9984670,
+     1098581
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Canada, Argentina, Peru, Bolivia!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "no",
+     "mk",
+     "ch",
+     "hr"
+    ],
+    "names": [
+     "Norway",
+     "North Macedonia",
+     "Switzerland",
+     "Croatia"
+    ],
+    "values": [
+     5610870,
+     1820909,
+     9092436,
+     3876200
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Switzerland, Norway, Croatia, North Macedonia!"
+   }
+  ],
+  "title": "Algeria or Morocco: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 104,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "fr",
+     "gr",
+     "hu",
+     "ro"
+    ],
+    "names": [
+     "France",
+     "Greece",
+     "Hungary",
+     "Romania"
+    ],
+    "values": [
+     551695,
+     131990,
+     93028,
+     238391
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "France, Romania, Greece, Hungary!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "rw",
+     "sl",
+     "gh",
+     "cd"
+    ],
+    "names": [
+     "Rwanda",
+     "Sierra Leone",
+     "Ghana",
+     "DR Congo"
+    ],
+    "values": [
+     14569341,
+     8819794,
+     35064272,
+     112832473
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "The DR Congo, Ghana, Rwanda, Sierra Leone!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "mn",
+     "id",
+     "my",
+     "sa"
+    ],
+    "names": [
+     "Mongolia",
+     "Indonesia",
+     "Malaysia",
+     "Saudi Arabia"
+    ],
+    "values": [
+     1564110,
+     1904569,
+     330803,
+     2149690
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Saudi Arabia, Indonesia, Mongolia, Malaysia!"
+   }
+  ],
+  "title": "Put France, Greece, Hungary and Romania in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 105,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "il",
+     "af",
+     "ph",
+     "tr"
+    ],
+    "names": [
+     "Israel",
+     "Afghanistan",
+     "Philippines",
+     "Türkiye"
+    ],
+    "values": [
+     10122800,
+     43844111,
+     116786962,
+     85878556
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The Philippines, Türkiye, Afghanistan, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Africa",
+    "show": [
+     "bj",
+     "mz",
+     "tz",
+     "ci"
+    ],
+    "names": [
+     "Benin",
+     "Mozambique",
+     "Tanzania",
+     "Ivory Coast"
+    ],
+    "values": [
+     112622,
+     801590,
+     945087,
+     322463
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Tanzania, Mozambique, Ivory Coast, Benin!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "ss",
+     "sz",
+     "mr"
+    ],
+    "names": [
+     "Libya",
+     "South Sudan",
+     "Eswatini",
+     "Mauritania"
+    ],
+    "values": [
+     7458555,
+     12188788,
+     1256174,
+     5315065
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "South Sudan, Libya, Mauritania, Eswatini!"
+   }
+  ],
+  "title": "Put Israel, Afghanistan, the Philippines and Türkiye in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 106,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "np",
+     "jo",
+     "ye",
+     "mm"
+    ],
+    "names": [
+     "Nepal",
+     "Jordan",
+     "Yemen",
+     "Myanmar"
+    ],
+    "values": [
+     147181,
+     89342,
+     527968,
+     676578
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Myanmar, Yemen, Nepal, Jordan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "cm",
+     "bi",
+     "ug",
+     "zw"
+    ],
+    "names": [
+     "Cameroon",
+     "Burundi",
+     "Uganda",
+     "Zimbabwe"
+    ],
+    "values": [
+     29879337,
+     14390003,
+     51384894,
+     16950795
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Uganda, Cameroon, Zimbabwe, Burundi!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "dm",
+     "gd",
+     "bb",
+     "kn"
+    ],
+    "names": [
+     "Dominica",
+     "Grenada",
+     "Barbados",
+     "Saint Kitts and Nevis"
+    ],
+    "values": [
+     751,
+     344,
+     430,
+     261
+    ],
+    "ranking": [
+     0,
+     2,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Barbados, Grenada, Saint Kitts and Nevis!"
+   }
+  ],
+  "title": "Rank Nepal, Jordan, Yemen and Myanmar by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 107,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ml",
+     "ao",
+     "sn",
+     "eg"
+    ],
+    "names": [
+     "Mali",
+     "Angola",
+     "Senegal",
+     "Egypt"
+    ],
+    "values": [
+     25198821,
+     39040039,
+     18931966,
+     118365995
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Egypt, Angola, Mali, Senegal!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "mx",
+     "co",
+     "cl",
+     "br"
+    ],
+    "names": [
+     "Mexico",
+     "Colombia",
+     "Chile",
+     "Brazil"
+    ],
+    "values": [
+     1964375,
+     1141748,
+     756102,
+     8515767
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Brazil, Mexico, Colombia, Chile!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "al",
+     "is",
+     "lt",
+     "dk"
+    ],
+    "names": [
+     "Albania",
+     "Iceland",
+     "Lithuania",
+     "Denmark"
+    ],
+    "values": [
+     2349580,
+     392404,
+     2888774,
+     6009169
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Denmark, Lithuania, Albania, Iceland!"
+   }
+  ],
+  "title": "Angola or Egypt: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 108,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "ni",
+     "ve",
+     "cu",
+     "py"
+    ],
+    "names": [
+     "Nicaragua",
+     "Venezuela",
+     "Cuba",
+     "Paraguay"
+    ],
+    "values": [
+     130373,
+     916445,
+     109884,
+     406752
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Venezuela, Paraguay, Nicaragua, Cuba!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "de",
+     "ua",
+     "at",
+     "be"
+    ],
+    "names": [
+     "Germany",
+     "Ukraine",
+     "Austria",
+     "Belgium"
+    ],
+    "values": [
+     83491249,
+     38980376,
+     9208163,
+     11941781
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Germany, Ukraine, Belgium, Austria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "la",
+     "am",
+     "kw",
+     "ae"
+    ],
+    "names": [
+     "Laos",
+     "Armenia",
+     "Kuwait",
+     "United Arab Emirates"
+    ],
+    "values": [
+     236800,
+     29743,
+     17818,
+     83600
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Laos, the United Arab Emirates, Armenia, Kuwait!"
+   }
+  ],
+  "title": "Germany or Austria: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 109,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "it",
+     "rs",
+     "pl",
+     "gb"
+    ],
+    "names": [
+     "Italy",
+     "Serbia",
+     "Poland",
+     "United Kingdom"
+    ],
+    "values": [
+     58915656,
+     6549143,
+     36435861,
+     69487000
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "The United Kingdom, Italy, Poland, Serbia!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tm",
+     "kz",
+     "kr",
+     "cn"
+    ],
+    "names": [
+     "Turkmenistan",
+     "Kazakhstan",
+     "South Korea",
+     "China"
+    ],
+    "values": [
+     488100,
+     2724900,
+     100210,
+     9706961
+    ],
+    "ranking": [
+     3,
+     1,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "China, Kazakhstan, Turkmenistan, South Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "gn",
+     "bw",
+     "km",
+     "cf"
+    ],
+    "names": [
+     "Guinea",
+     "Botswana",
+     "Comoros",
+     "Central African Republic"
+    ],
+    "values": [
+     15099727,
+     2562122,
+     882847,
+     5513282
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Guinea, the Central African Republic, Botswana, the Comoros!"
+   }
+  ],
+  "title": "Put Italy, Serbia, Poland and the United Kingdom in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 110,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "pk",
+     "bd",
+     "kp",
+     "sy"
+    ],
+    "names": [
+     "Pakistan",
+     "Bangladesh",
+     "North Korea",
+     "Syria"
+    ],
+    "values": [
+     881912,
+     147570,
+     120538,
+     185180
+    ],
+    "ranking": [
+     0,
+     3,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Pakistan, Syria, Bangladesh, North Korea!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ke",
+     "ne",
+     "tg",
+     "mw"
+    ],
+    "names": [
+     "Kenya",
+     "Niger",
+     "Togo",
+     "Malawi"
+    ],
+    "values": [
+     57532493,
+     27917831,
+     8591626,
+     22216120
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Kenya, Niger, Malawi, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cr",
+     "gy",
+     "ht",
+     "tt"
+    ],
+    "names": [
+     "Costa Rica",
+     "Guyana",
+     "Haiti",
+     "Trinidad and Tobago"
+    ],
+    "values": [
+     51100,
+     214969,
+     27750,
+     5130
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Guyana, Costa Rica, Haiti, Trinidad and Tobago!"
+   }
+  ],
+  "title": "Put Pakistan, Bangladesh, North Korea and Syria in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 111,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "td",
+     "tn",
+     "sd",
+     "cg"
+    ],
+    "names": [
+     "Chad",
+     "Tunisia",
+     "Sudan",
+     "Congo"
+    ],
+    "values": [
+     21003705,
+     12348573,
+     51662147,
+     6484437
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Sudan, Chad, Tunisia, the Congo!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "cz",
+     "bg",
+     "nl",
+     "pt"
+    ],
+    "names": [
+     "Czechia",
+     "Bulgaria",
+     "Netherlands",
+     "Portugal"
+    ],
+    "values": [
+     78865,
+     110879,
+     41850,
+     92090
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Bulgaria, Portugal, Czechia, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "sk",
+     "si",
+     "mt",
+     "lv"
+    ],
+    "names": [
+     "Slovakia",
+     "Slovenia",
+     "Malta",
+     "Latvia"
+    ],
+    "values": [
+     5413813,
+     2130986,
+     579704,
+     1847785
+    ],
+    "ranking": [
+     0,
+     1,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Slovakia, Slovenia, Latvia, Malta!"
+   }
+  ],
+  "title": "Rank Chad, Tunisia, Sudan and the Congo by population"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 112,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "bo",
+     "ec",
+     "pe",
+     "hn"
+    ],
+    "names": [
+     "Bolivia",
+     "Ecuador",
+     "Peru",
+     "Honduras"
+    ],
+    "values": [
+     1098581,
+     276841,
+     1285216,
+     112492
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Peru, Bolivia, Ecuador, Honduras!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "by",
+     "se",
+     "ru",
+     "es"
+    ],
+    "names": [
+     "Belarus",
+     "Sweden",
+     "Russia",
+     "Spain"
+    ],
+    "values": [
+     9085991,
+     10596620,
+     143513328,
+     49355143
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Russia, Spain, Sweden, Belarus!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "az",
+     "bt",
+     "qa",
+     "om"
+    ],
+    "names": [
+     "Azerbaijan",
+     "Bhutan",
+     "Qatar",
+     "Oman"
+    ],
+    "values": [
+     86600,
+     38394,
+     11586,
+     309500
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Oman, Azerbaijan, Bhutan, Qatar!"
+   }
+  ],
+  "title": "Sweden or Spain: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 113,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "iq",
+     "kg",
+     "my",
+     "ir"
+    ],
+    "names": [
+     "Iraq",
+     "Kyrgyzstan",
+     "Malaysia",
+     "Iran"
+    ],
+    "values": [
+     47020774,
+     7343064,
+     35977838,
+     92417681
+    ],
+    "ranking": [
+     3,
+     0,
+     2,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Iran, Iraq, Malaysia, Kyrgyzstan!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "th",
+     "sa",
+     "vn",
+     "kh"
+    ],
+    "names": [
+     "Thailand",
+     "Saudi Arabia",
+     "Vietnam",
+     "Cambodia"
+    ],
+    "values": [
+     513120,
+     2149690,
+     331212,
+     181035
+    ],
+    "ranking": [
+     1,
+     0,
+     2,
+     3
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Saudi Arabia, Thailand, Vietnam, Cambodia!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "gq",
+     "gw",
+     "rw",
+     "sl"
+    ],
+    "names": [
+     "Equatorial Guinea",
+     "Guinea-Bissau",
+     "Rwanda",
+     "Sierra Leone"
+    ],
+    "values": [
+     1938431,
+     2249515,
+     14569341,
+     8819794
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Rwanda, Sierra Leone, Guinea-Bissau, Equatorial Guinea!"
+   }
+  ],
+  "title": "Kyrgyzstan or Iraq: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 114,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "af",
+     "uz",
+     "tj",
+     "in"
+    ],
+    "names": [
+     "Afghanistan",
+     "Uzbekistan",
+     "Tajikistan",
+     "India"
+    ],
+    "values": [
+     652230,
+     447400,
+     143100,
+     3287590
+    ],
+    "ranking": [
+     3,
+     0,
+     1,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "India, Afghanistan, Uzbekistan, Tajikistan!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bj",
+     "cd",
+     "ng",
+     "dz"
+    ],
+    "names": [
+     "Benin",
+     "DR Congo",
+     "Nigeria",
+     "Algeria"
+    ],
+    "values": [
+     14814460,
+     112832473,
+     237527782,
+     47435312
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Nigeria, the DR Congo, Algeria, Benin!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "jm",
+     "bz",
+     "uy",
+     "pa"
+    ],
+    "names": [
+     "Jamaica",
+     "Belize",
+     "Uruguay",
+     "Panama"
+    ],
+    "values": [
+     10991,
+     22966,
+     181034,
+     75417
+    ],
+    "ranking": [
+     2,
+     3,
+     1,
+     0
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Uruguay, Panama, Belize, Jamaica!"
+   }
+  ],
+  "title": "Put Afghanistan, Uzbekistan, Tajikistan and India in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 115,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "bi",
+     "ss",
+     "tz",
+     "cm"
+    ],
+    "names": [
+     "Burundi",
+     "South Sudan",
+     "Tanzania",
+     "Cameroon"
+    ],
+    "values": [
+     14390003,
+     12188788,
+     70545865,
+     29879337
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Tanzania, Cameroon, Burundi, South Sudan!"
+   },
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "hu",
+     "ch",
+     "fr",
+     "gr"
+    ],
+    "names": [
+     "Hungary",
+     "Switzerland",
+     "France",
+     "Greece"
+    ],
+    "values": [
+     93028,
+     41284,
+     551695,
+     131990
+    ],
+    "ranking": [
+     2,
+     3,
+     0,
+     1
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "France, Greece, Hungary, Switzerland!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ee",
+     "md",
+     "lu",
+     "mk"
+    ],
+    "names": [
+     "Estonia",
+     "Moldova",
+     "Luxembourg",
+     "North Macedonia"
+    ],
+    "values": [
+     1366475,
+     2360527,
+     686970,
+     1820909
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Moldova, North Macedonia, Estonia, Luxembourg!"
+   }
+  ],
+  "title": "Put Burundi, South Sudan, Tanzania and Cameroon in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 116,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "cl",
+     "ca",
+     "ar",
+     "co"
+    ],
+    "names": [
+     "Chile",
+     "Canada",
+     "Argentina",
+     "Colombia"
+    ],
+    "values": [
+     756102,
+     9984670,
+     2780400,
+     1141748
+    ],
+    "ranking": [
+     1,
+     2,
+     3,
+     0
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "Canada, Argentina, Colombia, Chile!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "mm",
+     "il",
+     "id",
+     "ye"
+    ],
+    "names": [
+     "Myanmar",
+     "Israel",
+     "Indonesia",
+     "Yemen"
+    ],
+    "values": [
+     54850648,
+     10122800,
+     285721236,
+     41773878
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Indonesia, Myanmar, Yemen, Israel!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tr",
+     "ph",
+     "mn",
+     "np"
+    ],
+    "names": [
+     "Türkiye",
+     "Philippines",
+     "Mongolia",
+     "Nepal"
+    ],
+    "values": [
+     783562,
+     342353,
+     1564110,
+     147181
+    ],
+    "ranking": [
+     2,
+     0,
+     1,
+     3
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Mongolia, Türkiye, the Philippines, Nepal!"
+   }
+  ],
+  "title": "Rank Chile, Canada, Argentina and Colombia by size"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 117,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "ro",
+     "at",
+     "ua",
+     "de"
+    ],
+    "names": [
+     "Romania",
+     "Austria",
+     "Ukraine",
+     "Germany"
+    ],
+    "values": [
+     19020271,
+     9208163,
+     38980376,
+     83491249
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Germany, Ukraine, Romania, Austria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "jo",
+     "jp",
+     "lk",
+     "la"
+    ],
+    "names": [
+     "Jordan",
+     "Japan",
+     "Sri Lanka",
+     "Laos"
+    ],
+    "values": [
+     89342,
+     377930,
+     65610,
+     236800
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Japan, Laos, Jordan, Sri Lanka!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "ly",
+     "eg",
+     "na",
+     "bf"
+    ],
+    "names": [
+     "Libya",
+     "Egypt",
+     "Namibia",
+     "Burkina Faso"
+    ],
+    "values": [
+     7458555,
+     118365995,
+     3092816,
+     24074580
+    ],
+    "ranking": [
+     1,
+     3,
+     0,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Egypt, Burkina Faso, Libya, Namibia!"
+   }
+  ],
+  "title": "Austria or Romania: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 118,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "tm",
+     "cn",
+     "kz",
+     "ae"
+    ],
+    "names": [
+     "Turkmenistan",
+     "China",
+     "Kazakhstan",
+     "United Arab Emirates"
+    ],
+    "values": [
+     488100,
+     9706961,
+     2724900,
+     83600
+    ],
+    "ranking": [
+     1,
+     2,
+     0,
+     3
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "China, Kazakhstan, Turkmenistan, the United Arab Emirates!"
+   },
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "zm",
+     "za",
+     "mg",
+     "ug"
+    ],
+    "names": [
+     "Zambia",
+     "South Africa",
+     "Madagascar",
+     "Uganda"
+    ],
+    "values": [
+     21913874,
+     64747319,
+     32740678,
+     51384894
+    ],
+    "ranking": [
+     1,
+     3,
+     2,
+     0
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "South Africa, Uganda, Madagascar, Zambia!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "lc",
+     "dm",
+     "kn",
+     "ag"
+    ],
+    "names": [
+     "Saint Lucia",
+     "Dominica",
+     "Saint Kitts and Nevis",
+     "Antigua and Barbuda"
+    ],
+    "values": [
+     616,
+     751,
+     261,
+     442
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Dominica, Saint Lucia, Antigua and Barbuda, Saint Kitts and Nevis!"
+   }
+  ],
+  "title": "South Africa or Madagascar: which has more people?"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 119,
+  "rounds": [
+   {
+    "metric": "population",
+    "region": "Africa",
+    "show": [
+     "so",
+     "tg",
+     "ml",
+     "et"
+    ],
+    "names": [
+     "Somalia",
+     "Togo",
+     "Mali",
+     "Ethiopia"
+    ],
+    "values": [
+     19654739,
+     8591626,
+     25198821,
+     135472051
+    ],
+    "ranking": [
+     3,
+     2,
+     0,
+     1
+    ],
+    "say_q": "Rank them! Most people first.",
+    "say_a": "Ethiopia, Mali, Somalia, Togo!"
+   },
+   {
+    "metric": "area",
+    "region": "Americas",
+    "show": [
+     "do",
+     "ni",
+     "py",
+     "cu"
+    ],
+    "names": [
+     "Dominican Republic",
+     "Nicaragua",
+     "Paraguay",
+     "Cuba"
+    ],
+    "values": [
+     48671,
+     130373,
+     406752,
+     109884
+    ],
+    "ranking": [
+     2,
+     1,
+     3,
+     0
+    ],
+    "say_q": "Now by size. Biggest first.",
+    "say_a": "Paraguay, Nicaragua, Cuba, the Dominican Republic!"
+   },
+   {
+    "metric": "population",
+    "region": "Europe",
+    "show": [
+     "pl",
+     "ba",
+     "it",
+     "be"
+    ],
+    "names": [
+     "Poland",
+     "Bosnia and Herzegovina",
+     "Italy",
+     "Belgium"
+    ],
+    "values": [
+     36435861,
+     3140095,
+     58915656,
+     11941781
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Most people first.",
+    "say_a": "Italy, Poland, Belgium, Bosnia and Herzegovina!"
+   }
+  ],
+  "title": "Put Somalia, Togo, Mali and Ethiopia in order"
+ },
+ {
+  "format": "rank",
+  "kind": "rank",
+  "id": 120,
+  "rounds": [
+   {
+    "metric": "area",
+    "region": "Europe",
+    "show": [
+     "pt",
+     "gb",
+     "nl",
+     "cz"
+    ],
+    "names": [
+     "Portugal",
+     "United Kingdom",
+     "Netherlands",
+     "Czechia"
+    ],
+    "values": [
+     92090,
+     242900,
+     41850,
+     78865
+    ],
+    "ranking": [
+     1,
+     0,
+     3,
+     2
+    ],
+    "say_q": "Rank them! Biggest first.",
+    "say_a": "The United Kingdom, Portugal, Czechia, the Netherlands!"
+   },
+   {
+    "metric": "population",
+    "region": "Asia",
+    "show": [
+     "bd",
+     "sy",
+     "pk",
+     "kr"
+    ],
+    "names": [
+     "Bangladesh",
+     "Syria",
+     "Pakistan",
+     "South Korea"
+    ],
+    "values": [
+     175686899,
+     25620427,
+     255219554,
+     51684564
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Now by population. Most people first.",
+    "say_a": "Pakistan, Bangladesh, South Korea, Syria!"
+   },
+   {
+    "metric": "area",
+    "region": "Asia",
+    "show": [
+     "am",
+     "tl",
+     "ge",
+     "kw"
+    ],
+    "names": [
+     "Armenia",
+     "Timor-Leste",
+     "Georgia",
+     "Kuwait"
+    ],
+    "values": [
+     29743,
+     14874,
+     69700,
+     17818
+    ],
+    "ranking": [
+     2,
+     0,
+     3,
+     1
+    ],
+    "say_q": "Last one, it's a trap! Biggest first.",
+    "say_a": "Georgia, Armenia, Kuwait, Timor-Leste!"
+   }
+  ],
+  "title": "Put Portugal, the United Kingdom, the Netherlands and Czechia in order"
+ }
+]

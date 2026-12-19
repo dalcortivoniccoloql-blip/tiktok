@@ -39,6 +39,9 @@ QUEUE = [{"format": "quiz", "kind": "flag", "id": 1, "questions": []},
 _stub("formats")
 _stub("formats.quiz", load_queue=lambda: QUEUE, render=lambda item, out: (CALLS.append(f"quiz_render:{item['id']}"), _touch(out)))
 sys.modules["formats"].quiz = sys.modules["formats.quiz"]
+RANKQ = [{"format": "rank", "kind": "rank", "id": 1, "rounds": []}]
+_stub("formats.rank", load_queue=lambda: RANKQ, render=lambda item, out: (CALLS.append(f"rank_render:{item['id']}"), _touch(out)))
+sys.modules["formats"].rank = sys.modules["formats.rank"]
 
 import cloud_publish as cp  # noqa: E402
 
@@ -53,11 +56,12 @@ def check(cond, msg):
     fails += 0 if cond else 1
 
 
-def run(state, rotation, slot):
+def run(state, rotation, slot, rank=False):
     CALLS.clear()
     STATE.write_text(json.dumps(state), encoding="utf-8")
     os.environ["PUBLISH_ENABLED"] = "true"
     os.environ["FORMAT_ROTATION"] = "true" if rotation else ""
+    os.environ["RANK_ENABLED"] = "true" if rank else ""
     cp.slot_format = (lambda h=None: slot)
     rc = cp.main()
     return rc, json.loads(STATE.read_text(encoding="utf-8"))
@@ -91,9 +95,23 @@ try:
     for slot in ("data", "absurd"):
         rc, st = run({"next": 430, "formats": {"quiz": {"next": 1}}}, rotation=True, slot=slot)
         check(rc == 0 and st["next"] == 431 and st["formats"]["quiz"]["next"] == 1, f"slot {slot}: absurd")
+
+    rc, st = run({"next": 430, "formats": {"quiz": {"next": 1}}}, rotation=True, slot="data", rank=True)
+    check(rc == 0 and st["next"] == 430 and st["formats"]["rank"]["next"] == 2 and "rank_render:1" in CALLS
+          and "yt:rank" in CALLS and st["formats"]["quiz"]["next"] == 1, "slot data + RANK_ENABLED: pubblica rank #1")
+
+    rc, st = run({"next": 430, "formats": {"rank": {"next": 2}}}, rotation=True, slot="data", rank=True)
+    check(rc == 0 and st["next"] == 431 and st["formats"]["rank"]["next"] == 2 and "absurd_video" in CALLS,
+          "coda rank finita: ricade su absurd")
+
+    rc, st = run({"next": 430}, rotation=True, slot="quiz", rank=True)
+    check(st["formats"]["quiz"]["next"] == 2 and "rank" not in st["formats"], "RANK_ENABLED non tocca lo slot quiz")
+
+    rc, st = run({"next": 430}, rotation=False, slot="data", rank=True)
+    check(st == {"next": 431} and "absurd_video" in CALLS, "rotazione spenta: RANK_ENABLED da solo non basta")
 finally:
     STATE.write_text(orig, encoding="utf-8")
-    for k in ("PUBLISH_ENABLED", "FORMAT_ROTATION"):
+    for k in ("PUBLISH_ENABLED", "FORMAT_ROTATION", "RANK_ENABLED"):
         os.environ.pop(k, None)
 
 print("\nTUTTI I CONTROLLI PASSATI." if not fails else f"\n{fails} CONTROLLI FALLITI")

@@ -6478,5 +6478,6485 @@
    }
   ],
   "title": "Bigger country: Zimbabwe or Vietnam?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 121,
+  "questions": [
+   {
+    "show": [
+     "gh"
+    ],
+    "options": [
+     "Congo",
+     "Burundi",
+     "Ethiopia",
+     "Ghana"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Ghana!"
+   },
+   {
+    "show": [
+     "cm"
+    ],
+    "options": [
+     "Cameroon",
+     "Ethiopia",
+     "Mauritius",
+     "Gabon"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Cameroon!"
+   },
+   {
+    "show": [
+     "bz"
+    ],
+    "options": [
+     "Guatemala",
+     "Honduras",
+     "Cuba",
+     "Belize"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Belize!"
+   }
+  ],
+  "title": "Gabon or Cameroon? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 122,
+  "questions": [
+   {
+    "show": [
+     "co"
+    ],
+    "country": "Colombia",
+    "options": [
+     "Bogotá",
+     "Asunción",
+     "Santo Domingo",
+     "Belmopan"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Colombia?",
+    "say_a": "Bogotá!"
+   },
+   {
+    "show": [
+     "ht"
+    ],
+    "country": "Haiti",
+    "options": [
+     "Santo Domingo",
+     "Asunción",
+     "Port-au-Prince",
+     "San Salvador"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Haiti?",
+    "say_a": "Port-au-Prince!"
+   },
+   {
+    "show": [
+     "sv"
+    ],
+    "country": "El Salvador",
+    "options": [
+     "Roseau",
+     "Managua",
+     "Mexico City",
+     "San Salvador"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of El Salvador?",
+    "say_a": "San Salvador!"
+   }
+  ],
+  "title": "What's the capital of El Salvador?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 123,
+  "questions": [
+   {
+    "show": [
+     "cd",
+     "pk"
+    ],
+    "options": [
+     "DR Congo",
+     "Pakistan"
+    ],
+    "answer": 0,
+    "areas": [
+     2344858,
+     881912
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "The DR Congo, about three times bigger!"
+   },
+   {
+    "show": [
+     "so",
+     "es"
+    ],
+    "options": [
+     "Somalia",
+     "Spain"
+    ],
+    "answer": 0,
+    "areas": [
+     637657,
+     505992
+    ],
+    "say_q": "And these two?",
+    "say_a": "Somalia, twenty-six percent bigger!"
+   },
+   {
+    "show": [
+     "sz",
+     "tl"
+    ],
+    "options": [
+     "Eswatini",
+     "Timor-Leste"
+    ],
+    "answer": 0,
+    "areas": [
+     17364,
+     14874
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Eswatini, seventeen percent bigger!"
+   }
+  ],
+  "title": "Is Eswatini bigger than Timor-Leste?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 124,
+  "questions": [
+   {
+    "show": [
+     "mg"
+    ],
+    "options": [
+     "Uganda",
+     "Djibouti",
+     "Zambia",
+     "Madagascar"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Madagascar!"
+   },
+   {
+    "show": [
+     "gt"
+    ],
+    "options": [
+     "Saint Vincent and the Grenadines",
+     "Guatemala",
+     "Grenada",
+     "Saint Kitts and Nevis"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Guatemala!"
+   },
+   {
+    "show": [
+     "no"
+    ],
+    "options": [
+     "Norway",
+     "Denmark",
+     "Liechtenstein",
+     "Hungary"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Norway!"
+   }
+  ],
+  "title": "Is this the flag of Hungary or Norway?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 125,
+  "questions": [
+   {
+    "show": [
+     "ar"
+    ],
+    "country": "Argentina",
+    "options": [
+     "Saint John's",
+     "Mexico City",
+     "Asunción",
+     "Buenos Aires"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Argentina?",
+    "say_a": "Buenos Aires!"
+   },
+   {
+    "show": [
+     "au"
+    ],
+    "country": "Australia",
+    "options": [
+     "Canberra",
+     "Apia",
+     "Port Moresby",
+     "Ngerulmud"
+    ],
+    "answer": 0,
+    "say_q": "The capital of Australia?",
+    "say_a": "Canberra!"
+   },
+   {
+    "show": [
+     "lt"
+    ],
+    "country": "Lithuania",
+    "options": [
+     "Vilnius",
+     "Copenhagen",
+     "Prague",
+     "Athens"
+    ],
+    "answer": 0,
+    "say_q": "Last one. The capital of Lithuania?",
+    "say_a": "Vilnius!"
+   }
+  ],
+  "title": "Do you know the capital of Lithuania?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 126,
+  "questions": [
+   {
+    "show": [
+     "cl",
+     "iq"
+    ],
+    "options": [
+     "Chile",
+     "Iraq"
+    ],
+    "answer": 0,
+    "areas": [
+     756102,
+     438317
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Chile, seventy-three percent bigger!"
+   },
+   {
+    "show": [
+     "bd",
+     "bg"
+    ],
+    "options": [
+     "Bangladesh",
+     "Bulgaria"
+    ],
+    "answer": 0,
+    "areas": [
+     147570,
+     110879
+    ],
+    "say_q": "And these two?",
+    "say_a": "Bangladesh, thirty-three percent bigger!"
+   },
+   {
+    "show": [
+     "vc",
+     "gd"
+    ],
+    "options": [
+     "Saint Vincent and the Grenadines",
+     "Grenada"
+    ],
+    "answer": 0,
+    "areas": [
+     389,
+     344
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Saint Vincent and the Grenadines, thirteen percent bigger!"
+   }
+  ],
+  "title": "Saint Vincent and the Grenadines or Grenada: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 127,
+  "questions": [
+   {
+    "show": [
+     "sd"
+    ],
+    "options": [
+     "Rwanda",
+     "South Africa",
+     "Sudan",
+     "Botswana"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Sudan!"
+   },
+   {
+    "show": [
+     "tg"
+    ],
+    "options": [
+     "Togo",
+     "Liberia",
+     "Rwanda",
+     "São Tomé and Príncipe"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Togo!"
+   },
+   {
+    "show": [
+     "gy"
+    ],
+    "options": [
+     "Brazil",
+     "Guyana",
+     "United States",
+     "Venezuela"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Guyana!"
+   }
+  ],
+  "title": "Rwanda or Sudan? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 128,
+  "questions": [
+   {
+    "show": [
+     "mm"
+    ],
+    "country": "Myanmar",
+    "options": [
+     "Naypyidaw",
+     "Hanoi",
+     "Ulaanbaatar",
+     "Tokyo"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Myanmar?",
+    "say_a": "Naypyidaw!"
+   },
+   {
+    "show": [
+     "nl"
+    ],
+    "country": "Netherlands",
+    "options": [
+     "Amsterdam",
+     "Vilnius",
+     "Prague",
+     "Paris"
+    ],
+    "answer": 0,
+    "say_q": "The capital of the Netherlands?",
+    "say_a": "Amsterdam!"
+   },
+   {
+    "show": [
+     "ee"
+    ],
+    "country": "Estonia",
+    "options": [
+     "Bratislava",
+     "Zagreb",
+     "Tallinn",
+     "Chișinău"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Estonia?",
+    "say_a": "Tallinn!"
+   }
+  ],
+  "title": "Capitals of Myanmar, the Netherlands and Estonia: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 129,
+  "questions": [
+   {
+    "show": [
+     "ug",
+     "az"
+    ],
+    "options": [
+     "Uganda",
+     "Azerbaijan"
+    ],
+    "answer": 0,
+    "areas": [
+     241550,
+     86600
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Uganda, about three times bigger!"
+   },
+   {
+    "show": [
+     "ao",
+     "eg"
+    ],
+    "options": [
+     "Angola",
+     "Egypt"
+    ],
+    "answer": 0,
+    "areas": [
+     1246700,
+     1002450
+    ],
+    "say_q": "And these two?",
+    "say_a": "Angola, twenty-four percent bigger!"
+   },
+   {
+    "show": [
+     "be",
+     "rw"
+    ],
+    "options": [
+     "Belgium",
+     "Rwanda"
+    ],
+    "answer": 0,
+    "areas": [
+     30528,
+     26338
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Belgium, sixteen percent bigger!"
+   }
+  ],
+  "title": "Belgium vs Rwanda: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 130,
+  "questions": [
+   {
+    "show": [
+     "ca"
+    ],
+    "options": [
+     "Brazil",
+     "Canada",
+     "Guatemala",
+     "Saint Kitts and Nevis"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Canada!"
+   },
+   {
+    "show": [
+     "ss"
+    ],
+    "options": [
+     "Gabon",
+     "Liberia",
+     "South Sudan",
+     "Cape Verde"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's South Sudan!"
+   },
+   {
+    "show": [
+     "gm"
+    ],
+    "options": [
+     "Djibouti",
+     "Mauritius",
+     "Gambia",
+     "Seychelles"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's the Gambia!"
+   }
+  ],
+  "title": "Can you tell the South Sudan and Cape Verde flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 131,
+  "questions": [
+   {
+    "show": [
+     "jp"
+    ],
+    "country": "Japan",
+    "options": [
+     "Naypyidaw",
+     "Dili",
+     "Yerevan",
+     "Tokyo"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Japan?",
+    "say_a": "Tokyo!"
+   },
+   {
+    "show": [
+     "ni"
+    ],
+    "country": "Nicaragua",
+    "options": [
+     "Asunción",
+     "Managua",
+     "Port-au-Prince",
+     "Nassau"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Nicaragua?",
+    "say_a": "Managua!"
+   },
+   {
+    "show": [
+     "dm"
+    ],
+    "country": "Dominica",
+    "options": [
+     "Montevideo",
+     "St. George's",
+     "Roseau",
+     "Santiago"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Dominica?",
+    "say_a": "Roseau!"
+   }
+  ],
+  "title": "Most people miss the capital of Dominica"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 132,
+  "questions": [
+   {
+    "show": [
+     "af",
+     "ml"
+    ],
+    "options": [
+     "Afghanistan",
+     "Mali"
+    ],
+    "answer": 1,
+    "areas": [
+     652230,
+     1240192
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Mali, ninety percent bigger!"
+   },
+   {
+    "show": [
+     "np",
+     "mw"
+    ],
+    "options": [
+     "Nepal",
+     "Malawi"
+    ],
+    "answer": 0,
+    "areas": [
+     147181,
+     118484
+    ],
+    "say_q": "And these two?",
+    "say_a": "Nepal, twenty-four percent bigger!"
+   },
+   {
+    "show": [
+     "li",
+     "mh"
+    ],
+    "options": [
+     "Liechtenstein",
+     "Marshall Islands"
+    ],
+    "answer": 1,
+    "areas": [
+     160,
+     181
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "The Marshall Islands, thirteen percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Liechtenstein or the Marshall Islands?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 133,
+  "questions": [
+   {
+    "show": [
+     "ma"
+    ],
+    "options": [
+     "Niger",
+     "DR Congo",
+     "Algeria",
+     "Morocco"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Morocco!"
+   },
+   {
+    "show": [
+     "gn"
+    ],
+    "options": [
+     "Burkina Faso",
+     "Ghana",
+     "Guinea",
+     "South Africa"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Guinea!"
+   },
+   {
+    "show": [
+     "bn"
+    ],
+    "options": [
+     "Singapore",
+     "Brunei",
+     "Kuwait",
+     "Iran"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Brunei!"
+   }
+  ],
+  "title": "Singapore or Brunei? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 134,
+  "questions": [
+   {
+    "show": [
+     "kr"
+    ],
+    "country": "South Korea",
+    "options": [
+     "Bishkek",
+     "Kathmandu",
+     "Tbilisi",
+     "Seoul"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of South Korea?",
+    "say_a": "Seoul!"
+   },
+   {
+    "show": [
+     "kp"
+    ],
+    "country": "North Korea",
+    "options": [
+     "Bishkek",
+     "Pyongyang",
+     "Tashkent",
+     "Baku"
+    ],
+    "answer": 1,
+    "say_q": "The capital of North Korea?",
+    "say_a": "Pyongyang!"
+   },
+   {
+    "show": [
+     "na"
+    ],
+    "country": "Namibia",
+    "options": [
+     "Windhoek",
+     "Conakry",
+     "Lilongwe",
+     "Khartoum"
+    ],
+    "answer": 0,
+    "say_q": "Last one. The capital of Namibia?",
+    "say_a": "Windhoek!"
+   }
+  ],
+  "title": "Name the capital of North Korea in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 135,
+  "questions": [
+   {
+    "show": [
+     "ye",
+     "et"
+    ],
+    "options": [
+     "Yemen",
+     "Ethiopia"
+    ],
+    "answer": 1,
+    "areas": [
+     527968,
+     1104300
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Ethiopia, about two times bigger!"
+   },
+   {
+    "show": [
+     "ke",
+     "se"
+    ],
+    "options": [
+     "Kenya",
+     "Sweden"
+    ],
+    "answer": 0,
+    "areas": [
+     580367,
+     450295
+    ],
+    "say_q": "And these two?",
+    "say_a": "Kenya, twenty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "sk",
+     "ch"
+    ],
+    "options": [
+     "Slovakia",
+     "Switzerland"
+    ],
+    "answer": 0,
+    "areas": [
+     49037,
+     41284
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Slovakia, nineteen percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Slovakia or Switzerland?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 136,
+  "questions": [
+   {
+    "show": [
+     "za"
+    ],
+    "options": [
+     "South Africa",
+     "Uganda",
+     "Tanzania",
+     "Burkina Faso"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's South Africa!"
+   },
+   {
+    "show": [
+     "by"
+    ],
+    "options": [
+     "Moldova",
+     "Belarus",
+     "Czechia",
+     "Estonia"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Belarus!"
+   },
+   {
+    "show": [
+     "er"
+    ],
+    "options": [
+     "Malawi",
+     "Namibia",
+     "Eritrea",
+     "Egypt"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Eritrea!"
+   }
+  ],
+  "title": "South Africa or Tanzania? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 137,
+  "questions": [
+   {
+    "show": [
+     "mz"
+    ],
+    "country": "Mozambique",
+    "options": [
+     "Maputo",
+     "Luanda",
+     "Ouagadougou",
+     "Libreville"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Mozambique?",
+    "say_a": "Maputo!"
+   },
+   {
+    "show": [
+     "td"
+    ],
+    "country": "Chad",
+    "options": [
+     "Bamako",
+     "Kigali",
+     "N'Djamena",
+     "Algiers"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Chad?",
+    "say_a": "N'Djamena!"
+   },
+   {
+    "show": [
+     "mu"
+    ],
+    "country": "Mauritius",
+    "options": [
+     "Luanda",
+     "Mogadishu",
+     "Algiers",
+     "Port Louis"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Mauritius?",
+    "say_a": "Port Louis!"
+   }
+  ],
+  "title": "What's the capital of Mauritius?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 138,
+  "questions": [
+   {
+    "show": [
+     "cz",
+     "tn"
+    ],
+    "options": [
+     "Czechia",
+     "Tunisia"
+    ],
+    "answer": 1,
+    "areas": [
+     78865,
+     163610
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Tunisia, about two times bigger!"
+   },
+   {
+    "show": [
+     "dz",
+     "kz"
+    ],
+    "options": [
+     "Algeria",
+     "Kazakhstan"
+    ],
+    "answer": 1,
+    "areas": [
+     2381741,
+     2724900
+    ],
+    "say_q": "And these two?",
+    "say_a": "Kazakhstan, fourteen percent bigger!"
+   },
+   {
+    "show": [
+     "cr",
+     "dk"
+    ],
+    "options": [
+     "Costa Rica",
+     "Denmark"
+    ],
+    "answer": 0,
+    "areas": [
+     51100,
+     43094
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Costa Rica, nineteen percent bigger!"
+   }
+  ],
+  "title": "Is Costa Rica bigger than Denmark?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 139,
+  "questions": [
+   {
+    "show": [
+     "cn"
+    ],
+    "options": [
+     "China",
+     "Malaysia",
+     "Indonesia",
+     "Azerbaijan"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's China!"
+   },
+   {
+    "show": [
+     "lk"
+    ],
+    "options": [
+     "Qatar",
+     "Sri Lanka",
+     "Singapore",
+     "Mongolia"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Sri Lanka!"
+   },
+   {
+    "show": [
+     "jm"
+    ],
+    "options": [
+     "Jamaica",
+     "Bahamas",
+     "Peru",
+     "Honduras"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Jamaica!"
+   }
+  ],
+  "title": "Is this the flag of Mongolia or Sri Lanka?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 140,
+  "questions": [
+   {
+    "show": [
+     "gb"
+    ],
+    "country": "United Kingdom",
+    "options": [
+     "Bratislava",
+     "London",
+     "Paris",
+     "Skopje"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of the United Kingdom?",
+    "say_a": "London!"
+   },
+   {
+    "show": [
+     "ne"
+    ],
+    "country": "Niger",
+    "options": [
+     "Freetown",
+     "Niamey",
+     "Luanda",
+     "Juba"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Niger?",
+    "say_a": "Niamey!"
+   },
+   {
+    "show": [
+     "lr"
+    ],
+    "country": "Liberia",
+    "options": [
+     "Dakar",
+     "Monrovia",
+     "Banjul",
+     "Yaoundé"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Liberia?",
+    "say_a": "Monrovia!"
+   }
+  ],
+  "title": "Do you know the capital of Liberia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 141,
+  "questions": [
+   {
+    "show": [
+     "hu",
+     "ro"
+    ],
+    "options": [
+     "Hungary",
+     "Romania"
+    ],
+    "answer": 1,
+    "areas": [
+     93028,
+     238391
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Romania, about three times bigger!"
+   },
+   {
+    "show": [
+     "gr",
+     "cu"
+    ],
+    "options": [
+     "Greece",
+     "Cuba"
+    ],
+    "answer": 0,
+    "areas": [
+     131990,
+     109884
+    ],
+    "say_q": "And these two?",
+    "say_a": "Greece, twenty percent bigger!"
+   },
+   {
+    "show": [
+     "zw",
+     "ph"
+    ],
+    "options": [
+     "Zimbabwe",
+     "Philippines"
+    ],
+    "answer": 0,
+    "areas": [
+     390757,
+     342353
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Zimbabwe, fourteen percent bigger!"
+   }
+  ],
+  "title": "Zimbabwe or the Philippines: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 142,
+  "questions": [
+   {
+    "show": [
+     "ua"
+    ],
+    "options": [
+     "Ukraine",
+     "Bulgaria",
+     "United Kingdom",
+     "Slovenia"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Ukraine!"
+   },
+   {
+    "show": [
+     "hn"
+    ],
+    "options": [
+     "Uruguay",
+     "Honduras",
+     "Barbados",
+     "Belize"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Honduras!"
+   },
+   {
+    "show": [
+     "tv"
+    ],
+    "options": [
+     "Micronesia",
+     "New Zealand",
+     "Tuvalu",
+     "Nauru"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Tuvalu!"
+   }
+  ],
+  "title": "Tuvalu or Nauru? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 143,
+  "questions": [
+   {
+    "show": [
+     "br"
+    ],
+    "country": "Brazil",
+    "options": [
+     "Buenos Aires",
+     "Brasília",
+     "Guatemala City",
+     "San Salvador"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Brazil?",
+    "say_a": "Brasília!"
+   },
+   {
+    "show": [
+     "rs"
+    ],
+    "country": "Serbia",
+    "options": [
+     "Belgrade",
+     "Dublin",
+     "Lisbon",
+     "Stockholm"
+    ],
+    "answer": 0,
+    "say_q": "The capital of Serbia?",
+    "say_a": "Belgrade!"
+   },
+   {
+    "show": [
+     "ls"
+    ],
+    "country": "Lesotho",
+    "options": [
+     "Praia",
+     "Maseru",
+     "Port Louis",
+     "Freetown"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Lesotho?",
+    "say_a": "Maseru!"
+   }
+  ],
+  "title": "Capitals of Brazil, Serbia and Lesotho: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 144,
+  "questions": [
+   {
+    "show": [
+     "mm",
+     "bf"
+    ],
+    "options": [
+     "Myanmar",
+     "Burkina Faso"
+    ],
+    "answer": 0,
+    "areas": [
+     676578,
+     272967
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Myanmar, about two times bigger!"
+   },
+   {
+    "show": [
+     "sl",
+     "jo"
+    ],
+    "options": [
+     "Sierra Leone",
+     "Jordan"
+    ],
+    "answer": 1,
+    "areas": [
+     71740,
+     89342
+    ],
+    "say_q": "And these two?",
+    "say_a": "Jordan, twenty-five percent bigger!"
+   },
+   {
+    "show": [
+     "md",
+     "bt"
+    ],
+    "options": [
+     "Moldova",
+     "Bhutan"
+    ],
+    "answer": 1,
+    "areas": [
+     33846,
+     38394
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Bhutan, thirteen percent bigger!"
+   }
+  ],
+  "title": "Moldova vs Bhutan: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 145,
+  "questions": [
+   {
+    "show": [
+     "th"
+    ],
+    "options": [
+     "Kyrgyzstan",
+     "Nepal",
+     "Thailand",
+     "Lebanon"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Thailand!"
+   },
+   {
+    "show": [
+     "gt"
+    ],
+    "options": [
+     "Honduras",
+     "Guatemala",
+     "Cuba",
+     "Saint Kitts and Nevis"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Guatemala!"
+   },
+   {
+    "show": [
+     "ws"
+    ],
+    "options": [
+     "Marshall Islands",
+     "Micronesia",
+     "Nauru",
+     "Samoa"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Samoa!"
+   }
+  ],
+  "title": "Can you tell the Lebanon and Thailand flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 146,
+  "questions": [
+   {
+    "show": [
+     "ng"
+    ],
+    "country": "Nigeria",
+    "options": [
+     "Luanda",
+     "Banjul",
+     "Maputo",
+     "Abuja"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Nigeria?",
+    "say_a": "Abuja!"
+   },
+   {
+    "show": [
+     "tg"
+    ],
+    "country": "Togo",
+    "options": [
+     "Libreville",
+     "Kampala",
+     "Windhoek",
+     "Lomé"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Togo?",
+    "say_a": "Lomé!"
+   },
+   {
+    "show": [
+     "ad"
+    ],
+    "country": "Andorra",
+    "options": [
+     "Nicosia",
+     "Tirana",
+     "Prague",
+     "Andorra la Vella"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Andorra?",
+    "say_a": "Andorra la Vella!"
+   }
+  ],
+  "title": "Most people miss the capital of Togo"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 147,
+  "questions": [
+   {
+    "show": [
+     "eg",
+     "es"
+    ],
+    "options": [
+     "Egypt",
+     "Spain"
+    ],
+    "answer": 0,
+    "areas": [
+     1002450,
+     505992
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Egypt, about two times bigger!"
+   },
+   {
+    "show": [
+     "fr",
+     "cl"
+    ],
+    "options": [
+     "France",
+     "Chile"
+    ],
+    "answer": 1,
+    "areas": [
+     551695,
+     756102
+    ],
+    "say_q": "And these two?",
+    "say_a": "Chile, thirty-seven percent bigger!"
+   },
+   {
+    "show": [
+     "fm",
+     "dm"
+    ],
+    "options": [
+     "Micronesia",
+     "Dominica"
+    ],
+    "answer": 1,
+    "areas": [
+     702,
+     751
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Dominica, seven percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Micronesia or Dominica?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 148,
+  "questions": [
+   {
+    "show": [
+     "it"
+    ],
+    "options": [
+     "Ukraine",
+     "Italy",
+     "Belgium",
+     "Netherlands"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Italy!"
+   },
+   {
+    "show": [
+     "ml"
+    ],
+    "options": [
+     "Mali",
+     "Uganda",
+     "DR Congo",
+     "Sierra Leone"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Mali!"
+   },
+   {
+    "show": [
+     "sg"
+    ],
+    "options": [
+     "Brunei",
+     "Singapore",
+     "Iraq",
+     "Lebanon"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Singapore!"
+   }
+  ],
+  "title": "Mali or the DR Congo? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 149,
+  "questions": [
+   {
+    "show": [
+     "iq"
+    ],
+    "country": "Iraq",
+    "options": [
+     "Abu Dhabi",
+     "Dili",
+     "Baghdad",
+     "Phnom Penh"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Iraq?",
+    "say_a": "Baghdad!"
+   },
+   {
+    "show": [
+     "tm"
+    ],
+    "country": "Turkmenistan",
+    "options": [
+     "Beijing",
+     "Ashgabat",
+     "Manila",
+     "Manama"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Turkmenistan?",
+    "say_a": "Ashgabat!"
+   },
+   {
+    "show": [
+     "is"
+    ],
+    "country": "Iceland",
+    "options": [
+     "Amsterdam",
+     "Tallinn",
+     "Ljubljana",
+     "Reykjavik"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Iceland?",
+    "say_a": "Reykjavik!"
+   }
+  ],
+  "title": "Name the capital of Turkmenistan in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 150,
+  "questions": [
+   {
+    "show": [
+     "mw",
+     "ci"
+    ],
+    "options": [
+     "Malawi",
+     "Ivory Coast"
+    ],
+    "answer": 1,
+    "areas": [
+     118484,
+     322463
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Ivory Coast, about three times bigger!"
+   },
+   {
+    "show": [
+     "cd",
+     "id"
+    ],
+    "options": [
+     "DR Congo",
+     "Indonesia"
+    ],
+    "answer": 0,
+    "areas": [
+     2344858,
+     1904569
+    ],
+    "say_q": "And these two?",
+    "say_a": "The DR Congo, twenty-three percent bigger!"
+   },
+   {
+    "show": [
+     "ca",
+     "us"
+    ],
+    "options": [
+     "Canada",
+     "United States"
+    ],
+    "answer": 0,
+    "areas": [
+     9984670,
+     9372610
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Canada, seven percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Canada or the United States?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 151,
+  "questions": [
+   {
+    "show": [
+     "ma"
+    ],
+    "options": [
+     "Algeria",
+     "Morocco",
+     "Liberia",
+     "Egypt"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Morocco!"
+   },
+   {
+    "show": [
+     "nl"
+    ],
+    "options": [
+     "Germany",
+     "Belarus",
+     "Netherlands",
+     "Belgium"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's the Netherlands!"
+   },
+   {
+    "show": [
+     "sm"
+    ],
+    "options": [
+     "Malta",
+     "Montenegro",
+     "San Marino",
+     "Bulgaria"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's San Marino!"
+   }
+  ],
+  "title": "Montenegro or San Marino? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 152,
+  "questions": [
+   {
+    "show": [
+     "bd"
+    ],
+    "country": "Bangladesh",
+    "options": [
+     "Tokyo",
+     "Hanoi",
+     "Bishkek",
+     "Dhaka"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Bangladesh?",
+    "say_a": "Dhaka!"
+   },
+   {
+    "show": [
+     "zm"
+    ],
+    "country": "Zambia",
+    "options": [
+     "Yaoundé",
+     "Victoria",
+     "Monrovia",
+     "Lusaka"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Zambia?",
+    "say_a": "Lusaka!"
+   },
+   {
+    "show": [
+     "si"
+    ],
+    "country": "Slovenia",
+    "options": [
+     "Copenhagen",
+     "Warsaw",
+     "Ljubljana",
+     "Rome"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Slovenia?",
+    "say_a": "Ljubljana!"
+   }
+  ],
+  "title": "What's the capital of Slovenia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 153,
+  "questions": [
+   {
+    "show": [
+     "in",
+     "pe"
+    ],
+    "options": [
+     "India",
+     "Peru"
+    ],
+    "answer": 0,
+    "areas": [
+     3287590,
+     1285216
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "India, about three times bigger!"
+   },
+   {
+    "show": [
+     "ly",
+     "td"
+    ],
+    "options": [
+     "Libya",
+     "Chad"
+    ],
+    "answer": 0,
+    "areas": [
+     1759540,
+     1284000
+    ],
+    "say_q": "And these two?",
+    "say_a": "Libya, thirty-seven percent bigger!"
+   },
+   {
+    "show": [
+     "mt",
+     "gd"
+    ],
+    "options": [
+     "Malta",
+     "Grenada"
+    ],
+    "answer": 1,
+    "areas": [
+     316,
+     344
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Grenada, nine percent bigger!"
+   }
+  ],
+  "title": "Is Malta bigger than Grenada?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 154,
+  "questions": [
+   {
+    "show": [
+     "dz"
+    ],
+    "options": [
+     "Uganda",
+     "Mauritania",
+     "Algeria",
+     "Burundi"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Algeria!"
+   },
+   {
+    "show": [
+     "ae"
+    ],
+    "options": [
+     "Syria",
+     "Nepal",
+     "United Arab Emirates",
+     "Thailand"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's the United Arab Emirates!"
+   },
+   {
+    "show": [
+     "sz"
+    ],
+    "options": [
+     "Benin",
+     "Eritrea",
+     "Libya",
+     "Eswatini"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Eswatini!"
+   }
+  ],
+  "title": "Is this the flag of Algeria or Mauritania?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 155,
+  "questions": [
+   {
+    "show": [
+     "co"
+    ],
+    "country": "Colombia",
+    "options": [
+     "Brasília",
+     "Belmopan",
+     "Bogotá",
+     "Washington D.C."
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Colombia?",
+    "say_a": "Bogotá!"
+   },
+   {
+    "show": [
+     "at"
+    ],
+    "country": "Austria",
+    "options": [
+     "Bern",
+     "Tirana",
+     "Bratislava",
+     "Vienna"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Austria?",
+    "say_a": "Vienna!"
+   },
+   {
+    "show": [
+     "sb"
+    ],
+    "country": "Solomon Islands",
+    "options": [
+     "Apia",
+     "Suva",
+     "Canberra",
+     "Honiara"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of the Solomon Islands?",
+    "say_a": "Honiara!"
+   }
+  ],
+  "title": "Do you know the capital of the Solomon Islands?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 156,
+  "questions": [
+   {
+    "show": [
+     "pk",
+     "ye"
+    ],
+    "options": [
+     "Pakistan",
+     "Yemen"
+    ],
+    "answer": 0,
+    "areas": [
+     881912,
+     527968
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Pakistan, sixty-seven percent bigger!"
+   },
+   {
+    "show": [
+     "ao",
+     "ir"
+    ],
+    "options": [
+     "Angola",
+     "Iran"
+    ],
+    "answer": 1,
+    "areas": [
+     1246700,
+     1648195
+    ],
+    "say_q": "And these two?",
+    "say_a": "Iran, thirty-two percent bigger!"
+   },
+   {
+    "show": [
+     "py",
+     "jp"
+    ],
+    "options": [
+     "Paraguay",
+     "Japan"
+    ],
+    "answer": 0,
+    "areas": [
+     406752,
+     377930
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Paraguay, eight percent bigger!"
+   }
+  ],
+  "title": "Paraguay or Japan: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 157,
+  "questions": [
+   {
+    "show": [
+     "ke"
+    ],
+    "options": [
+     "Central African Republic",
+     "Uganda",
+     "Kenya",
+     "Egypt"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Kenya!"
+   },
+   {
+    "show": [
+     "cu"
+    ],
+    "options": [
+     "Saint Lucia",
+     "Bolivia",
+     "Cuba",
+     "Peru"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Cuba!"
+   },
+   {
+    "show": [
+     "ie"
+    ],
+    "options": [
+     "Spain",
+     "Ireland",
+     "Luxembourg",
+     "Germany"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Ireland!"
+   }
+  ],
+  "title": "Cuba or Peru? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 158,
+  "questions": [
+   {
+    "show": [
+     "sd"
+    ],
+    "country": "Sudan",
+    "options": [
+     "Rabat",
+     "Dakar",
+     "Brazzaville",
+     "Khartoum"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Sudan?",
+    "say_a": "Khartoum!"
+   },
+   {
+    "show": [
+     "ni"
+    ],
+    "country": "Nicaragua",
+    "options": [
+     "Bridgetown",
+     "Brasília",
+     "Tegucigalpa",
+     "Managua"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Nicaragua?",
+    "say_a": "Managua!"
+   },
+   {
+    "show": [
+     "al"
+    ],
+    "country": "Albania",
+    "options": [
+     "Andorra la Vella",
+     "Tirana",
+     "Copenhagen",
+     "Podgorica"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Albania?",
+    "say_a": "Tirana!"
+   }
+  ],
+  "title": "Capitals of Sudan, Nicaragua and Albania: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 159,
+  "questions": [
+   {
+    "show": [
+     "pg",
+     "sy"
+    ],
+    "options": [
+     "Papua New Guinea",
+     "Syria"
+    ],
+    "answer": 0,
+    "areas": [
+     462840,
+     185180
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Papua New Guinea, about two times bigger!"
+   },
+   {
+    "show": [
+     "cz",
+     "rs"
+    ],
+    "options": [
+     "Czechia",
+     "Serbia"
+    ],
+    "answer": 1,
+    "areas": [
+     78865,
+     88361
+    ],
+    "say_q": "And these two?",
+    "say_a": "Serbia, twelve percent bigger!"
+   },
+   {
+    "show": [
+     "ec",
+     "gb"
+    ],
+    "options": [
+     "Ecuador",
+     "United Kingdom"
+    ],
+    "answer": 0,
+    "areas": [
+     276841,
+     242900
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Ecuador, fourteen percent bigger!"
+   }
+  ],
+  "title": "Ecuador vs the United Kingdom: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 160,
+  "questions": [
+   {
+    "show": [
+     "ru"
+    ],
+    "options": [
+     "Hungary",
+     "France",
+     "Russia",
+     "Iceland"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Russia!"
+   },
+   {
+    "show": [
+     "kp"
+    ],
+    "options": [
+     "South Korea",
+     "China",
+     "North Korea",
+     "Kazakhstan"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's North Korea!"
+   },
+   {
+    "show": [
+     "ag"
+    ],
+    "options": [
+     "Dominican Republic",
+     "Paraguay",
+     "Antigua and Barbuda",
+     "Panama"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Antigua and Barbuda!"
+   }
+  ],
+  "title": "Can you tell the Antigua and Barbuda and Paraguay flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 161,
+  "questions": [
+   {
+    "show": [
+     "de"
+    ],
+    "country": "Germany",
+    "options": [
+     "Budapest",
+     "Berlin",
+     "Amsterdam",
+     "Andorra la Vella"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Germany?",
+    "say_a": "Berlin!"
+   },
+   {
+    "show": [
+     "la"
+    ],
+    "country": "Laos",
+    "options": [
+     "Baku",
+     "Vientiane",
+     "Astana",
+     "Phnom Penh"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Laos?",
+    "say_a": "Vientiane!"
+   },
+   {
+    "show": [
+     "to"
+    ],
+    "country": "Tonga",
+    "options": [
+     "Honiara",
+     "Palikir",
+     "Port Vila",
+     "Nuku'alofa"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Tonga?",
+    "say_a": "Nuku'alofa!"
+   }
+  ],
+  "title": "Most people miss the capital of Tonga"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 162,
+  "questions": [
+   {
+    "show": [
+     "za",
+     "mg"
+    ],
+    "options": [
+     "South Africa",
+     "Madagascar"
+    ],
+    "answer": 0,
+    "areas": [
+     1221037,
+     587041
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "South Africa, about two times bigger!"
+   },
+   {
+    "show": [
+     "gr",
+     "tn"
+    ],
+    "options": [
+     "Greece",
+     "Tunisia"
+    ],
+    "answer": 1,
+    "areas": [
+     131990,
+     163610
+    ],
+    "say_q": "And these two?",
+    "say_a": "Tunisia, twenty-four percent bigger!"
+   },
+   {
+    "show": [
+     "vc",
+     "pw"
+    ],
+    "options": [
+     "Saint Vincent and the Grenadines",
+     "Palau"
+    ],
+    "answer": 1,
+    "areas": [
+     389,
+     459
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Palau, eighteen percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Saint Vincent and the Grenadines or Palau?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 163,
+  "questions": [
+   {
+    "show": [
+     "mx"
+    ],
+    "options": [
+     "Venezuela",
+     "Haiti",
+     "Honduras",
+     "Mexico"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Mexico!"
+   },
+   {
+    "show": [
+     "np"
+    ],
+    "options": [
+     "Kuwait",
+     "China",
+     "Nepal",
+     "North Korea"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Nepal!"
+   },
+   {
+    "show": [
+     "bz"
+    ],
+    "options": [
+     "Haiti",
+     "Belize",
+     "El Salvador",
+     "Dominica"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Belize!"
+   }
+  ],
+  "title": "Mexico or Venezuela? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 164,
+  "questions": [
+   {
+    "show": [
+     "vn"
+    ],
+    "country": "Vietnam",
+    "options": [
+     "Hanoi",
+     "Manila",
+     "Seoul",
+     "Pyongyang"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Vietnam?",
+    "say_a": "Hanoi!"
+   },
+   {
+    "show": [
+     "bg"
+    ],
+    "country": "Bulgaria",
+    "options": [
+     "Sofia",
+     "Oslo",
+     "Zagreb",
+     "Helsinki"
+    ],
+    "answer": 0,
+    "say_q": "The capital of Bulgaria?",
+    "say_a": "Sofia!"
+   },
+   {
+    "show": [
+     "gw"
+    ],
+    "country": "Guinea-Bissau",
+    "options": [
+     "Libreville",
+     "Yaoundé",
+     "Bissau",
+     "Kigali"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Guinea-Bissau?",
+    "say_a": "Bissau!"
+   }
+  ],
+  "title": "Name the capital of Bulgaria in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 165,
+  "questions": [
+   {
+    "show": [
+     "et",
+     "ua"
+    ],
+    "options": [
+     "Ethiopia",
+     "Ukraine"
+    ],
+    "answer": 0,
+    "areas": [
+     1104300,
+     603500
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Ethiopia, eighty-three percent bigger!"
+   },
+   {
+    "show": [
+     "ss",
+     "tm"
+    ],
+    "options": [
+     "South Sudan",
+     "Turkmenistan"
+    ],
+    "answer": 0,
+    "areas": [
+     619745,
+     488100
+    ],
+    "say_q": "And these two?",
+    "say_a": "South Sudan, twenty-seven percent bigger!"
+   },
+   {
+    "show": [
+     "ls",
+     "bi"
+    ],
+    "options": [
+     "Lesotho",
+     "Burundi"
+    ],
+    "answer": 0,
+    "areas": [
+     30355,
+     27834
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Lesotho, nine percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Lesotho or Burundi?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 166,
+  "questions": [
+   {
+    "show": [
+     "es"
+    ],
+    "options": [
+     "Spain",
+     "Bosnia and Herzegovina",
+     "Bulgaria",
+     "Finland"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Spain!"
+   },
+   {
+    "show": [
+     "gn"
+    ],
+    "options": [
+     "Algeria",
+     "Guinea",
+     "South Africa",
+     "Mozambique"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Guinea!"
+   },
+   {
+    "show": [
+     "sk"
+    ],
+    "options": [
+     "Monaco",
+     "Germany",
+     "Sweden",
+     "Slovakia"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Slovakia!"
+   }
+  ],
+  "title": "Algeria or Guinea? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 167,
+  "questions": [
+   {
+    "show": [
+     "eg"
+    ],
+    "country": "Egypt",
+    "options": [
+     "Rabat",
+     "Asmara",
+     "Cairo",
+     "Ouagadougou"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Egypt?",
+    "say_a": "Cairo!"
+   },
+   {
+    "show": [
+     "mw"
+    ],
+    "country": "Malawi",
+    "options": [
+     "Nouakchott",
+     "Abuja",
+     "São Tomé",
+     "Lilongwe"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Malawi?",
+    "say_a": "Lilongwe!"
+   },
+   {
+    "show": [
+     "na"
+    ],
+    "country": "Namibia",
+    "options": [
+     "Juba",
+     "Monrovia",
+     "Conakry",
+     "Windhoek"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Namibia?",
+    "say_a": "Windhoek!"
+   }
+  ],
+  "title": "What's the capital of Namibia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 168,
+  "questions": [
+   {
+    "show": [
+     "zw",
+     "tr"
+    ],
+    "options": [
+     "Zimbabwe",
+     "Türkiye"
+    ],
+    "answer": 1,
+    "areas": [
+     390757,
+     783562
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Türkiye, about two times bigger!"
+   },
+   {
+    "show": [
+     "by",
+     "kh"
+    ],
+    "options": [
+     "Belarus",
+     "Cambodia"
+    ],
+    "answer": 0,
+    "areas": [
+     207600,
+     181035
+    ],
+    "say_q": "And these two?",
+    "say_a": "Belarus, fifteen percent bigger!"
+   },
+   {
+    "show": [
+     "gq",
+     "rw"
+    ],
+    "options": [
+     "Equatorial Guinea",
+     "Rwanda"
+    ],
+    "answer": 0,
+    "areas": [
+     28051,
+     26338
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Equatorial Guinea, seven percent bigger!"
+   }
+  ],
+  "title": "Is Equatorial Guinea bigger than Rwanda?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 169,
+  "questions": [
+   {
+    "show": [
+     "ar"
+    ],
+    "options": [
+     "Bolivia",
+     "Canada",
+     "Trinidad and Tobago",
+     "Argentina"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Argentina!"
+   },
+   {
+    "show": [
+     "il"
+    ],
+    "options": [
+     "Timor-Leste",
+     "Israel",
+     "Azerbaijan",
+     "Syria"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Israel!"
+   },
+   {
+    "show": [
+     "nz"
+    ],
+    "options": [
+     "Tuvalu",
+     "Micronesia",
+     "Marshall Islands",
+     "New Zealand"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's New Zealand!"
+   }
+  ],
+  "title": "Is this the flag of New Zealand or Micronesia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 170,
+  "questions": [
+   {
+    "show": [
+     "fr"
+    ],
+    "country": "France",
+    "options": [
+     "Reykjavik",
+     "Paris",
+     "Valletta",
+     "Bratislava"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of France?",
+    "say_a": "Paris!"
+   },
+   {
+    "show": [
+     "bf"
+    ],
+    "country": "Burkina Faso",
+    "options": [
+     "Kigali",
+     "Ouagadougou",
+     "N'Djamena",
+     "Harare"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Burkina Faso?",
+    "say_a": "Ouagadougou!"
+   },
+   {
+    "show": [
+     "pa"
+    ],
+    "country": "Panama",
+    "options": [
+     "Tegucigalpa",
+     "Nassau",
+     "Panama City",
+     "Belmopan"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Panama?",
+    "say_a": "Panama City!"
+   }
+  ],
+  "title": "Do you know the capital of Panama?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 171,
+  "questions": [
+   {
+    "show": [
+     "ve",
+     "my"
+    ],
+    "options": [
+     "Venezuela",
+     "Malaysia"
+    ],
+    "answer": 0,
+    "areas": [
+     916445,
+     330803
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Venezuela, about three times bigger!"
+   },
+   {
+    "show": [
+     "gt",
+     "hu"
+    ],
+    "options": [
+     "Guatemala",
+     "Hungary"
+    ],
+    "answer": 0,
+    "areas": [
+     108889,
+     93028
+    ],
+    "say_q": "And these two?",
+    "say_a": "Guatemala, seventeen percent bigger!"
+   },
+   {
+    "show": [
+     "jm",
+     "vu"
+    ],
+    "options": [
+     "Jamaica",
+     "Vanuatu"
+    ],
+    "answer": 1,
+    "areas": [
+     10991,
+     12189
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Vanuatu, eleven percent bigger!"
+   }
+  ],
+  "title": "Jamaica or Vanuatu: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 172,
+  "questions": [
+   {
+    "show": [
+     "mz"
+    ],
+    "options": [
+     "Gambia",
+     "Mozambique",
+     "South Africa",
+     "Ivory Coast"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Mozambique!"
+   },
+   {
+    "show": [
+     "do"
+    ],
+    "options": [
+     "Dominican Republic",
+     "Peru",
+     "Bahamas",
+     "Barbados"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's the Dominican Republic!"
+   },
+   {
+    "show": [
+     "mn"
+    ],
+    "options": [
+     "Mongolia",
+     "Thailand",
+     "Tajikistan",
+     "Bahrain"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Mongolia!"
+   }
+  ],
+  "title": "Mozambique or Ivory Coast? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 173,
+  "questions": [
+   {
+    "show": [
+     "ng"
+    ],
+    "country": "Nigeria",
+    "options": [
+     "Addis Ababa",
+     "Victoria",
+     "Abuja",
+     "Lomé"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Nigeria?",
+    "say_a": "Abuja!"
+   },
+   {
+    "show": [
+     "ht"
+    ],
+    "country": "Haiti",
+    "options": [
+     "Montevideo",
+     "Quito",
+     "Buenos Aires",
+     "Port-au-Prince"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Haiti?",
+    "say_a": "Port-au-Prince!"
+   },
+   {
+    "show": [
+     "am"
+    ],
+    "country": "Armenia",
+    "options": [
+     "Bishkek",
+     "Kabul",
+     "Yerevan",
+     "Doha"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Armenia?",
+    "say_a": "Yerevan!"
+   }
+  ],
+  "title": "Capitals of Nigeria, Haiti and Armenia: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 174,
+  "questions": [
+   {
+    "show": [
+     "ir",
+     "cd"
+    ],
+    "options": [
+     "Iran",
+     "DR Congo"
+    ],
+    "answer": 1,
+    "areas": [
+     1648195,
+     2344858
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "The DR Congo, forty-two percent bigger!"
+   },
+   {
+    "show": [
+     "ci",
+     "se"
+    ],
+    "options": [
+     "Ivory Coast",
+     "Sweden"
+    ],
+    "answer": 1,
+    "areas": [
+     322463,
+     450295
+    ],
+    "say_q": "And these two?",
+    "say_a": "Sweden, forty percent bigger!"
+   },
+   {
+    "show": [
+     "ye",
+     "cf"
+    ],
+    "options": [
+     "Yemen",
+     "Central African Republic"
+    ],
+    "answer": 1,
+    "areas": [
+     527968,
+     622984
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "The Central African Republic, eighteen percent bigger!"
+   }
+  ],
+  "title": "Yemen vs the Central African Republic: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 175,
+  "questions": [
+   {
+    "show": [
+     "gh"
+    ],
+    "options": [
+     "Ghana",
+     "Eswatini",
+     "Senegal",
+     "Lesotho"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Ghana!"
+   },
+   {
+    "show": [
+     "kg"
+    ],
+    "options": [
+     "Bhutan",
+     "Myanmar",
+     "Uzbekistan",
+     "Kyrgyzstan"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's Kyrgyzstan!"
+   },
+   {
+    "show": [
+     "fm"
+    ],
+    "options": [
+     "Vanuatu",
+     "Palau",
+     "Micronesia",
+     "Solomon Islands"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Micronesia!"
+   }
+  ],
+  "title": "Can you tell the Bhutan and Kyrgyzstan flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 176,
+  "questions": [
+   {
+    "show": [
+     "ao"
+    ],
+    "country": "Angola",
+    "options": [
+     "Nouakchott",
+     "Dakar",
+     "Luanda",
+     "Banjul"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Angola?",
+    "say_a": "Luanda!"
+   },
+   {
+    "show": [
+     "nl"
+    ],
+    "country": "Netherlands",
+    "options": [
+     "Dublin",
+     "Amsterdam",
+     "Helsinki",
+     "Budapest"
+    ],
+    "answer": 1,
+    "say_q": "The capital of the Netherlands?",
+    "say_a": "Amsterdam!"
+   },
+   {
+    "show": [
+     "cr"
+    ],
+    "country": "Costa Rica",
+    "options": [
+     "Asunción",
+     "Port of Spain",
+     "San José",
+     "Havana"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Costa Rica?",
+    "say_a": "San José!"
+   }
+  ],
+  "title": "Most people miss the capital of Costa Rica"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 177,
+  "questions": [
+   {
+    "show": [
+     "iq",
+     "sy"
+    ],
+    "options": [
+     "Iraq",
+     "Syria"
+    ],
+    "answer": 0,
+    "areas": [
+     438317,
+     185180
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Iraq, about two times bigger!"
+   },
+   {
+    "show": [
+     "co",
+     "tz"
+    ],
+    "options": [
+     "Colombia",
+     "Tanzania"
+    ],
+    "answer": 0,
+    "areas": [
+     1141748,
+     945087
+    ],
+    "say_q": "And these two?",
+    "say_a": "Colombia, twenty-one percent bigger!"
+   },
+   {
+    "show": [
+     "ba",
+     "dk"
+    ],
+    "options": [
+     "Bosnia and Herzegovina",
+     "Denmark"
+    ],
+    "answer": 0,
+    "areas": [
+     51209,
+     43094
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Bosnia and Herzegovina, nineteen percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Bosnia and Herzegovina or Denmark?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 178,
+  "questions": [
+   {
+    "show": [
+     "id"
+    ],
+    "options": [
+     "Thailand",
+     "Indonesia",
+     "Mongolia",
+     "Tajikistan"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Indonesia!"
+   },
+   {
+    "show": [
+     "tj"
+    ],
+    "options": [
+     "Tajikistan",
+     "Nepal",
+     "Iraq",
+     "Yemen"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Tajikistan!"
+   },
+   {
+    "show": [
+     "cy"
+    ],
+    "options": [
+     "Romania",
+     "Cyprus",
+     "Poland",
+     "Norway"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Cyprus!"
+   }
+  ],
+  "title": "Cyprus or Norway? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 179,
+  "questions": [
+   {
+    "show": [
+     "ru"
+    ],
+    "country": "Russia",
+    "options": [
+     "Copenhagen",
+     "Moscow",
+     "Amsterdam",
+     "Kyiv"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Russia?",
+    "say_a": "Moscow!"
+   },
+   {
+    "show": [
+     "sl"
+    ],
+    "country": "Sierra Leone",
+    "options": [
+     "Bamako",
+     "Freetown",
+     "Abuja",
+     "Accra"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Sierra Leone?",
+    "say_a": "Freetown!"
+   },
+   {
+    "show": [
+     "lb"
+    ],
+    "country": "Lebanon",
+    "options": [
+     "Riyadh",
+     "Abu Dhabi",
+     "Beirut",
+     "Phnom Penh"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Lebanon?",
+    "say_a": "Beirut!"
+   }
+  ],
+  "title": "Name the capital of Sierra Leone in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 180,
+  "questions": [
+   {
+    "show": [
+     "sa",
+     "in"
+    ],
+    "options": [
+     "Saudi Arabia",
+     "India"
+    ],
+    "answer": 1,
+    "areas": [
+     2149690,
+     3287590
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "India, fifty-three percent bigger!"
+   },
+   {
+    "show": [
+     "it",
+     "ug"
+    ],
+    "options": [
+     "Italy",
+     "Uganda"
+    ],
+    "answer": 0,
+    "areas": [
+     301336,
+     241550
+    ],
+    "say_q": "And these two?",
+    "say_a": "Italy, twenty-five percent bigger!"
+   },
+   {
+    "show": [
+     "tn",
+     "np"
+    ],
+    "options": [
+     "Tunisia",
+     "Nepal"
+    ],
+    "answer": 0,
+    "areas": [
+     163610,
+     147181
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Tunisia, eleven percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Tunisia or Nepal?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 181,
+  "questions": [
+   {
+    "show": [
+     "mm"
+    ],
+    "options": [
+     "Lebanon",
+     "Iraq",
+     "Myanmar",
+     "Jordan"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Myanmar!"
+   },
+   {
+    "show": [
+     "ch"
+    ],
+    "options": [
+     "Moldova",
+     "Portugal",
+     "Denmark",
+     "Switzerland"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's Switzerland!"
+   },
+   {
+    "show": [
+     "fi"
+    ],
+    "options": [
+     "Sweden",
+     "Montenegro",
+     "Croatia",
+     "Finland"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Finland!"
+   }
+  ],
+  "title": "Jordan or Myanmar? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 182,
+  "questions": [
+   {
+    "show": [
+     "vn"
+    ],
+    "country": "Vietnam",
+    "options": [
+     "Kathmandu",
+     "Islamabad",
+     "Hanoi",
+     "Baku"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Vietnam?",
+    "say_a": "Hanoi!"
+   },
+   {
+    "show": [
+     "tg"
+    ],
+    "country": "Togo",
+    "options": [
+     "Algiers",
+     "Abuja",
+     "Asmara",
+     "Lomé"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Togo?",
+    "say_a": "Lomé!"
+   },
+   {
+    "show": [
+     "lt"
+    ],
+    "country": "Lithuania",
+    "options": [
+     "Budapest",
+     "Stockholm",
+     "Skopje",
+     "Vilnius"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Lithuania?",
+    "say_a": "Vilnius!"
+   }
+  ],
+  "title": "What's the capital of Lithuania?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 183,
+  "questions": [
+   {
+    "show": [
+     "ae",
+     "la"
+    ],
+    "options": [
+     "United Arab Emirates",
+     "Laos"
+    ],
+    "answer": 1,
+    "areas": [
+     83600,
+     236800
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Laos, about three times bigger!"
+   },
+   {
+    "show": [
+     "jo",
+     "cz"
+    ],
+    "options": [
+     "Jordan",
+     "Czechia"
+    ],
+    "answer": 0,
+    "areas": [
+     89342,
+     78865
+    ],
+    "say_q": "And these two?",
+    "say_a": "Jordan, thirteen percent bigger!"
+   },
+   {
+    "show": [
+     "bt",
+     "gw"
+    ],
+    "options": [
+     "Bhutan",
+     "Guinea-Bissau"
+    ],
+    "answer": 0,
+    "areas": [
+     38394,
+     36125
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Bhutan, six percent bigger!"
+   }
+  ],
+  "title": "Is Bhutan bigger than Guinea-Bissau?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 184,
+  "questions": [
+   {
+    "show": [
+     "kr"
+    ],
+    "options": [
+     "Syria",
+     "Pakistan",
+     "Singapore",
+     "South Korea"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's South Korea!"
+   },
+   {
+    "show": [
+     "hn"
+    ],
+    "options": [
+     "Honduras",
+     "Bolivia",
+     "Venezuela",
+     "Dominican Republic"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Honduras!"
+   },
+   {
+    "show": [
+     "mh"
+    ],
+    "options": [
+     "Kiribati",
+     "Nauru",
+     "Palau",
+     "Marshall Islands"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's the Marshall Islands!"
+   }
+  ],
+  "title": "Is this the flag of the Dominican Republic or Honduras?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 185,
+  "questions": [
+   {
+    "show": [
+     "et"
+    ],
+    "country": "Ethiopia",
+    "options": [
+     "Bangui",
+     "Lusaka",
+     "Addis Ababa",
+     "Dodoma"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Ethiopia?",
+    "say_a": "Addis Ababa!"
+   },
+   {
+    "show": [
+     "pg"
+    ],
+    "country": "Papua New Guinea",
+    "options": [
+     "Nuku'alofa",
+     "Honiara",
+     "Port Moresby",
+     "Apia"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Papua New Guinea?",
+    "say_a": "Port Moresby!"
+   },
+   {
+    "show": [
+     "bh"
+    ],
+    "country": "Bahrain",
+    "options": [
+     "Bandar Seri Begawan",
+     "Baghdad",
+     "Malé",
+     "Manama"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Bahrain?",
+    "say_a": "Manama!"
+   }
+  ],
+  "title": "Do you know the capital of Bahrain?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 186,
+  "questions": [
+   {
+    "show": [
+     "ua",
+     "td"
+    ],
+    "options": [
+     "Ukraine",
+     "Chad"
+    ],
+    "answer": 1,
+    "areas": [
+     603500,
+     1284000
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Chad, about two times bigger!"
+   },
+   {
+    "show": [
+     "so",
+     "zm"
+    ],
+    "options": [
+     "Somalia",
+     "Zambia"
+    ],
+    "answer": 1,
+    "areas": [
+     637657,
+     752612
+    ],
+    "say_q": "And these two?",
+    "say_a": "Zambia, eighteen percent bigger!"
+   },
+   {
+    "show": [
+     "ec",
+     "no"
+    ],
+    "options": [
+     "Ecuador",
+     "Norway"
+    ],
+    "answer": 1,
+    "areas": [
+     276841,
+     323802
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Norway, seventeen percent bigger!"
+   }
+  ],
+  "title": "Ecuador or Norway: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 187,
+  "questions": [
+   {
+    "show": [
+     "tr"
+    ],
+    "options": [
+     "China",
+     "Timor-Leste",
+     "Maldives",
+     "Türkiye"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Türkiye!"
+   },
+   {
+    "show": [
+     "bi"
+    ],
+    "options": [
+     "Comoros",
+     "Algeria",
+     "Central African Republic",
+     "Burundi"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's Burundi!"
+   },
+   {
+    "show": [
+     "jm"
+    ],
+    "options": [
+     "Bahamas",
+     "Dominica",
+     "Haiti",
+     "Jamaica"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Jamaica!"
+   }
+  ],
+  "title": "Haiti or Jamaica? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 188,
+  "questions": [
+   {
+    "show": [
+     "jp"
+    ],
+    "country": "Japan",
+    "options": [
+     "Jakarta",
+     "Dushanbe",
+     "Tokyo",
+     "New Delhi"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Japan?",
+    "say_a": "Tokyo!"
+   },
+   {
+    "show": [
+     "cl"
+    ],
+    "country": "Chile",
+    "options": [
+     "Santiago",
+     "Panama City",
+     "Managua",
+     "Basseterre"
+    ],
+    "answer": 0,
+    "say_q": "The capital of Chile?",
+    "say_a": "Santiago!"
+   },
+   {
+    "show": [
+     "me"
+    ],
+    "country": "Montenegro",
+    "options": [
+     "Podgorica",
+     "Zagreb",
+     "Sarajevo",
+     "Lisbon"
+    ],
+    "answer": 0,
+    "say_q": "Last one. The capital of Montenegro?",
+    "say_a": "Podgorica!"
+   }
+  ],
+  "title": "Capitals of Japan, Chile and Montenegro: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 189,
+  "questions": [
+   {
+    "show": [
+     "ph",
+     "es"
+    ],
+    "options": [
+     "Philippines",
+     "Spain"
+    ],
+    "answer": 1,
+    "areas": [
+     342353,
+     505992
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Spain, forty-eight percent bigger!"
+   },
+   {
+    "show": [
+     "pl",
+     "gb"
+    ],
+    "options": [
+     "Poland",
+     "United Kingdom"
+    ],
+    "answer": 0,
+    "areas": [
+     312679,
+     242900
+    ],
+    "say_q": "And these two?",
+    "say_a": "Poland, twenty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "sv",
+     "bz"
+    ],
+    "options": [
+     "El Salvador",
+     "Belize"
+    ],
+    "answer": 1,
+    "areas": [
+     21041,
+     22966
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Belize, nine percent bigger!"
+   }
+  ],
+  "title": "El Salvador vs Belize: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 190,
+  "questions": [
+   {
+    "show": [
+     "th"
+    ],
+    "options": [
+     "Thailand",
+     "Kuwait",
+     "Laos",
+     "Oman"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Thailand!"
+   },
+   {
+    "show": [
+     "cg"
+    ],
+    "options": [
+     "Botswana",
+     "Guinea",
+     "Madagascar",
+     "Congo"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's the Congo!"
+   },
+   {
+    "show": [
+     "dm"
+    ],
+    "options": [
+     "Jamaica",
+     "Bahamas",
+     "Uruguay",
+     "Dominica"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Dominica!"
+   }
+  ],
+  "title": "Can you tell the Thailand and Laos flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 191,
+  "questions": [
+   {
+    "show": [
+     "mg"
+    ],
+    "country": "Madagascar",
+    "options": [
+     "Ouagadougou",
+     "Antananarivo",
+     "Maputo",
+     "Niamey"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Madagascar?",
+    "say_a": "Antananarivo!"
+   },
+   {
+    "show": [
+     "mw"
+    ],
+    "country": "Malawi",
+    "options": [
+     "Algiers",
+     "Lomé",
+     "Lilongwe",
+     "Nairobi"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Malawi?",
+    "say_a": "Lilongwe!"
+   },
+   {
+    "show": [
+     "sc"
+    ],
+    "country": "Seychelles",
+    "options": [
+     "Juba",
+     "Banjul",
+     "Victoria",
+     "Rabat"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of the Seychelles?",
+    "say_a": "Victoria!"
+   }
+  ],
+  "title": "Most people miss the capital of the Seychelles"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 192,
+  "questions": [
+   {
+    "show": [
+     "se",
+     "bf"
+    ],
+    "options": [
+     "Sweden",
+     "Burkina Faso"
+    ],
+    "answer": 0,
+    "areas": [
+     450295,
+     272967
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Sweden, sixty-five percent bigger!"
+   },
+   {
+    "show": [
+     "hu",
+     "kp"
+    ],
+    "options": [
+     "Hungary",
+     "North Korea"
+    ],
+    "answer": 1,
+    "areas": [
+     93028,
+     120538
+    ],
+    "say_q": "And these two?",
+    "say_a": "North Korea, thirty percent bigger!"
+   },
+   {
+    "show": [
+     "kg",
+     "kh"
+    ],
+    "options": [
+     "Kyrgyzstan",
+     "Cambodia"
+    ],
+    "answer": 0,
+    "areas": [
+     199951,
+     181035
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Kyrgyzstan, ten percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Kyrgyzstan or Cambodia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 193,
+  "questions": [
+   {
+    "show": [
+     "mx"
+    ],
+    "options": [
+     "Bolivia",
+     "Nicaragua",
+     "Suriname",
+     "Mexico"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Mexico!"
+   },
+   {
+    "show": [
+     "ml"
+    ],
+    "options": [
+     "Mali",
+     "Libya",
+     "Comoros",
+     "Burundi"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's Mali!"
+   },
+   {
+    "show": [
+     "bn"
+    ],
+    "options": [
+     "United Arab Emirates",
+     "Brunei",
+     "Mongolia",
+     "Malaysia"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Brunei!"
+   }
+  ],
+  "title": "Libya or Mali? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 194,
+  "questions": [
+   {
+    "show": [
+     "sd"
+    ],
+    "country": "Sudan",
+    "options": [
+     "Khartoum",
+     "Ouagadougou",
+     "Juba",
+     "Rabat"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Sudan?",
+    "say_a": "Khartoum!"
+   },
+   {
+    "show": [
+     "py"
+    ],
+    "country": "Paraguay",
+    "options": [
+     "Washington D.C.",
+     "Kingston",
+     "Lima",
+     "Asunción"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Paraguay?",
+    "say_a": "Asunción!"
+   },
+   {
+    "show": [
+     "mt"
+    ],
+    "country": "Malta",
+    "options": [
+     "Nicosia",
+     "Valletta",
+     "Copenhagen",
+     "Berlin"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Malta?",
+    "say_a": "Valletta!"
+   }
+  ],
+  "title": "Name the capital of Paraguay in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 195,
+  "questions": [
+   {
+    "show": [
+     "bg",
+     "lk"
+    ],
+    "options": [
+     "Bulgaria",
+     "Sri Lanka"
+    ],
+    "answer": 0,
+    "areas": [
+     110879,
+     65610
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Bulgaria, sixty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "my",
+     "ro"
+    ],
+    "options": [
+     "Malaysia",
+     "Romania"
+    ],
+    "answer": 0,
+    "areas": [
+     330803,
+     238391
+    ],
+    "say_q": "And these two?",
+    "say_a": "Malaysia, thirty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "ws",
+     "lu"
+    ],
+    "options": [
+     "Samoa",
+     "Luxembourg"
+    ],
+    "answer": 0,
+    "areas": [
+     2842,
+     2586
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Samoa, ten percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Samoa or Luxembourg?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 196,
+  "questions": [
+   {
+    "show": [
+     "ci"
+    ],
+    "options": [
+     "Zimbabwe",
+     "Tunisia",
+     "Gambia",
+     "Ivory Coast"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Ivory Coast!"
+   },
+   {
+    "show": [
+     "rs"
+    ],
+    "options": [
+     "Germany",
+     "Serbia",
+     "Belgium",
+     "France"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Serbia!"
+   },
+   {
+    "show": [
+     "sk"
+    ],
+    "options": [
+     "Netherlands",
+     "Czechia",
+     "Slovakia",
+     "Bulgaria"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Slovakia!"
+   }
+  ],
+  "title": "Slovakia or the Netherlands? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 197,
+  "questions": [
+   {
+    "show": [
+     "it"
+    ],
+    "country": "Italy",
+    "options": [
+     "Tirana",
+     "Rome",
+     "Paris",
+     "Nicosia"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Italy?",
+    "say_a": "Rome!"
+   },
+   {
+    "show": [
+     "sl"
+    ],
+    "country": "Sierra Leone",
+    "options": [
+     "Libreville",
+     "Dodoma",
+     "Freetown",
+     "Ouagadougou"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Sierra Leone?",
+    "say_a": "Freetown!"
+   },
+   {
+    "show": [
+     "lv"
+    ],
+    "country": "Latvia",
+    "options": [
+     "Chișinău",
+     "Bucharest",
+     "Podgorica",
+     "Riga"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Latvia?",
+    "say_a": "Riga!"
+   }
+  ],
+  "title": "What's the capital of Sierra Leone?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 198,
+  "questions": [
+   {
+    "show": [
+     "cm",
+     "gn"
+    ],
+    "options": [
+     "Cameroon",
+     "Guinea"
+    ],
+    "answer": 0,
+    "areas": [
+     475442,
+     245857
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Cameroon, ninety-three percent bigger!"
+   },
+   {
+    "show": [
+     "iq",
+     "de"
+    ],
+    "options": [
+     "Iraq",
+     "Germany"
+    ],
+    "answer": 0,
+    "areas": [
+     438317,
+     357114
+    ],
+    "say_q": "And these two?",
+    "say_a": "Iraq, twenty-three percent bigger!"
+   },
+   {
+    "show": [
+     "pw",
+     "bb"
+    ],
+    "options": [
+     "Palau",
+     "Barbados"
+    ],
+    "answer": 0,
+    "areas": [
+     459,
+     430
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Palau, seven percent bigger!"
+   }
+  ],
+  "title": "Is Palau bigger than Barbados?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 199,
+  "questions": [
+   {
+    "show": [
+     "ca"
+    ],
+    "options": [
+     "Antigua and Barbuda",
+     "Peru",
+     "Bolivia",
+     "Canada"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Canada!"
+   },
+   {
+    "show": [
+     "ae"
+    ],
+    "options": [
+     "United Arab Emirates",
+     "Syria",
+     "Uzbekistan",
+     "Türkiye"
+    ],
+    "answer": 0,
+    "say_q": "Second flag.",
+    "say_a": "It's the United Arab Emirates!"
+   },
+   {
+    "show": [
+     "gw"
+    ],
+    "options": [
+     "Eritrea",
+     "Libya",
+     "Mozambique",
+     "Guinea-Bissau"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Guinea-Bissau!"
+   }
+  ],
+  "title": "Is this the flag of Canada or Peru?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 200,
+  "questions": [
+   {
+    "show": [
+     "pe"
+    ],
+    "country": "Peru",
+    "options": [
+     "Managua",
+     "Quito",
+     "Castries",
+     "Lima"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Peru?",
+    "say_a": "Lima!"
+   },
+   {
+    "show": [
+     "rw"
+    ],
+    "country": "Rwanda",
+    "options": [
+     "Nouakchott",
+     "Dodoma",
+     "Kigali",
+     "Port Louis"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Rwanda?",
+    "say_a": "Kigali!"
+   },
+   {
+    "show": [
+     "am"
+    ],
+    "country": "Armenia",
+    "options": [
+     "Muscat",
+     "Manila",
+     "Tbilisi",
+     "Yerevan"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Armenia?",
+    "say_a": "Yerevan!"
+   }
+  ],
+  "title": "Do you know the capital of Armenia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 201,
+  "questions": [
+   {
+    "show": [
+     "il",
+     "nl"
+    ],
+    "options": [
+     "Israel",
+     "Netherlands"
+    ],
+    "answer": 1,
+    "areas": [
+     20770,
+     41850
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "The Netherlands, about two times bigger!"
+   },
+   {
+    "show": [
+     "uz",
+     "zw"
+    ],
+    "options": [
+     "Uzbekistan",
+     "Zimbabwe"
+    ],
+    "answer": 0,
+    "areas": [
+     447400,
+     390757
+    ],
+    "say_q": "And these two?",
+    "say_a": "Uzbekistan, fourteen percent bigger!"
+   },
+   {
+    "show": [
+     "ye",
+     "bw"
+    ],
+    "options": [
+     "Yemen",
+     "Botswana"
+    ],
+    "answer": 1,
+    "areas": [
+     527968,
+     582000
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Botswana, ten percent bigger!"
+   }
+  ],
+  "title": "Yemen or Botswana: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 202,
+  "questions": [
+   {
+    "show": [
+     "ar"
+    ],
+    "options": [
+     "Suriname",
+     "Peru",
+     "Argentina",
+     "Mexico"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Argentina!"
+   },
+   {
+    "show": [
+     "ec"
+    ],
+    "options": [
+     "El Salvador",
+     "Ecuador",
+     "Bahamas",
+     "Saint Lucia"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Ecuador!"
+   },
+   {
+    "show": [
+     "nr"
+    ],
+    "options": [
+     "Fiji",
+     "Samoa",
+     "Nauru",
+     "Palau"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Nauru!"
+   }
+  ],
+  "title": "The Bahamas or Ecuador? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 203,
+  "questions": [
+   {
+    "show": [
+     "ng"
+    ],
+    "country": "Nigeria",
+    "options": [
+     "Abuja",
+     "Bamako",
+     "Lusaka",
+     "Asmara"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Nigeria?",
+    "say_a": "Abuja!"
+   },
+   {
+    "show": [
+     "ve"
+    ],
+    "country": "Venezuela",
+    "options": [
+     "Lima",
+     "Caracas",
+     "Asunción",
+     "Managua"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Venezuela?",
+    "say_a": "Caracas!"
+   },
+   {
+    "show": [
+     "tl"
+    ],
+    "country": "Timor-Leste",
+    "options": [
+     "Tashkent",
+     "Dili",
+     "Beirut",
+     "Vientiane"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Timor-Leste?",
+    "say_a": "Dili!"
+   }
+  ],
+  "title": "Capitals of Nigeria, Venezuela and Timor-Leste: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 204,
+  "questions": [
+   {
+    "show": [
+     "ug",
+     "ma"
+    ],
+    "options": [
+     "Uganda",
+     "Morocco"
+    ],
+    "answer": 1,
+    "areas": [
+     241550,
+     446550
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Morocco, eighty-five percent bigger!"
+   },
+   {
+    "show": [
+     "sn",
+     "np"
+    ],
+    "options": [
+     "Senegal",
+     "Nepal"
+    ],
+    "answer": 0,
+    "areas": [
+     196722,
+     147181
+    ],
+    "say_q": "And these two?",
+    "say_a": "Senegal, thirty-four percent bigger!"
+   },
+   {
+    "show": [
+     "bd",
+     "sr"
+    ],
+    "options": [
+     "Bangladesh",
+     "Suriname"
+    ],
+    "answer": 1,
+    "areas": [
+     147570,
+     163820
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Suriname, eleven percent bigger!"
+   }
+  ],
+  "title": "Bangladesh vs Suriname: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 205,
+  "questions": [
+   {
+    "show": [
+     "in"
+    ],
+    "options": [
+     "India",
+     "Nepal",
+     "Thailand",
+     "Bahrain"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's India!"
+   },
+   {
+    "show": [
+     "ch"
+    ],
+    "options": [
+     "Belgium",
+     "Montenegro",
+     "Switzerland",
+     "Denmark"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Switzerland!"
+   },
+   {
+    "show": [
+     "fj"
+    ],
+    "options": [
+     "Fiji",
+     "Palau",
+     "Australia",
+     "Vanuatu"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Fiji!"
+   }
+  ],
+  "title": "Can you tell the Palau and Fiji flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 206,
+  "questions": [
+   {
+    "show": [
+     "us"
+    ],
+    "country": "United States",
+    "options": [
+     "San Salvador",
+     "Belmopan",
+     "Basseterre",
+     "Washington D.C."
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of the United States?",
+    "say_a": "Washington D.C.!"
+   },
+   {
+    "show": [
+     "at"
+    ],
+    "country": "Austria",
+    "options": [
+     "Valletta",
+     "Vilnius",
+     "Tirana",
+     "Vienna"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Austria?",
+    "say_a": "Vienna!"
+   },
+   {
+    "show": [
+     "ki"
+    ],
+    "country": "Kiribati",
+    "options": [
+     "Canberra",
+     "Ngerulmud",
+     "South Tarawa",
+     "Funafuti"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Kiribati?",
+    "say_a": "South Tarawa!"
+   }
+  ],
+  "title": "Most people miss the capital of Kiribati"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 207,
+  "questions": [
+   {
+    "show": [
+     "mz",
+     "th"
+    ],
+    "options": [
+     "Mozambique",
+     "Thailand"
+    ],
+    "answer": 0,
+    "areas": [
+     801590,
+     513120
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Mozambique, fifty-six percent bigger!"
+   },
+   {
+    "show": [
+     "pt",
+     "cu"
+    ],
+    "options": [
+     "Portugal",
+     "Cuba"
+    ],
+    "answer": 1,
+    "areas": [
+     92090,
+     109884
+    ],
+    "say_q": "And these two?",
+    "say_a": "Cuba, nineteen percent bigger!"
+   },
+   {
+    "show": [
+     "fm",
+     "to"
+    ],
+    "options": [
+     "Micronesia",
+     "Tonga"
+    ],
+    "answer": 1,
+    "areas": [
+     702,
+     747
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Tonga, six percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Micronesia or Tonga?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 208,
+  "questions": [
+   {
+    "show": [
+     "co"
+    ],
+    "options": [
+     "Uruguay",
+     "Colombia",
+     "Panama",
+     "El Salvador"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Colombia!"
+   },
+   {
+    "show": [
+     "tm"
+    ],
+    "options": [
+     "Kazakhstan",
+     "Oman",
+     "Tajikistan",
+     "Turkmenistan"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's Turkmenistan!"
+   },
+   {
+    "show": [
+     "lr"
+    ],
+    "options": [
+     "Sudan",
+     "Liberia",
+     "Cameroon",
+     "Mozambique"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Liberia!"
+   }
+  ],
+  "title": "Uruguay or Colombia? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 209,
+  "questions": [
+   {
+    "show": [
+     "tz"
+    ],
+    "country": "Tanzania",
+    "options": [
+     "Dodoma",
+     "Victoria",
+     "Brazzaville",
+     "Mogadishu"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Tanzania?",
+    "say_a": "Dodoma!"
+   },
+   {
+    "show": [
+     "tn"
+    ],
+    "country": "Tunisia",
+    "options": [
+     "Khartoum",
+     "Kinshasa",
+     "Tunis",
+     "Bamako"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Tunisia?",
+    "say_a": "Tunis!"
+   },
+   {
+    "show": [
+     "lb"
+    ],
+    "country": "Lebanon",
+    "options": [
+     "Bangkok",
+     "Ulaanbaatar",
+     "Beirut",
+     "Pyongyang"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Lebanon?",
+    "say_a": "Beirut!"
+   }
+  ],
+  "title": "Name the capital of Tunisia in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 210,
+  "questions": [
+   {
+    "show": [
+     "az",
+     "tj"
+    ],
+    "options": [
+     "Azerbaijan",
+     "Tajikistan"
+    ],
+    "answer": 1,
+    "areas": [
+     86600,
+     143100
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Tajikistan, sixty-five percent bigger!"
+   },
+   {
+    "show": [
+     "gb",
+     "vn"
+    ],
+    "options": [
+     "United Kingdom",
+     "Vietnam"
+    ],
+    "answer": 1,
+    "areas": [
+     242900,
+     331212
+    ],
+    "say_q": "And these two?",
+    "say_a": "Vietnam, thirty-six percent bigger!"
+   },
+   {
+    "show": [
+     "mm",
+     "cl"
+    ],
+    "options": [
+     "Myanmar",
+     "Chile"
+    ],
+    "answer": 1,
+    "areas": [
+     676578,
+     756102
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Chile, twelve percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Myanmar or Chile?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 211,
+  "questions": [
+   {
+    "show": [
+     "ph"
+    ],
+    "options": [
+     "Turkmenistan",
+     "Oman",
+     "Philippines",
+     "Kyrgyzstan"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's the Philippines!"
+   },
+   {
+    "show": [
+     "gr"
+    ],
+    "options": [
+     "Bulgaria",
+     "Slovenia",
+     "Greece",
+     "North Macedonia"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Greece!"
+   },
+   {
+    "show": [
+     "ad"
+    ],
+    "options": [
+     "United Kingdom",
+     "Germany",
+     "Andorra",
+     "Montenegro"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Andorra!"
+   }
+  ],
+  "title": "Greece or Slovenia? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 212,
+  "questions": [
+   {
+    "show": [
+     "ao"
+    ],
+    "country": "Angola",
+    "options": [
+     "Cairo",
+     "Luanda",
+     "Rabat",
+     "Bamako"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Angola?",
+    "say_a": "Luanda!"
+   },
+   {
+    "show": [
+     "kz"
+    ],
+    "country": "Kazakhstan",
+    "options": [
+     "Dushanbe",
+     "Astana",
+     "Phnom Penh",
+     "Beijing"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Kazakhstan?",
+    "say_a": "Astana!"
+   },
+   {
+    "show": [
+     "sb"
+    ],
+    "country": "Solomon Islands",
+    "options": [
+     "Wellington",
+     "South Tarawa",
+     "Honiara",
+     "Suva"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of the Solomon Islands?",
+    "say_a": "Honiara!"
+   }
+  ],
+  "title": "What's the capital of the Solomon Islands?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 213,
+  "questions": [
+   {
+    "show": [
+     "bo",
+     "es"
+    ],
+    "options": [
+     "Bolivia",
+     "Spain"
+    ],
+    "answer": 0,
+    "areas": [
+     1098581,
+     505992
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Bolivia, about two times bigger!"
+   },
+   {
+    "show": [
+     "ir",
+     "td"
+    ],
+    "options": [
+     "Iran",
+     "Chad"
+    ],
+    "answer": 0,
+    "areas": [
+     1648195,
+     1284000
+    ],
+    "say_q": "And these two?",
+    "say_a": "Iran, twenty-eight percent bigger!"
+   },
+   {
+    "show": [
+     "bf",
+     "no"
+    ],
+    "options": [
+     "Burkina Faso",
+     "Norway"
+    ],
+    "answer": 1,
+    "areas": [
+     272967,
+     323802
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Norway, nineteen percent bigger!"
+   }
+  ],
+  "title": "Is Burkina Faso bigger than Norway?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 214,
+  "questions": [
+   {
+    "show": [
+     "it"
+    ],
+    "options": [
+     "Italy",
+     "France",
+     "Monaco",
+     "Lithuania"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Italy!"
+   },
+   {
+    "show": [
+     "zm"
+    ],
+    "options": [
+     "Tunisia",
+     "Zambia",
+     "Djibouti",
+     "Somalia"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Zambia!"
+   },
+   {
+    "show": [
+     "jm"
+    ],
+    "options": [
+     "Jamaica",
+     "Belize",
+     "Suriname",
+     "Canada"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Jamaica!"
+   }
+  ],
+  "title": "Is this the flag of Belize or Jamaica?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 215,
+  "questions": [
+   {
+    "show": [
+     "af"
+    ],
+    "country": "Afghanistan",
+    "options": [
+     "Kabul",
+     "Ulaanbaatar",
+     "Doha",
+     "Baghdad"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Afghanistan?",
+    "say_a": "Kabul!"
+   },
+   {
+    "show": [
+     "cz"
+    ],
+    "country": "Czechia",
+    "options": [
+     "Ljubljana",
+     "Sofia",
+     "Prague",
+     "Belgrade"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Czechia?",
+    "say_a": "Prague!"
+   },
+   {
+    "show": [
+     "fi"
+    ],
+    "country": "Finland",
+    "options": [
+     "Paris",
+     "Tallinn",
+     "Helsinki",
+     "Stockholm"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Finland?",
+    "say_a": "Helsinki!"
+   }
+  ],
+  "title": "Do you know the capital of Finland?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 216,
+  "questions": [
+   {
+    "show": [
+     "kh",
+     "cm"
+    ],
+    "options": [
+     "Cambodia",
+     "Cameroon"
+    ],
+    "answer": 1,
+    "areas": [
+     181035,
+     475442
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Cameroon, about three times bigger!"
+   },
+   {
+    "show": [
+     "ci",
+     "jp"
+    ],
+    "options": [
+     "Ivory Coast",
+     "Japan"
+    ],
+    "answer": 1,
+    "areas": [
+     322463,
+     377930
+    ],
+    "say_q": "And these two?",
+    "say_a": "Japan, seventeen percent bigger!"
+   },
+   {
+    "show": [
+     "fr",
+     "so"
+    ],
+    "options": [
+     "France",
+     "Somalia"
+    ],
+    "answer": 1,
+    "areas": [
+     551695,
+     637657
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Somalia, sixteen percent bigger!"
+   }
+  ],
+  "title": "France or Somalia: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 217,
+  "questions": [
+   {
+    "show": [
+     "pl"
+    ],
+    "options": [
+     "Belgium",
+     "Cyprus",
+     "Latvia",
+     "Poland"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Poland!"
+   },
+   {
+    "show": [
+     "rw"
+    ],
+    "options": [
+     "Togo",
+     "Rwanda",
+     "Mauritius",
+     "Mauritania"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Rwanda!"
+   },
+   {
+    "show": [
+     "mc"
+    ],
+    "options": [
+     "Malta",
+     "Monaco",
+     "Finland",
+     "United Kingdom"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Monaco!"
+   }
+  ],
+  "title": "Poland or Cyprus? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 218,
+  "questions": [
+   {
+    "show": [
+     "de"
+    ],
+    "country": "Germany",
+    "options": [
+     "Andorra la Vella",
+     "Amsterdam",
+     "Berlin",
+     "Bucharest"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Germany?",
+    "say_a": "Berlin!"
+   },
+   {
+    "show": [
+     "be"
+    ],
+    "country": "Belgium",
+    "options": [
+     "Oslo",
+     "Ljubljana",
+     "Tallinn",
+     "Brussels"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Belgium?",
+    "say_a": "Brussels!"
+   },
+   {
+    "show": [
+     "dm"
+    ],
+    "country": "Dominica",
+    "options": [
+     "Nassau",
+     "Roseau",
+     "Basseterre",
+     "Santo Domingo"
+    ],
+    "answer": 1,
+    "say_q": "Last one. The capital of Dominica?",
+    "say_a": "Roseau!"
+   }
+  ],
+  "title": "Capitals of Germany, Belgium and Dominica: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 219,
+  "questions": [
+   {
+    "show": [
+     "mg",
+     "zw"
+    ],
+    "options": [
+     "Madagascar",
+     "Zimbabwe"
+    ],
+    "answer": 0,
+    "areas": [
+     587041,
+     390757
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Madagascar, fifty percent bigger!"
+   },
+   {
+    "show": [
+     "do",
+     "nl"
+    ],
+    "options": [
+     "Dominican Republic",
+     "Netherlands"
+    ],
+    "answer": 0,
+    "areas": [
+     48671,
+     41850
+    ],
+    "say_q": "And these two?",
+    "say_a": "The Dominican Republic, sixteen percent bigger!"
+   },
+   {
+    "show": [
+     "sa",
+     "mx"
+    ],
+    "options": [
+     "Saudi Arabia",
+     "Mexico"
+    ],
+    "answer": 0,
+    "areas": [
+     2149690,
+     1964375
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Saudi Arabia, nine percent bigger!"
+   }
+  ],
+  "title": "Saudi Arabia vs Mexico: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 220,
+  "questions": [
+   {
+    "show": [
+     "uz"
+    ],
+    "options": [
+     "Kazakhstan",
+     "China",
+     "Mongolia",
+     "Uzbekistan"
+    ],
+    "answer": 3,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Uzbekistan!"
+   },
+   {
+    "show": [
+     "bg"
+    ],
+    "options": [
+     "Estonia",
+     "Finland",
+     "Bulgaria",
+     "Belarus"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Bulgaria!"
+   },
+   {
+    "show": [
+     "sg"
+    ],
+    "options": [
+     "Iraq",
+     "Mongolia",
+     "China",
+     "Singapore"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Singapore!"
+   }
+  ],
+  "title": "Can you tell the Finland and Bulgaria flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 221,
+  "questions": [
+   {
+    "show": [
+     "pk"
+    ],
+    "country": "Pakistan",
+    "options": [
+     "Islamabad",
+     "New Delhi",
+     "Dhaka",
+     "Malé"
+    ],
+    "answer": 0,
+    "say_q": "Name all three capitals. What's the capital of Pakistan?",
+    "say_a": "Islamabad!"
+   },
+   {
+    "show": [
+     "ly"
+    ],
+    "country": "Libya",
+    "options": [
+     "Lilongwe",
+     "Banjul",
+     "Nouakchott",
+     "Tripoli"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Libya?",
+    "say_a": "Tripoli!"
+   },
+   {
+    "show": [
+     "qa"
+    ],
+    "country": "Qatar",
+    "options": [
+     "Doha",
+     "Beijing",
+     "Jakarta",
+     "Baku"
+    ],
+    "answer": 0,
+    "say_q": "Last one. The capital of Qatar?",
+    "say_a": "Doha!"
+   }
+  ],
+  "title": "Most people miss the capital of Libya"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 222,
+  "questions": [
+   {
+    "show": [
+     "ng",
+     "cg"
+    ],
+    "options": [
+     "Nigeria",
+     "Congo"
+    ],
+    "answer": 0,
+    "areas": [
+     923768,
+     342000
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Nigeria, about three times bigger!"
+   },
+   {
+    "show": [
+     "bd",
+     "sy"
+    ],
+    "options": [
+     "Bangladesh",
+     "Syria"
+    ],
+    "answer": 1,
+    "areas": [
+     147570,
+     185180
+    ],
+    "say_q": "And these two?",
+    "say_a": "Syria, twenty-five percent bigger!"
+   },
+   {
+    "show": [
+     "lt",
+     "hr"
+    ],
+    "options": [
+     "Lithuania",
+     "Croatia"
+    ],
+    "answer": 0,
+    "areas": [
+     65300,
+     56594
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Lithuania, fifteen percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Lithuania or Croatia?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 223,
+  "questions": [
+   {
+    "show": [
+     "ca"
+    ],
+    "options": [
+     "Canada",
+     "Bolivia",
+     "Trinidad and Tobago",
+     "Ecuador"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Canada!"
+   },
+   {
+    "show": [
+     "tg"
+    ],
+    "options": [
+     "Malawi",
+     "Togo",
+     "DR Congo",
+     "Lesotho"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Togo!"
+   },
+   {
+    "show": [
+     "ee"
+    ],
+    "options": [
+     "Estonia",
+     "Iceland",
+     "Switzerland",
+     "Albania"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Estonia!"
+   }
+  ],
+  "title": "Albania or Estonia? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 224,
+  "questions": [
+   {
+    "show": [
+     "mz"
+    ],
+    "country": "Mozambique",
+    "options": [
+     "Moroni",
+     "Libreville",
+     "Maputo",
+     "Port Louis"
+    ],
+    "answer": 2,
+    "say_q": "Name all three capitals. What's the capital of Mozambique?",
+    "say_a": "Maputo!"
+   },
+   {
+    "show": [
+     "mw"
+    ],
+    "country": "Malawi",
+    "options": [
+     "Maputo",
+     "Ouagadougou",
+     "Lilongwe",
+     "Yaoundé"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Malawi?",
+    "say_a": "Lilongwe!"
+   },
+   {
+    "show": [
+     "vu"
+    ],
+    "country": "Vanuatu",
+    "options": [
+     "Apia",
+     "Suva",
+     "Port Moresby",
+     "Port Vila"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Vanuatu?",
+    "say_a": "Port Vila!"
+   }
+  ],
+  "title": "Name the capital of Malawi in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 225,
+  "questions": [
+   {
+    "show": [
+     "ch",
+     "rs"
+    ],
+    "options": [
+     "Switzerland",
+     "Serbia"
+    ],
+    "answer": 1,
+    "areas": [
+     41284,
+     88361
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Serbia, about two times bigger!"
+   },
+   {
+    "show": [
+     "ma",
+     "ss"
+    ],
+    "options": [
+     "Morocco",
+     "South Sudan"
+    ],
+    "answer": 1,
+    "areas": [
+     446550,
+     619745
+    ],
+    "say_q": "And these two?",
+    "say_a": "South Sudan, thirty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "ga",
+     "gh"
+    ],
+    "options": [
+     "Gabon",
+     "Ghana"
+    ],
+    "answer": 0,
+    "areas": [
+     267668,
+     238533
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Gabon, twelve percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Gabon or Ghana?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 226,
+  "questions": [
+   {
+    "show": [
+     "sd"
+    ],
+    "options": [
+     "Congo",
+     "Sudan",
+     "Sierra Leone",
+     "Eritrea"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Sudan!"
+   },
+   {
+    "show": [
+     "gn"
+    ],
+    "options": [
+     "Somalia",
+     "Guinea",
+     "Chad",
+     "Madagascar"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Guinea!"
+   },
+   {
+    "show": [
+     "sz"
+    ],
+    "options": [
+     "Lesotho",
+     "Cape Verde",
+     "Eswatini",
+     "Central African Republic"
+    ],
+    "answer": 2,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Eswatini!"
+   }
+  ],
+  "title": "Sudan or Sierra Leone? Guess the flag"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 227,
+  "questions": [
+   {
+    "show": [
+     "dz"
+    ],
+    "country": "Algeria",
+    "options": [
+     "Maseru",
+     "Mogadishu",
+     "Praia",
+     "Algiers"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Algeria?",
+    "say_a": "Algiers!"
+   },
+   {
+    "show": [
+     "ro"
+    ],
+    "country": "Romania",
+    "options": [
+     "Moscow",
+     "Paris",
+     "Tallinn",
+     "Bucharest"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Romania?",
+    "say_a": "Bucharest!"
+   },
+   {
+    "show": [
+     "bt"
+    ],
+    "country": "Bhutan",
+    "options": [
+     "Kuwait City",
+     "Dushanbe",
+     "Ankara",
+     "Thimphu"
+    ],
+    "answer": 3,
+    "say_q": "Last one. The capital of Bhutan?",
+    "say_a": "Thimphu!"
+   }
+  ],
+  "title": "What's the capital of Bhutan?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 228,
+  "questions": [
+   {
+    "show": [
+     "cd",
+     "ml"
+    ],
+    "options": [
+     "DR Congo",
+     "Mali"
+    ],
+    "answer": 0,
+    "areas": [
+     2344858,
+     1240192
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "The DR Congo, eighty-nine percent bigger!"
+   },
+   {
+    "show": [
+     "hn",
+     "az"
+    ],
+    "options": [
+     "Honduras",
+     "Azerbaijan"
+    ],
+    "answer": 0,
+    "areas": [
+     112492,
+     86600
+    ],
+    "say_q": "And these two?",
+    "say_a": "Honduras, thirty percent bigger!"
+   },
+   {
+    "show": [
+     "lk",
+     "pa"
+    ],
+    "options": [
+     "Sri Lanka",
+     "Panama"
+    ],
+    "answer": 1,
+    "areas": [
+     65610,
+     75417
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Panama, fifteen percent bigger!"
+   }
+  ],
+  "title": "Is Sri Lanka bigger than Panama?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 229,
+  "questions": [
+   {
+    "show": [
+     "pe"
+    ],
+    "options": [
+     "Peru",
+     "Saint Kitts and Nevis",
+     "Haiti",
+     "Dominica"
+    ],
+    "answer": 0,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Peru!"
+   },
+   {
+    "show": [
+     "ec"
+    ],
+    "options": [
+     "Dominican Republic",
+     "Ecuador",
+     "Paraguay",
+     "Saint Vincent and the Grenadines"
+    ],
+    "answer": 1,
+    "say_q": "Second flag.",
+    "say_a": "It's Ecuador!"
+   },
+   {
+    "show": [
+     "gd"
+    ],
+    "options": [
+     "Grenada",
+     "Haiti",
+     "Guatemala",
+     "Uruguay"
+    ],
+    "answer": 0,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Grenada!"
+   }
+  ],
+  "title": "Is this the flag of Paraguay or Ecuador?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 230,
+  "questions": [
+   {
+    "show": [
+     "th"
+    ],
+    "country": "Thailand",
+    "options": [
+     "Ashgabat",
+     "Bangkok",
+     "Tbilisi",
+     "Manila"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of Thailand?",
+    "say_a": "Bangkok!"
+   },
+   {
+    "show": [
+     "kz"
+    ],
+    "country": "Kazakhstan",
+    "options": [
+     "Astana",
+     "Damascus",
+     "Kabul",
+     "Vientiane"
+    ],
+    "answer": 0,
+    "say_q": "The capital of Kazakhstan?",
+    "say_a": "Astana!"
+   },
+   {
+    "show": [
+     "mv"
+    ],
+    "country": "Maldives",
+    "options": [
+     "Manama",
+     "Kabul",
+     "Malé",
+     "Tashkent"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of the Maldives?",
+    "say_a": "Malé!"
+   }
+  ],
+  "title": "Do you know the capital of the Maldives?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 231,
+  "questions": [
+   {
+    "show": [
+     "la",
+     "tj"
+    ],
+    "options": [
+     "Laos",
+     "Tajikistan"
+    ],
+    "answer": 0,
+    "areas": [
+     236800,
+     143100
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Laos, sixty-five percent bigger!"
+   },
+   {
+    "show": [
+     "jo",
+     "gt"
+    ],
+    "options": [
+     "Jordan",
+     "Guatemala"
+    ],
+    "answer": 1,
+    "areas": [
+     89342,
+     108889
+    ],
+    "say_q": "And these two?",
+    "say_a": "Guatemala, twenty-two percent bigger!"
+   },
+   {
+    "show": [
+     "mr",
+     "ve"
+    ],
+    "options": [
+     "Mauritania",
+     "Venezuela"
+    ],
+    "answer": 0,
+    "areas": [
+     1030700,
+     916445
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Mauritania, twelve percent bigger!"
+   }
+  ],
+  "title": "Mauritania or Venezuela: which country is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 232,
+  "questions": [
+   {
+    "show": [
+     "tz"
+    ],
+    "options": [
+     "Malawi",
+     "Tanzania",
+     "Angola",
+     "Uganda"
+    ],
+    "answer": 1,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Tanzania!"
+   },
+   {
+    "show": [
+     "ne"
+    ],
+    "options": [
+     "Comoros",
+     "Morocco",
+     "Niger",
+     "South Africa"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Niger!"
+   },
+   {
+    "show": [
+     "sk"
+    ],
+    "options": [
+     "Bosnia and Herzegovina",
+     "Slovakia",
+     "Austria",
+     "Portugal"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Slovakia!"
+   }
+  ],
+  "title": "Slovakia or Portugal? Most people get this flag wrong"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 233,
+  "questions": [
+   {
+    "show": [
+     "af"
+    ],
+    "country": "Afghanistan",
+    "options": [
+     "Hanoi",
+     "Dili",
+     "Doha",
+     "Kabul"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of Afghanistan?",
+    "say_a": "Kabul!"
+   },
+   {
+    "show": [
+     "gr"
+    ],
+    "country": "Greece",
+    "options": [
+     "London",
+     "Stockholm",
+     "Athens",
+     "Riga"
+    ],
+    "answer": 2,
+    "say_q": "The capital of Greece?",
+    "say_a": "Athens!"
+   },
+   {
+    "show": [
+     "sc"
+    ],
+    "country": "Seychelles",
+    "options": [
+     "Windhoek",
+     "Luanda",
+     "Victoria",
+     "Niamey"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of the Seychelles?",
+    "say_a": "Victoria!"
+   }
+  ],
+  "title": "Capitals of Afghanistan, Greece and the Seychelles: can you name them?"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 234,
+  "questions": [
+   {
+    "show": [
+     "bo",
+     "ua"
+    ],
+    "options": [
+     "Bolivia",
+     "Ukraine"
+    ],
+    "answer": 0,
+    "areas": [
+     1098581,
+     603500
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Bolivia, eighty-two percent bigger!"
+   },
+   {
+    "show": [
+     "py",
+     "ye"
+    ],
+    "options": [
+     "Paraguay",
+     "Yemen"
+    ],
+    "answer": 1,
+    "areas": [
+     406752,
+     527968
+    ],
+    "say_q": "And these two?",
+    "say_a": "Yemen, thirty percent bigger!"
+   },
+   {
+    "show": [
+     "rw",
+     "ls"
+    ],
+    "options": [
+     "Rwanda",
+     "Lesotho"
+    ],
+    "answer": 1,
+    "areas": [
+     26338,
+     30355
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Lesotho, fifteen percent bigger!"
+   }
+  ],
+  "title": "Rwanda vs Lesotho: which is bigger?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 235,
+  "questions": [
+   {
+    "show": [
+     "fr"
+    ],
+    "options": [
+     "Slovenia",
+     "Denmark",
+     "France",
+     "Spain"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's France!"
+   },
+   {
+    "show": [
+     "sn"
+    ],
+    "options": [
+     "Rwanda",
+     "Seychelles",
+     "Senegal",
+     "Ivory Coast"
+    ],
+    "answer": 2,
+    "say_q": "Second flag.",
+    "say_a": "It's Senegal!"
+   },
+   {
+    "show": [
+     "sv"
+    ],
+    "options": [
+     "Uruguay",
+     "Nicaragua",
+     "Guatemala",
+     "El Salvador"
+    ],
+    "answer": 3,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's El Salvador!"
+   }
+  ],
+  "title": "Can you tell the Denmark and France flags apart?"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 236,
+  "questions": [
+   {
+    "show": [
+     "ph"
+    ],
+    "country": "Philippines",
+    "options": [
+     "Riyadh",
+     "Tehran",
+     "Beirut",
+     "Manila"
+    ],
+    "answer": 3,
+    "say_q": "Name all three capitals. What's the capital of the Philippines?",
+    "say_a": "Manila!"
+   },
+   {
+    "show": [
+     "cl"
+    ],
+    "country": "Chile",
+    "options": [
+     "Castries",
+     "Panama City",
+     "San Salvador",
+     "Santiago"
+    ],
+    "answer": 3,
+    "say_q": "The capital of Chile?",
+    "say_a": "Santiago!"
+   },
+   {
+    "show": [
+     "bw"
+    ],
+    "country": "Botswana",
+    "options": [
+     "Libreville",
+     "Freetown",
+     "Gaborone",
+     "Nairobi"
+    ],
+    "answer": 2,
+    "say_q": "Last one. The capital of Botswana?",
+    "say_a": "Gaborone!"
+   }
+  ],
+  "title": "Most people miss the capital of Botswana"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 237,
+  "questions": [
+   {
+    "show": [
+     "bf",
+     "tn"
+    ],
+    "options": [
+     "Burkina Faso",
+     "Tunisia"
+    ],
+    "answer": 0,
+    "areas": [
+     272967,
+     163610
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Burkina Faso, sixty-seven percent bigger!"
+   },
+   {
+    "show": [
+     "pl",
+     "zw"
+    ],
+    "options": [
+     "Poland",
+     "Zimbabwe"
+    ],
+    "answer": 1,
+    "areas": [
+     312679,
+     390757
+    ],
+    "say_q": "And these two?",
+    "say_a": "Zimbabwe, twenty-five percent bigger!"
+   },
+   {
+    "show": [
+     "sg",
+     "ki"
+    ],
+    "options": [
+     "Singapore",
+     "Kiribati"
+    ],
+    "answer": 1,
+    "areas": [
+     710,
+     811
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Kiribati, fourteen percent bigger!"
+   }
+  ],
+  "title": "Which is bigger, Singapore or Kiribati?"
+ },
+ {
+  "format": "quiz",
+  "kind": "flag",
+  "id": 238,
+  "questions": [
+   {
+    "show": [
+     "ru"
+    ],
+    "options": [
+     "Denmark",
+     "Montenegro",
+     "Russia",
+     "Norway"
+    ],
+    "answer": 2,
+    "say_q": "Can you name all three flags? First one.",
+    "say_a": "It's Russia!"
+   },
+   {
+    "show": [
+     "sl"
+    ],
+    "options": [
+     "Uganda",
+     "Sudan",
+     "Seychelles",
+     "Sierra Leone"
+    ],
+    "answer": 3,
+    "say_q": "Second flag.",
+    "say_a": "It's Sierra Leone!"
+   },
+   {
+    "show": [
+     "hr"
+    ],
+    "options": [
+     "Belgium",
+     "Croatia",
+     "Ukraine",
+     "Finland"
+    ],
+    "answer": 1,
+    "say_q": "Last one. This one is hard.",
+    "say_a": "It's Croatia!"
+   }
+  ],
+  "title": "The Seychelles or Sierra Leone? Name all 3 flags"
+ },
+ {
+  "format": "quiz",
+  "kind": "capital",
+  "id": 239,
+  "questions": [
+   {
+    "show": [
+     "gb"
+    ],
+    "country": "United Kingdom",
+    "options": [
+     "Sarajevo",
+     "London",
+     "Helsinki",
+     "Belgrade"
+    ],
+    "answer": 1,
+    "say_q": "Name all three capitals. What's the capital of the United Kingdom?",
+    "say_a": "London!"
+   },
+   {
+    "show": [
+     "hu"
+    ],
+    "country": "Hungary",
+    "options": [
+     "Bucharest",
+     "Budapest",
+     "Oslo",
+     "Dublin"
+    ],
+    "answer": 1,
+    "say_q": "The capital of Hungary?",
+    "say_a": "Budapest!"
+   },
+   {
+    "show": [
+     "qa"
+    ],
+    "country": "Qatar",
+    "options": [
+     "Doha",
+     "Manama",
+     "Amman",
+     "Bangkok"
+    ],
+    "answer": 0,
+    "say_q": "Last one. The capital of Qatar?",
+    "say_a": "Doha!"
+   }
+  ],
+  "title": "Name the capital of Hungary in 3 seconds"
+ },
+ {
+  "format": "quiz",
+  "kind": "bigger",
+  "id": 240,
+  "questions": [
+   {
+    "show": [
+     "kh",
+     "bj"
+    ],
+    "options": [
+     "Cambodia",
+     "Benin"
+    ],
+    "answer": 0,
+    "areas": [
+     181035,
+     112622
+    ],
+    "say_q": "Which country is bigger?",
+    "say_a": "Cambodia, sixty-one percent bigger!"
+   },
+   {
+    "show": [
+     "do",
+     "tg"
+    ],
+    "options": [
+     "Dominican Republic",
+     "Togo"
+    ],
+    "answer": 1,
+    "areas": [
+     48671,
+     56785
+    ],
+    "say_q": "And these two?",
+    "say_a": "Togo, seventeen percent bigger!"
+   },
+   {
+    "show": [
+     "ng",
+     "eg"
+    ],
+    "options": [
+     "Nigeria",
+     "Egypt"
+    ],
+    "answer": 1,
+    "areas": [
+     923768,
+     1002450
+    ],
+    "say_q": "Last one. Which is bigger?",
+    "say_a": "Egypt, nine percent bigger!"
+   }
+  ],
+  "title": "Bigger country: Nigeria or Egypt?"
  }
 ]

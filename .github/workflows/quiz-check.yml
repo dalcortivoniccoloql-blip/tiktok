@@ -8,8 +8,11 @@ on:
   workflow_dispatch:
     inputs:
       quiz:
-        description: "Numeri dei quiz da renderizzare (separati da spazio)"
+        description: "Numeri dei quiz da renderizzare (separati da spazio, vuoto = nessuno)"
         default: "1 2 3"
+      rank:
+        description: "Numeri delle classifiche rank da renderizzare (vuoto = nessuna)"
+        default: ""
 
 permissions:
   contents: read
@@ -38,9 +41,17 @@ jobs:
           QUIZ: ${{ inputs.quiz }}
         run: python pipeline/formats/quiz.py render $QUIZ
 
+      - name: Render rank
+        env:
+          RANK: ${{ inputs.rank }}
+        run: python pipeline/formats/rank.py render $RANK
+
       - name: Carica i video come artifact
         uses: actions/upload-artifact@v4
         with:
           name: quiz-render
-          path: output/quiz/*.mp4
+          path: |
+            output/quiz/*.mp4
+            output/rank/*.mp4
+          if-no-files-found: warn
           retention-days: 7

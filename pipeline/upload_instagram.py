@@ -102,9 +102,10 @@ def build_caption(script: dict) -> str:
     "and 4 more ABSURD facts" sotto un video che ne contiene uno solo e' una
     promessa non mantenuta — esattamente il modo documentato di far crollare
     la ritenzione, oltre che una riga falsa."""
-    if script.get("format") == "quiz":   # nuovi format: caption neutra (niente "absurd facts")
-        from formats import quiz
-        return quiz.description(script).replace("#shorts", "#reels")
+    if script.get("format") in ("quiz", "rank"):   # nuovi format: caption neutra
+        import importlib
+        fmt = importlib.import_module(f"formats.{script['format']}")
+        return fmt.description(script).replace("#shorts", "#reels")
 
     if is_single(script):
         return (
