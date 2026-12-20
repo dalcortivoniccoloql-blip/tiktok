@@ -248,7 +248,7 @@ def _q_bigger(rng, cs, tier, used, i, avoid_pairs=frozenset()):
 _BUILDERS = {"flag": _q_flag, "capital": _q_capital, "bigger": _q_bigger}
 
 
-def build_queue(n_videos: int = 240) -> list[dict]:
+def build_queue(n_videos: int = 400) -> list[dict]:
     rng = random.Random(SEED)
     cs = load_countries()
     recent: list[list[str]] = []
