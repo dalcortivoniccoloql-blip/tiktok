@@ -48,8 +48,10 @@ def publishing_enabled() -> bool:
 # Se e' accesa, il formato dipende dalla FASCIA oraria UTC, non dall'ora esatta:
 # il cron di GitHub parte spesso 30-60+ minuti in ritardo.
 #   < 10 UTC -> quiz      (cron delle 07)
-#   10-14    -> dati      (cron delle 12; non ancora costruito -> absurd)
-#   >= 15    -> absurd    (cron delle 17)
+#   10-14    -> dati      (cron delle 12: classifiche "rank" se RANK_ENABLED)
+#   >= 15    -> quiz      (cron delle 17; era absurd fino al 2026-12-20: i quiz fanno
+#                          ~1.000 view a video, gli absurd ~3 -> scelta dell'utente)
+# Gli absurd restano solo come ripiego quando una coda e' finita o un format e' spento.
 # Una coda vuota o un formato non ancora pronto ricadono sempre su absurd.
 def rotation_enabled() -> bool:
     return os.environ.get("FORMAT_ROTATION", "").strip().lower() in _TRUTHY
@@ -66,7 +68,7 @@ def rank_enabled() -> bool:
 # delle 07 partiva verso le 15). Quindi il formato si decide dal cron che ha
 # avviato il run (github.event.schedule -> env CRON_SCHEDULE), non dall'ora reale.
 # L'ora resta solo come ripiego per gli avvii manuali (workflow_dispatch).
-CRON_FORMATS = {"0 7 * * *": "quiz", "0 12 * * *": "data", "0 17 * * *": "absurd"}
+CRON_FORMATS = {"0 7 * * *": "quiz", "0 12 * * *": "data", "0 17 * * *": "quiz"}
 
 
 def slot_format(hour_utc: int | None = None, cron: str | None = None) -> str:
@@ -81,7 +83,7 @@ def slot_format(hour_utc: int | None = None, cron: str | None = None) -> str:
         return "quiz"
     if hour_utc < 15:
         return "data"
-    return "absurd"
+    return "quiz"
 
 
 def publish_format(state: dict, name: str) -> int | None:

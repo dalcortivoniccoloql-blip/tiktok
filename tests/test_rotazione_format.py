@@ -69,9 +69,9 @@ def run(state, rotation, slot, rank=False):
 
 real_slot = cp.slot_format
 try:
-    for h, exp in [(7, "quiz"), (9, "quiz"), (12, "data"), (14, "data"), (17, "absurd"), (19, "absurd"), (23, "absurd")]:
+    for h, exp in [(7, "quiz"), (9, "quiz"), (12, "data"), (14, "data"), (17, "quiz"), (19, "quiz"), (23, "quiz")]:
         check(real_slot(h) == exp, f"ora {h} UTC -> {exp}")
-    for cron, h, exp in [("0 7 * * *", 15, "quiz"), ("0 12 * * *", 20, "data"), ("0 17 * * *", 23, "absurd")]:
+    for cron, h, exp in [("0 7 * * *", 15, "quiz"), ("0 12 * * *", 20, "data"), ("0 17 * * *", 23, "quiz")]:
         check(real_slot(cron=cron) == exp, f"cron {cron} (partito alle {h}) -> {exp}")
     os.environ["CRON_SCHEDULE"] = "0 7 * * *"
     check(real_slot() == "quiz", "CRON_SCHEDULE dall'ambiente -> quiz")
