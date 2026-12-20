@@ -3,6 +3,9 @@
   "formats": {
     "quiz": {
       "next": 28
+    },
+    "rank": {
+      "next": 2
     }
   }
 }
