@@ -2,7 +2,7 @@
   "next": 512,
   "formats": {
     "quiz": {
-      "next": 47
+      "next": 48
     },
     "rank": {
       "next": 11
